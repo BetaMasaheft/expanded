@@ -49,12 +49,29 @@ if "t:persName" not in person:
     sys.exit(f"person expression must include t:persName, got: {person}")
 if person.startswith("t:body"):
     sys.exit(f"person expression must not use child t:body of t:TEI, got: {person}")
+# Debake Task 3 / expanded#50: index ref attr + leftover text (not element-only)
+if "/@ref" not in person.replace(" ", "") and "@ref" not in person:
+    sys.exit(f"person expression must index @ref (plus text), got: {person}")
+if "normalize-space" not in person:
+    sys.exit(f"person expression must keep non-empty text via normalize-space, got: {person}")
 
 place = fields["place"]
 if "t:placeName" not in place:
     sys.exit(f"place expression must include t:placeName, got: {place}")
 if place.startswith("t:body"):
     sys.exit(f"place expression must not use child t:body of t:TEI, got: {place}")
+if "@ref" not in place:
+    sys.exit(f"place expression must index @ref (plus text), got: {place}")
+if "normalize-space" not in place:
+    sys.exit(f"place expression must keep non-empty text via normalize-space, got: {place}")
+
+title = fields["title"]
+if ".//t:title" not in title and "t:title" not in title:
+    sys.exit(f"title expression must include t:title, got: {title}")
+if "@ref" not in title:
+    sys.exit(f"title expression must index @ref (plus text), got: {title}")
+if "normalize-space" not in title:
+    sys.exit(f"title expression must keep non-empty text via normalize-space, got: {title}")
 PY
 }
 
