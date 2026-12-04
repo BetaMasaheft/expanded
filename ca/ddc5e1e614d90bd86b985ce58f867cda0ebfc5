@@ -1,0 +1,24 @@
+scripts/ci/assemble-shards.sh
+  s_6e00cd0a4b2b67::t_d1f5196764e767 135-201
+  s_6e00cd0a4b2b67::t_fb3be21d7867d0 307
+  s_6e00cd0a4b2b67::t_1c94bf6fade88b 10-18,27,56-63,76,85-91
+  s_6e00cd0a4b2b67::t_d7a77b9bf4f701 92-93
+test/02-assemble-shards.bats
+  s_6e00cd0a4b2b67::t_28cfe31e52be0a 272-358
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "caddc5e1e614d90bd86b985ce58f867cda0ebfc5",
+  "prompts": {},
+  "sessions": {
+    "s_6e00cd0a4b2b67": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2aaeb4bb-5642-4a88-bc1e-9fdabebc523f",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
