@@ -1,0 +1,30 @@
+scripts/ci/assemble-shards.sh
+  s_6e00cd0a4b2b67::t_e663a3b11eb103 164-165,178,183,208,213-217
+  s_6e00cd0a4b2b67::t_b9a20fd5d3b9bc 75,81-91,111-113
+  s_6e00cd0a4b2b67::t_eaeb61674acd5b 70-74,114-120
+  s_6e00cd0a4b2b67::t_f399920191665d 9-12
+  s_6e00cd0a4b2b67::t_05a3fe043302fb 121-122
+  s_6e00cd0a4b2b67::t_819aeb66f484f8 218
+test/02-assemble-shards.bats
+  s_6e00cd0a4b2b67::t_d21ab1120dfdfb 228-271
+scripts/ci/triage-retired-backfill.md
+  s_6e00cd0a4b2b67::t_58d04850c22825 17,21,24-25
+config/retired-ids.xml
+  s_6e00cd0a4b2b67::t_29a3b35a6e8e64 135-145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "02321b5bce7d5fea7c7d1894ed574cf0107a680a",
+  "prompts": {},
+  "sessions": {
+    "s_6e00cd0a4b2b67": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2aaeb4bb-5642-4a88-bc1e-9fdabebc523f",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
