@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="work" xml:lang="en" xml:id="LIT3575Mashaf"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Maṣḥafa saʿātāt</title>
+         <titleStmt>
             <title xml:lang="gez" xml:id="t1">መጽሐፈ፡ ሰዓታት፡</title>
             <title xml:lang="gez" corresp="#t1" type="normalized">Maṣḥafa saʿātāt</title>
             <title xml:lang="en" corresp="#t1">Book of the Hours</title>
@@ -25,7 +25,7 @@
                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 16:21:16</date><date type="lastModified">1.6.2026</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT3575Mashaf/main</idno><idno type="URI">https://betamasaheft.eu/LIT3575Mashaf</idno><idno type="filename">LIT3575Mashaf.xml</idno><idno type="ID">LIT3575Mashaf</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:11:14</date><date type="lastModified">1.6.2026</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT3575Mashaf/main</idno><idno type="URI">https://betamasaheft.eu/LIT3575Mashaf</idno><idno type="filename">LIT3575Mashaf.xml</idno><idno type="ID">LIT3575Mashaf</idno></publicationStmt>
          <sourceDesc>
             <p>Work of the literatures of Ethiopia and Eritrea</p>
          </sourceDesc>
@@ -35,8 +35,8 @@
                    <persName ref="https://betamasaheft.eu/PRS4709Giyorgis">Giyorgis of Saglā</persName>. The text seems to be identical or at least very close to <ref type="work" target="#LIT3575Mashaf"/>.</witness>
                 <witness corresp="https://betamasaheft.eu/BNFet9#3">Belongs probably to <ref type="work" target="#LIT3575Mashaf"/>.</witness>
                 <witness cert="low" corresp="https://betamasaheft.eu/BNFet12">Belongs probably to <ref type="work" target="#LIT3575Mashaf"/>, containing an invocation for king <persName ref="https://betamasaheft.eu/PRS10626ZaraY">Zarʾa Yāʿqob</persName>.</witness>
-                <witness type="external" corresp="EMML4016">Seems to be a hybrid of <ref type="work" corresp="https://betamasaheft.eu/LIT2230Saatat">Saʿātāt za-gǝbṣ</ref> and <ref type="work" target="#LIT3575Mashaf"/>.</witness>
-                <witness corresp="https://betamasaheft.eu/BNFet381">Seems to be a hybrid of <ref type="work" corresp="https://betamasaheft.eu/LIT2230Saatat">Saʿātāt za-gǝbṣ</ref> and <ref type="work" target="#LIT3575Mashaf"/>.</witness>
+                <witness type="external" corresp="EMML4016">Seems to be a hybrid of <ref type="work" corresp="https://betamasaheft.eu/LIT2230Saatat"/> and <ref type="work" target="#LIT3575Mashaf"/>.</witness>
+                <witness corresp="https://betamasaheft.eu/BNFet381">Seems to be a hybrid of <ref type="work" corresp="https://betamasaheft.eu/LIT2230Saatat"/> and <ref type="work" target="#LIT3575Mashaf"/>.</witness>
             </listWit>
          </sourceDesc>
       </fileDesc>
@@ -99,7 +99,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language><t:language ident="la">Latin</t:language></t:langUsage>
          <t:textClass>
@@ -110,21 +110,21 @@
             </t:keywords>
          </t:textClass>
          <t:abstract>
-            <t:p>The <t:foreign xml:lang="gez">Maṣḥafa saʿātāt</t:foreign> by <t:persName ref="https://betamasaheft.eu/PRS4709Giyorgis">Giyorgis of Saglā</t:persName>
+            <t:p>The <t:foreign xml:lang="gez">Maṣḥafa saʿātāt</t:foreign> by <t:persName ref="https://betamasaheft.eu/PRS4709Giyorgis"/>
                is a version of 
-               the <t:ref type="work" corresp="https://betamasaheft.eu/LIT1961Mashaf">Maṣḥafa saʿātāt</t:ref>, a Church service made up of psalms, biblical readings and hymns. 
-               It eventually replaced  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2230Saatat">Saʿātāt za-gǝbṣ</t:ref>.</t:p>
+               the <t:ref type="work" corresp="https://betamasaheft.eu/LIT1961Mashaf"/>, a Church service made up of psalms, biblical readings and hymns. 
+               It eventually replaced  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2230Saatat"/>.</t:p>
             <t:p>The three other types of <t:foreign xml:lang="gez">Maṣḥafa saʿātāt</t:foreign> identified by  <t:bibl>
                   <t:ptr target="bm:Taft1986Liturgy"/>
                   <t:citedRange unit="page">266</t:citedRange>
                </t:bibl> are: </t:p>
             <t:p> 
-               <t:ref type="work" corresp="https://betamasaheft.eu/LIT2230Saatat">Saʿātāt za-gǝbṣ</t:ref>: the Coptic Saʿātāt;</t:p>
+               <t:ref type="work" corresp="https://betamasaheft.eu/LIT2230Saatat"/>: the Coptic Saʿātāt;</t:p>
             <t:p>a <t:ref type="work" corresp="https://betamasaheft.eu/LIT3576Saatat">Saʿātāt that includes the entire Psalter</t:ref> in the daily pensum, cp. ;</t:p>
             <t:p>
-               <t:ref type="work" corresp="https://betamasaheft.eu/LIT3576Saatat">Maṣḥafa saʿātāt</t:ref>: a <t:foreign xml:lang="gez">Saʿātāt</t:foreign> that includes the entire Psalter in the daily pensum;</t:p>
+               <t:ref type="work" corresp="https://betamasaheft.eu/LIT3576Saatat"/>: a <t:foreign xml:lang="gez">Saʿātāt</t:foreign> that includes the entire Psalter in the daily pensum;</t:p>
             <t:p>
-               <t:ref type="work" corresp="https://betamasaheft.eu/LIT3577GizeS">Gize ṣalot</t:ref>: a cursus of prayers which is not really a <t:foreign xml:lang="gez">Saʿātāt</t:foreign>, but a <t:foreign xml:lang="gez">Gize ṣalot</t:foreign> for hermits and recluses.</t:p>
+               <t:ref type="work" corresp="https://betamasaheft.eu/LIT3577GizeS"/>: a cursus of prayers which is not really a <t:foreign xml:lang="gez">Saʿātāt</t:foreign>, but a <t:foreign xml:lang="gez">Gize ṣalot</t:foreign> for hermits and recluses.</t:p>
          </t:abstract>
       <calendarDesc>
 	<calendar xml:id="world"><p>ʿĀmata ʿālam/ʿĀmata ʾəm-fəṭrat (Era of the World)</p></calendar>

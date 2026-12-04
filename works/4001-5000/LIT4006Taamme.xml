@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="work" xml:lang="en" xml:id="LIT4006Taamme"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Taʾammǝra Giyorgis</title>
+         <titleStmt>
             <title xml:lang="gez" xml:id="t1">ተአምረ፡ ጊዮርጊስ፡</title>
             <title xml:lang="gez" corresp="#t1" type="normalized">Taʾammǝra Giyorgis</title>
             <title xml:lang="en" corresp="#t1">Miracles of St George</title>
@@ -19,7 +19,7 @@
                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 16:21:11</date><date type="lastModified">29.10.2026</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT4006Taamme/main</idno><idno type="URI">https://betamasaheft.eu/LIT4006Taamme</idno><idno type="filename">LIT4006Taamme.xml</idno><idno type="ID">LIT4006Taamme</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:10:21</date><date type="lastModified">29.10.2026</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT4006Taamme/main</idno><idno type="URI">https://betamasaheft.eu/LIT4006Taamme</idno><idno type="filename">LIT4006Taamme.xml</idno><idno type="ID">LIT4006Taamme</idno></publicationStmt>
          <sourceDesc>
             <p>Work of the literatures of Ethiopia and Eritrea</p>
          </sourceDesc>
@@ -83,7 +83,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="colophon" use="@subtype"><desc><list><item>coloph1</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="colophon" use="@subtype"><desc><list><item>coloph1</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="ar">Arabic</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
          <t:textClass>
@@ -153,8 +153,8 @@
             <t:div type="textpart" subtype="colophon" xml:id="coloph1">
                <t:ab>ተተርጐመት፡ ዛቲ፡ <t:sic resp="PRS10171Wright">መጽፍ፡</t:sic> አምዓረቢ፡ ወእስከ፡ ግዕዝ፡ በ፱ዓመተ፡ መንግሥቱ፡ ለንጉሥነ፡ ፋሲለደስ፡ ዘተሰምየ፡ ቈስጥንጢኖስ። ፷፻ወ፱፻ወ፹ዓመተ፡ ምሕረት፡ ጥንትዮን፡ ፪አበቅቴ፡ ፯ወበ፲፻ወ፪፻ወ፬እምዓመተ፡ ሰማዕታት፡ ወዘአጽሐፋ፡ ፍሥሓ፡ ጽዮን።
             </t:ab>
-               <t:note>The copied colophon of translation (taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BLorient713">London, British Library, BL Oriental 713</t:ref>) gives the  date of translation, 9th year of the reign of Fāsiladas or Constantine, 6980 Ethiopian Calendar, i.e. <t:date notBefore="1487" notAfter="1488"/>. There is some mistake here as <t:persName ref="https://betamasaheft.eu/PRS4015Fasilada">Fāsiladas</t:persName>' s reign only started in 1632. The reference is probably
-                  to Emperor <t:persName ref="https://betamasaheft.eu/PRS3874eskender">ʾƎskǝndǝr</t:persName>, or Constantine, who began to reign in <t:date>November 1478</t:date>.</t:note>
+               <t:note>The copied colophon of translation (taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BLorient713"/>) gives the  date of translation, 9th year of the reign of Fāsiladas or Constantine, 6980 Ethiopian Calendar, i.e. <t:date notBefore="1487" notAfter="1488"/>. There is some mistake here as <t:persName ref="https://betamasaheft.eu/PRS4015Fasilada"/>' s reign only started in 1632. The reference is probably
+                  to Emperor <t:persName ref="https://betamasaheft.eu/PRS3874eskender"/>, or Constantine, who began to reign in <t:date>November 1478</t:date>.</t:note>
                
             </t:div>
          </t:div>

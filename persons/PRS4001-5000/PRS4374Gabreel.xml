@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="pers" xml:lang="en" xml:id="PRS4374Gabreel"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Gabrǝʾel Walda Batrak</title>
+         <titleStmt>
             <title>Gabrǝʾel Walda Batrak </title>
             <author/>
          <respStmt corresp="https://betamasaheft.eu/team.html#PL" xml:id="PL"><resp>contributor</resp><name>Pietro Maria Liuzzo</name></respStmt><respStmt corresp="https://betamasaheft.eu/team.html#ES" xml:id="ES"><resp>contributor</resp><name>Eugenia Sokolinski</name></respStmt></titleStmt>
@@ -14,7 +14,7 @@
                 Attribution-ShareAlike 4.0. </licence>
             </availability>
             <date>2016-03-21</date>
-         <date type="expanded">26.11.2026 at 16:49:39</date><date type="lastModified">28.4.2016</date><idno type="collection">persons</idno><idno type="url">https://betamasaheft.eu/persons/PRS4374Gabreel/main</idno><idno type="URI">https://betamasaheft.eu/PRS4374Gabreel</idno><idno type="filename">PRS4374Gabreel.xml</idno><idno type="ID">PRS4374Gabreel</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:24:38</date><date type="lastModified">28.4.2016</date><idno type="collection">persons</idno><idno type="url">https://betamasaheft.eu/persons/PRS4374Gabreel/main</idno><idno type="URI">https://betamasaheft.eu/PRS4374Gabreel</idno><idno type="filename">PRS4374Gabreel.xml</idno><idno type="ID">PRS4374Gabreel</idno></publicationStmt>
          <sourceDesc>
             <p>Prosopography of the Ethiopian and Eritrean written tradition</p>
             <p>A TEI file converted from the ETHIO-authority
@@ -80,7 +80,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language></t:langUsage>
       <calendarDesc>
@@ -108,13 +108,13 @@
             <t:person sex="1">
                <t:persName xml:lang="gez" xml:id="n1">ገብርኤል፡ ወልደ፡ በትረክ፡</t:persName>
                <t:persName xml:lang="gez" corresp="#n1" type="normalized">Gabrǝʾel Walda Batrak</t:persName>
-               <t:occupation type="ecclesiastic">monk of the <t:placeName ref="https://betamasaheft.eu/LOC2601DayrAn">Dayr Anbā Anṭūniyūs</t:placeName></t:occupation>
+               <t:occupation type="ecclesiastic">monk of the <t:placeName ref="https://betamasaheft.eu/LOC2601DayrAn"/></t:occupation>
                <t:nationality type="Egypt"/>
                <t:faith type="Coptic"/>
-               <t:floruit notBefore="0900" notAfter="1100">According to the colophon of the work contained in some witnesses of <t:ref type="work" corresp="https://betamasaheft.eu/LIT1933Mashaf">Maṣḥafa ḥāwi</t:ref> 
+               <t:floruit notBefore="0900" notAfter="1100">According to the colophon of the work contained in some witnesses of <t:ref type="work" corresp="https://betamasaheft.eu/LIT1933Mashaf"/> 
                   Gabrǝʾel Walda Batrak translated it from Greek into Arabic. Different dates of the translation are mentioned: <t:date calendar="hijri" when-custom="315">315 year of the Hijrah, that is 928 CE</t:date> 
-                  in <t:ref type="mss" corresp="https://betamasaheft.eu/BNFet110">Paris, Bibliothèque nationale de France, BnF Éthiopien 110</t:ref> and <t:ref type="mss" corresp="https://betamasaheft.eu/BLorient778">London, British Library, BL Oriental 778</t:ref>; <t:date calendar="diocletian" when-custom="983">983 year of martyrs, that is 991 CE</t:date> and 
-                   <t:date calendar="islamic" when-custom="665" when="1267">in the month <t:foreign xml:lang="ar">raǧab</t:foreign> in the year 665, that is 1267</t:date> in <t:ref type="mss" corresp="https://betamasaheft.eu/ESdd015">Bǝḥerāwi Kǝllǝlāwi Mangǝśti Tǝgrāy, Dabra Dāmmo ʾAbuna ʾAragāwi, C3-IV-241</t:ref>. 
+                  in <t:ref type="mss" corresp="https://betamasaheft.eu/BNFet110"/> and <t:ref type="mss" corresp="https://betamasaheft.eu/BLorient778"/>; <t:date calendar="diocletian" when-custom="983">983 year of martyrs, that is 991 CE</t:date> and 
+                   <t:date calendar="islamic" when-custom="665" when="1267">in the month <t:foreign xml:lang="ar">raǧab</t:foreign> in the year 665, that is 1267</t:date> in <t:ref type="mss" corresp="https://betamasaheft.eu/ESdd015"/>. 
                </t:floruit>
             </t:person>
          </t:listPerson>

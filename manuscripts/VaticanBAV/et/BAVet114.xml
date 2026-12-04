@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BAVet114"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Vatican City, Biblioteca Apostolica Vaticana, Aeth.114</title>
+         <titleStmt>
             <title>Documents on the church of ʾAksum Ṣǝyon</title>
             <editor key="MV" corresp="https://betamasaheft.eu/team.html#MV" xml:id="MV">Massimo Villa</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -17,12 +17,12 @@
                </licence>
             </availability>
             <date>2018-04-05T09:03:37.552+02:00</date>
-         <date type="expanded">26.11.2026 at 19:16:28</date><date type="lastModified">7.11.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet114/main</idno><idno type="URI">https://betamasaheft.eu/BAVet114</idno><idno type="filename">BAVet114.xml</idno><idno type="ID">BAVet114</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:59:26</date><date type="lastModified">7.11.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet114/main</idno><idno type="URI">https://betamasaheft.eu/BAVet114</idno><idno type="filename">BAVet114.xml</idno><idno type="ID">BAVet114</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
           
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0003BAV">Biblioteca Apostolica Vaticana</repository>
+                  <repository ref="https://betamasaheft.eu/INS0003BAV"/>
                   <collection>Aethiopici</collection>
                   <idno facs="https://digi.vatlib.it/iiif/MSS_Vat.et.114/manifest.json" corresp="https://digi.vatlib.it/iiif/MSS_Vat.et.114/manifest.json">Aeth.114</idno>
                </msIdentifier>
@@ -45,7 +45,7 @@
                   <msItem xml:id="ms_i2">
                      <locus from="8" to="9"/>
                      <title type="complete">Computation of the years of the world from Adam to King ʾƎskǝndǝr</title>
-                     <note>This text is very similar to <ref type="work" corresp="https://betamasaheft.eu/LIT4087Hassab">Chronology from Adam to Lǝbna Dǝngǝl</ref>, contained in <ref type="work" corresp="https://betamasaheft.eu/BAVet15#p2_i5">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 15: Chronology from Adam to Lǝbna Dǝngǝl (in p2_i5)</ref>.</note>
+                     <note>This text is very similar to <ref type="work" corresp="https://betamasaheft.eu/LIT4087Hassab"/>, contained in <ref type="work" corresp="https://betamasaheft.eu/BAVet15#p2_i5"/>.</note>
                      <incipit xml:lang="gez">
                            <sic>ወበዘተአምር፡</sic>
                          ዓመታተ፡ ዓለም፡ እምአዳም፡ እስከ፡ ኖኅ፡ ፲፻ወ፯፻፶ወ፯፡ እምልደተ፡ ኖኅ፡ እስከ፡ አይኅ፡ ፯፻ዓመት፨ 
@@ -58,8 +58,7 @@
                   </msItem>
                   <msItem xml:id="ms_i3">
                      <locus target="#9"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT7136Jacobite">On the persecution of the Jacobite Christians at the time of the
-        Jesuits</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT7136Jacobite"/>
                      <incipit xml:lang="gez">
                       ንጽሕፍ፡ ተዝካረ፡ ነገር፡ ጥዩቅ፡ ወዜና፡ ጽዱቅ። በእንተ፡ ዘኮነ፡ ስደት፡ ዓቢይ፡ ላዕለ፡ ክርስቲያን፡ ያዕቆባውያን፨ እለ፡ ብሔረ፡ ኢትዮጵያ፨
                      </incipit>
@@ -349,12 +348,12 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11989WaldaGi">Walda Giyorgis</t:persName>
+                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11989WaldaGi"/>
                </t:person>             
             </t:listPerson>
          </t:particDesc>

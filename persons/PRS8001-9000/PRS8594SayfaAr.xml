@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="pers" xml:lang="en" xml:id="PRS8594SayfaAr"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Sayfa ʾArʿad</title>
+         <titleStmt>
             <title>Sayfa ʾArʿad</title>
             <author/>
          <respStmt corresp="https://betamasaheft.eu/team.html#PL" xml:id="PL"><resp>contributor</resp><name>Pietro Maria Liuzzo</name></respStmt><respStmt corresp="https://betamasaheft.eu/team.html#ES" xml:id="ES"><resp>contributor</resp><name>Eugenia Sokolinski</name></respStmt></titleStmt>
@@ -14,7 +14,7 @@
                 Attribution-ShareAlike 4.0. </licence>
             </availability>
             
-         <date type="expanded">26.11.2026 at 17:01:53</date><date type="lastModified">5.7.2018</date><idno type="collection">persons</idno><idno type="url">https://betamasaheft.eu/persons/PRS8594SayfaAr/main</idno><idno type="URI">https://betamasaheft.eu/PRS8594SayfaAr</idno><idno type="filename">PRS8594SayfaAr.xml</idno><idno type="ID">PRS8594SayfaAr</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:25:48</date><date type="lastModified">5.7.2018</date><idno type="collection">persons</idno><idno type="url">https://betamasaheft.eu/persons/PRS8594SayfaAr/main</idno><idno type="URI">https://betamasaheft.eu/PRS8594SayfaAr</idno><idno type="filename">PRS8594SayfaAr.xml</idno><idno type="ID">PRS8594SayfaAr</idno></publicationStmt>
          <sourceDesc>
             <p>Prosopography of the Ethiopian and Eritrean written tradition</p>
             <p>A TEI file converted from the ETHIO-authority
@@ -80,7 +80,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
       <calendarDesc>
@@ -111,12 +111,9 @@
                <t:persName xml:lang="gez" xml:id="n1" type="birth">ሰይፈ፡ አርዐድ፡</t:persName>
                <t:persName xml:lang="gez" corresp="#n1" type="normalized">Sayfa ʾArʿad</t:persName>
                <t:persName type="alt">Tazer</t:persName>
-               <t:occupation type="ruler"> Aksumite king, probably the same as <t:persName ref="https://betamasaheft.eu/PRS7688Ousanas">
-                  
-                  Ousanas I
-               </t:persName> </t:occupation>
+               <t:occupation type="ruler"> Aksumite king, probably the same as <t:persName ref="https://betamasaheft.eu/PRS7688Ousanas"/> </t:occupation>
                <t:residence>
-                  <t:placeName ref="https://betamasaheft.eu/LOC1310Aksum">ʾAksum</t:placeName>
+                  <t:placeName ref="https://betamasaheft.eu/LOC1310Aksum"/>
                </t:residence>
             </t:person>
          </t:listPerson>

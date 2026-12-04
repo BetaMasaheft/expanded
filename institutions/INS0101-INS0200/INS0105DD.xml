@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="ins" xml:lang="en" xml:id="INS0105DD"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Dabra Dāmmo ʾAbuna ʾAragāwi</title>
+         <titleStmt>
             <title>Dabra Dāmmo ʾAbuna ʾAragāwi</title>
             <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -17,7 +17,7 @@
                      Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 19:34:19</date><date type="lastModified">11.3.2025</date><idno type="collection">institutions</idno><idno type="url">https://betamasaheft.eu/institutions/INS0105DD/main</idno><idno type="URI">https://betamasaheft.eu/INS0105DD</idno><idno type="filename">INS0105DD.xml</idno><idno type="ID">INS0105DD</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 12:13:30</date><date type="lastModified">11.3.2025</date><idno type="collection">institutions</idno><idno type="url">https://betamasaheft.eu/institutions/INS0105DD/main</idno><idno type="URI">https://betamasaheft.eu/INS0105DD</idno><idno type="filename">INS0105DD.xml</idno><idno type="ID">INS0105DD</idno></publicationStmt>
          <sourceDesc>
             <p>A TEI file created from Ethio-SPaRe data</p>
          </sourceDesc>
@@ -81,7 +81,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
       <calendarDesc>
@@ -121,13 +121,13 @@
                <t:placeName xml:lang="gez" xml:id="n3" type="alt">እንዳ፡ አቡነ፡ አረጋዊ፡</t:placeName>
                <t:placeName xml:lang="gez" corresp="#n3" type="normalized">ʾƎndā ʾAbuna ʾAragāwi</t:placeName>
 
-               <t:country ref="https://betamasaheft.eu/LOC3010Ethiop">Ethiopia</t:country>
-               <t:region notBefore="1991" type="RegionalState" ref="https://betamasaheft.eu/LOC5932Tegray">Bǝḥerāwi Kǝllǝlāwi Mangǝśti Tǝgrāy</t:region>
+               <t:country ref="https://betamasaheft.eu/LOC3010Ethiop"/>
+               <t:region notBefore="1991" type="RegionalState" ref="https://betamasaheft.eu/LOC5932Tegray"/>
 
-               <t:settlement type="province" ref="https://betamasaheft.eu/LOC5932Tegray">Bǝḥerāwi Kǝllǝlāwi Mangǝśti Tǝgrāy</t:settlement>
-               <t:settlement from="2011-11-23" to="2012-11-25" type="warada" ref="https://betamasaheft.eu/LOC3640GuloMa">Gulo Maḵadā</t:settlement>
-               <t:settlement from="2011-11-23" to="2012-11-25" type="tabiya" ref="https://betamasaheft.eu/LOC4731Mazaba">Mazābǝr</t:settlement>
-               <t:settlement from="2011-11-23" to="2012-11-25" type="qushat" ref="https://betamasaheft.eu/LOC7055DD">Dabra Dāmmo</t:settlement>
+               <t:settlement type="province" ref="https://betamasaheft.eu/LOC5932Tegray"/>
+               <t:settlement from="2011-11-23" to="2012-11-25" type="warada" ref="https://betamasaheft.eu/LOC3640GuloMa"/>
+               <t:settlement from="2011-11-23" to="2012-11-25" type="tabiya" ref="https://betamasaheft.eu/LOC4731Mazaba"/>
+               <t:settlement from="2011-11-23" to="2012-11-25" type="qushat" ref="https://betamasaheft.eu/LOC7055DD"/>
                <t:location>
                   <t:geo>14.374333 39.292167</t:geo>
                   <t:height unit="m">2261.0</t:height>
@@ -195,8 +195,8 @@
                      <t:persName ref="https://betamasaheft.eu/PRS10581Zamika">
                         <t:roleName type="title">ʾabuna</t:roleName> (Za-Mikāʾel) ʾAragāwi</t:persName>; for sure existed in the Aksumite period.</t:desc>
                   <t:ab type="history">
-                     The monastery Dabra Dāmmo  is one of the oldest Ethiopian monasteries, which is located on top of the mountain plateau (<t:placeName ref="https://betamasaheft.eu/LOC2255DabraD">Dabra Dāmmo</t:placeName>) entirely surrounded by steep
-                     cliffs in the district of <t:placeName ref="https://betamasaheft.eu/LOC1938Bizat">Bizät</t:placeName>. The monastery seems to have been favored by the Aksumites kings, but neglecetd in the Zāgʷe period,
+                     The monastery Dabra Dāmmo  is one of the oldest Ethiopian monasteries, which is located on top of the mountain plateau (<t:placeName ref="https://betamasaheft.eu/LOC2255DabraD"/>) entirely surrounded by steep
+                     cliffs in the district of <t:placeName ref="https://betamasaheft.eu/LOC1938Bizat"/>. The monastery seems to have been favored by the Aksumites kings, but neglecetd in the Zāgʷe period,
                      for it was at the forefront of the anti- Zāgʷe struggle.
                      Dabra Dāmmo enjoyed a high reputation as a traditional church educational institution,
                      where several prominent religious missionaries and monastic leaders have been trained,
@@ -204,15 +204,15 @@
                      <t:persName ref="https://betamasaheft.eu/PRS5633IyasusM">
                         <t:roleName type="title"> ʾabbā</t:roleName>
                      </t:persName>
-                     <t:persName ref="https://betamasaheft.eu/PRS5633IyasusM">ʾIyasus Moʾa</t:persName>
+                     <t:persName ref="https://betamasaheft.eu/PRS5633IyasusM"/>
                         and
                      <t:persName ref="https://betamasaheft.eu/PRS9162TaklaHa">
                         <t:roleName type="title">ʾabuna</t:roleName>
                      </t:persName>
-                     <t:persName ref="https://betamasaheft.eu/PRS9162TaklaHa">Takla Hāymānot</t:persName>.
+                     <t:persName ref="https://betamasaheft.eu/PRS9162TaklaHa"/>.
                      It played a pivotal role in the expansion of Christianity in its early years and was also a center of learning and manuscript production.
-                     Following the foundation of other monasteries like <t:placeName ref="https://betamasaheft.eu/INS0327DHE">Dabra Ḥayq ʾƎsṭifānos</t:placeName> and <t:placeName ref="https://betamasaheft.eu/INS0346DL">Dabra Libānos</t:placeName>,  it was no more the pre-dominant monastery,
-                     yet it was important in the Christian Highland until it was looted and destructed by the <t:placeName ref="https://www.wikidata.org/entity/Q36730">Ottoman Turkish</t:placeName> forces in <t:date>1557</t:date>.</t:ab>
+                     Following the foundation of other monasteries like <t:placeName ref="https://betamasaheft.eu/INS0327DHE"/> and <t:placeName ref="https://betamasaheft.eu/INS0346DL"/>,  it was no more the pre-dominant monastery,
+                     yet it was important in the Christian Highland until it was looted and destructed by the <t:placeName ref="https://www.wikidata.org/entity/Q36730"/> forces in <t:date>1557</t:date>.</t:ab>
                      <t:ab type="description">
                         <t:figure>
                            <t:graphic url="Sites/DD.tif">
@@ -258,7 +258,7 @@
                      <t:ref type="mss" corresp="https://betamasaheft.eu/ESdd039">DD-039</t:ref> "Synoptic Lectionary for the Year", and a few others.</t:ab>
 
                   <t:ab type="tabot">
-                     <t:measure quantity="15"/>Tābots (a large unidentified number):  <t:persName type="tabot" ref="https://betamasaheft.eu/PRS10581Zamika">ʾAragāwi</t:persName>, <t:persName type="tabot" ref="https://betamasaheft.eu/PRS6819Mary">Mary</t:persName>, <t:persName type="tabot" ref="https://betamasaheft.eu/PRS9162TaklaHa">Takla Hāymānot</t:persName>,
+                     <t:measure quantity="15"/>Tābots (a large unidentified number):  <t:persName type="tabot" ref="https://betamasaheft.eu/PRS10581Zamika">ʾAragāwi</t:persName>, <t:persName type="tabot" ref="https://betamasaheft.eu/PRS6819Mary">Mary</t:persName>, <t:persName type="tabot" ref="https://betamasaheft.eu/PRS9162TaklaHa"/>,
                      <t:persName type="tabot" ref="https://betamasaheft.eu/PRS6911Matyas">Mātyās</t:persName>, and many others .
 </t:ab>
 

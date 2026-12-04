@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFet51"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien 51</title>
+         <titleStmt>
             <title>Hymn to St Stephen, Maṣḥafa kufāle</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,12 +14,12 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">31.1.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet51/main</idno><idno type="URI">https://betamasaheft.eu/BNFet51</idno><idno type="filename">BNFet51.xml</idno><idno type="ID">BNFet51</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">31.1.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet51/main</idno><idno type="URI">https://betamasaheft.eu/BNFet51</idno><idno type="filename">BNFet51.xml</idno><idno type="ID">BNFet51</idno></publicationStmt>
       
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <idno facs="https://gallica.bnf.fr/ark:/12148/btv1b100933588" corresp="https://gallica.bnf.fr/ark:/12148/btv1b100933588">BnF Éthiopien 51</idno>   
@@ -34,7 +34,7 @@
             
                   <msItem xml:id="ms_i1">
                      <locus from="2r" to="110v" cert="low"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT1697Jubilees">Maṣḥafa kufāle</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT1697Jubilees"/>
                      <textLang mainLang="gez"/>
                      <incipit xml:lang="gez">ዝንቱ፡ ነገረ፡ ኩፋሌ፡ መዋዕል፡ ለሕግ፡ ወለስምዕ፡ ለግብረ፡ ዓመታት፡
                   በተሰብዖቶሙ፡ ለኢየቤላስቲሆሙ፡ ውስተ፡ ኵሉ፡ ዓመታተ፡ ዓለም፡ በከመ፡ ተናገሮ፡ እግዚእ፡ ለሙሴ፡ በደብረ፡ ሲና፡ አመ፡ ዐርገ፡ ይንሣእ፡
@@ -91,14 +91,14 @@
                   <decoDesc>
                      <decoNote type="miniature" xml:id="d1">
                         <locus target="#34r"/>
-                A portrait of the patriarch <persName ref="https://betamasaheft.eu/PRS5578Isaac">Isaac</persName>, drawn with a feather.</decoNote>
+                A portrait of the patriarch <persName ref="https://betamasaheft.eu/PRS5578Isaac"/>, drawn with a feather.</decoNote>
                   </decoDesc>
               
                   <additions>
                      <list>
                 
                         <item xml:id="a1">
-                           <desc type="DonationNote">Note stating that the manuscript was produced for <persName ref="https://betamasaheft.eu/PRS11014BahaylaM">Baḫāyla Mikāʾel</persName>,
+                           <desc type="DonationNote">Note stating that the manuscript was produced for <persName ref="https://betamasaheft.eu/PRS11014BahaylaM"/>,
                     who donated it to the <foreign xml:lang="gez">Tābot</foreign> of Māryām of <placeName ref="https://betamasaheft.eu/INS0329DE">Dāgā ʾƎsṭifānos</placeName>.</desc>
                            <q xml:lang="gez">ለደሴተ፡ <placeName ref="https://betamasaheft.eu/INS0329DE">ዳጋ</placeName>፡ ለታቦተ፡ ማርያም፡ እመ፡ ብርሃን፡ ወለእስጢፋኖስ፡ ቀዳሜ፡ 
                     ሰማዕት፡ <gap reason="omitted" extent="unknown" resp="PRS10747Zotenbe"/>
@@ -106,7 +106,7 @@
                         </item>
                 
                         <item xml:id="a2">
-                           <desc type="GuestText">A hymn to <persName ref="https://betamasaheft.eu/PRS8974Stephen">St Stephen the Protomartyr</persName> has been added later at the beginning of the manuscript.</desc>
+                           <desc type="GuestText">A hymn to <persName ref="https://betamasaheft.eu/PRS8974Stephen"/> has been added later at the beginning of the manuscript.</desc>
                            <q xml:lang="gez"/>
                         </item>
                 
@@ -198,12 +198,12 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="donor" ref="https://betamasaheft.eu/PRS11014BahaylaM">Baḫāyla Mikāʾel</t:persName> 
+                  <t:persName role="donor" ref="https://betamasaheft.eu/PRS11014BahaylaM"/> 
                </t:person>
             </t:listPerson>
          </t:particDesc>

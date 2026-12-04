@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en" xml:id="LOC7502DabraKarbe"><teiHeader>
         <fileDesc>
-            <titleStmt><title type="full">Dabra Karbe</title>
+            <titleStmt>
                 <title>Dabra Karbe of Zānā</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="CH" corresp="https://betamasaheft.eu/team.html#CH" xml:id="CH">Carsten Hoffmann</editor>
@@ -15,7 +15,7 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                                 licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 19:47:28</date><date type="lastModified">21.9.2026</date><idno type="collection">places</idno><idno type="url">https://betamasaheft.eu/places/LOC7502DabraKarbe/main</idno><idno type="URI">https://betamasaheft.eu/LOC7502DabraKarbe</idno><idno type="filename">LOC7502DabraKarbe.xml</idno><idno type="ID">LOC7502DabraKarbe</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 12:22:28</date><date type="lastModified">21.9.2026</date><idno type="collection">places</idno><idno type="url">https://betamasaheft.eu/places/LOC7502DabraKarbe/main</idno><idno type="URI">https://betamasaheft.eu/LOC7502DabraKarbe</idno><idno type="filename">LOC7502DabraKarbe.xml</idno><idno type="ID">LOC7502DabraKarbe</idno></publicationStmt>
             <sourceDesc>
                 <p/>
             </sourceDesc>
@@ -77,7 +77,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <profileDesc>
             <creation/>
             <abstract>
@@ -113,14 +113,14 @@
                     <placeName xml:lang="gez" xml:id="n1">ደብረ፡ ከርቤ፡</placeName>
                     <placeName xml:lang="gez" corresp="#n1" type="normalized">Dabra Karbe</placeName>
                     <placeName xml:lang="en" xml:id="n2">Dabra Karbe of Zānā</placeName>
-                    <country ref="https://betamasaheft.eu/LOC3010Ethiop">Ethiopia</country>
-                    <region notBefore="1991" type="RegionalState" ref="https://betamasaheft.eu/LOC5932Tegray">Bǝḥerāwi Kǝllǝlāwi Mangǝśti Tǝgrāy</region>
+                    <country ref="https://betamasaheft.eu/LOC3010Ethiop"/>
+                    <region notBefore="1991" type="RegionalState" ref="https://betamasaheft.eu/LOC5932Tegray"/>
                     <region type="zone" ref="https://betamasaheft.eu/LOC6654CentralTegray">Central Tǝgrāy zone</region>
                     <settlement ref="https://betamasaheft.eu/LOC6434Zana">Zānā</settlement>
-                    <location><desc>Approximately 20 km to the southwest of <placeName ref="https://betamasaheft.eu/LOC1310Aksum">ʾAksum</placeName>.</desc></location>
-                    <note>Possibly the same monastery, which was mentioned in the <ref type="work" corresp="https://betamasaheft.eu/LIT1913Mashaf">Maṣḥafa ʾAksum</ref>
-                        and in the <ref type="work" corresp="https://betamasaheft.eu/LIT4651ChronLeb">Chronicle of Lǝbna Dǝngǝl</ref>, and, according to the latter, sacked during the wars against
-                        <persName ref="https://betamasaheft.eu/PRS1522Ahmadb">ʾAḥmad</persName> in the sixteenth century  (cf. <bibl><ptr target="bm:Derat2006Royal"/>
+                    <location><desc>Approximately 20 km to the southwest of <placeName ref="https://betamasaheft.eu/LOC1310Aksum"/>.</desc></location>
+                    <note>Possibly the same monastery, which was mentioned in the <ref type="work" corresp="https://betamasaheft.eu/LIT1913Mashaf"/>
+                        and in the <ref type="work" corresp="https://betamasaheft.eu/LIT4651ChronLeb"/>, and, according to the latter, sacked during the wars against
+                        <persName ref="https://betamasaheft.eu/PRS1522Ahmadb"/> in the sixteenth century  (cf. <bibl><ptr target="bm:Derat2006Royal"/>
                             <citedRange unit="page">64</citedRange><citedRange unit="note">3</citedRange></bibl>).</note>
                 </place>
             </listPlace>

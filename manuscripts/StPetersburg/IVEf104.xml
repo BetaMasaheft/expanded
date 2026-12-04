@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="IVEf104"><teiHeader xml:base="https://betamasaheft.eu/">
         <fileDesc>
-            <titleStmt><title type="full">Saint Petersburg, Institut Vostočnyh Rukopisej Rossijskoj Akademii Nauk, IV Ef. 104</title>
+            <titleStmt>
                 <title xml:lang="en">Bandlet of Righteousness</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="DE" corresp="https://betamasaheft.eu/team.html#DE" xml:id="DE">Daria Elagina</editor>
@@ -15,11 +15,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                                 licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 19:05:41</date><date type="lastModified">28.5.2019</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/IVEf104/main</idno><idno type="URI">https://betamasaheft.eu/IVEf104</idno><idno type="filename">IVEf104.xml</idno><idno type="ID">IVEf104</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:53:52</date><date type="lastModified">28.5.2019</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/IVEf104/main</idno><idno type="URI">https://betamasaheft.eu/IVEf104</idno><idno type="filename">IVEf104.xml</idno><idno type="ID">IVEf104</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0301IV">Institut Vostočnyh Rukopisej Rossijskoj Akademii Nauk</repository>
+                        <repository ref="https://betamasaheft.eu/INS0301IV"/>
                         <idno>IV Ef. 104</idno>
                         <altIdentifier>
                           <idno>Platonov cat. II.31</idno>
@@ -29,13 +29,13 @@
                         <summary/>
                         <msItem xml:id="ms_i1">
                           <locus from="5r" to="32v"/>
-                          <title type="complete" xml:lang="gez" ref="https://betamasaheft.eu/LIT1758Lefafa">Lǝfāfa ṣǝdq</title>
+                          <title type="complete" xml:lang="gez" ref="https://betamasaheft.eu/LIT1758Lefafa"/>
                           <textLang mainLang="gez"/>
                           <incipit xml:lang="gez">
                           በስመ፡ <gap reason="ellipsis"/> ዛቲ፡ ጸሎት፡ መጽሐፈ፡ መግኃኒት፡ ወመጽሐፈ፡ ሕይወት፡ ዘትሰመይ፡ ልፋፈ፡ ጽድቅ፡
                       </incipit>
-                      <note>The name of the last owner <persName role="owner" ref="https://betamasaheft.eu/PRS12693WaldaHA">Walda Ḥawāryāt ʾAllaňtā</persName> is mentioned in <locus target="#9v #13v #28v #29r #29v #32v"/>.
-                    The name of the previous owner <persName role="owner" ref="https://betamasaheft.eu/PRS12694WaldaI">Walda ʾIyasus</persName> is mentioned in <locus target="#11v"/>.</note>
+                      <note>The name of the last owner <persName role="owner" ref="https://betamasaheft.eu/PRS12693WaldaHA"/> is mentioned in <locus target="#9v #13v #28v #29r #29v #32v"/>.
+                    The name of the previous owner <persName role="owner" ref="https://betamasaheft.eu/PRS12694WaldaI"/> is mentioned in <locus target="#11v"/>.</note>
                         </msItem>
                     </msContents>
                     <physDesc>
@@ -106,7 +106,7 @@
                             <item xml:id="a1">
                               <locus from="2r" to="3r"/>
                               <desc type="GuestText">
-                              <title type="incomplete" ref="https://betamasaheft.eu/LIT2509Weddas">Wǝddāse Māryām</title>
+                              <title type="incomplete" ref="https://betamasaheft.eu/LIT2509Weddas"/>
                            </desc>
                               <q xml:lang="gez"/>
                               <note>Incomplete, without the beginning and the ending.</note>
@@ -127,7 +127,7 @@
 
                     </physDesc>
                     <history>
-                      <acquisition>The manuscript was purchased from <persName ref="https://betamasaheft.eu/PRS12695Tudorovskaja">Tudorovskaja</persName> in <date>1962</date>.</acquisition>
+                      <acquisition>The manuscript was purchased from <persName ref="https://betamasaheft.eu/PRS12695Tudorovskaja"/> in <date>1962</date>.</acquisition>
                     </history>
                     <additional>
 
@@ -215,7 +215,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
 
             <t:creation/>

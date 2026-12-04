@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BAVet38"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 38</title>
+         <titleStmt>
             <title>Gospel of Luke, Gospel of John</title>
             <editor key="MV" corresp="https://betamasaheft.eu/team.html#MV" xml:id="MV">Massimo Villa</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -17,12 +17,12 @@
                </licence>
             </availability>
             <date>2017-01-05T07:37:37.552+02:00</date>
-         <date type="expanded">26.11.2026 at 19:16:28</date><date type="lastModified">5.1.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet38/main</idno><idno type="URI">https://betamasaheft.eu/BAVet38</idno><idno type="filename">BAVet38.xml</idno><idno type="ID">BAVet38</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:59:26</date><date type="lastModified">5.1.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet38/main</idno><idno type="URI">https://betamasaheft.eu/BAVet38</idno><idno type="filename">BAVet38.xml</idno><idno type="ID">BAVet38</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
           
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0003BAV">Biblioteca Apostolica Vaticana</repository>
+                  <repository ref="https://betamasaheft.eu/INS0003BAV"/>
                   <collection>Aethiopici</collection>
                   <idno facs="https://digi.vatlib.it/iiif/MSS_Vat.et.38/manifest.json" corresp="https://digi.vatlib.it/iiif/MSS_Vat.et.38/manifest.json">Aeth. 38</idno>
                </msIdentifier>
@@ -31,21 +31,19 @@
             
                   <msItem xml:id="ms_i1">
                      <locus from="1ra" to="168ra" facs="0003"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT1812GospelLuke">Wangel za-Luqās</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT1812GospelLuke"/>
                      <msItem xml:id="ms_i1.1">
                         <locus from="165ra" to="168ra" facs="0167"/>
-                        <title ref="https://betamasaheft.eu/LIT1812GospelLuke#TituliLuke">Wangel za-Luqās: Tituli of the Gospel of
-        Luke</title>
+                        <title ref="https://betamasaheft.eu/LIT1812GospelLuke#TituliLuke"/>
                      </msItem>
                   </msItem>
                   
                   <msItem xml:id="ms_i2">
                      <locus from="169ra" to="303vb" facs="0171"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT1693John">Gospel of John (Collection)</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT1693John"/>
                      <msItem xml:id="ms_i2.1">
                         <locus from="303ra" to="303vb" facs="0305"/>
-                        <title ref="https://betamasaheft.eu/LIT1693John#TituliJohn">Gospel of John (Collection): Tituli of the Gospel of
-        John</title>
+                        <title ref="https://betamasaheft.eu/LIT1693John#TituliJohn"/>
                      </msItem>
                      <colophon xml:lang="gez" xml:id="coloph1">
                         <locus from="304ra" to="0308" facs="0306"/>
@@ -315,7 +313,7 @@
                     
                         <item xml:id="e1">
                            <desc>The shelfmark of the Vatican Library <q xml:lang="la">Vat. | 38 | Aethiop.</q> is written on the cover, together with the coat of arms of 
-                              pope <persName ref="https://betamasaheft.eu/PRS7893PiusIX">Pius IX</persName>.</desc>
+                              pope <persName ref="https://betamasaheft.eu/PRS7893PiusIX"/>.</desc>
                         </item>
                         <item xml:id="e2">
                            <locus target="#Ir" facs="0002"/>
@@ -427,16 +425,16 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:particDesc>
             <t:listPerson>
                <t:person role="donor"/>
                <t:person>
-                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11369MekhaMa">Mǝkḥa Māryām</t:persName>
+                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11369MekhaMa"/>
                </t:person> 
                <t:person>
-                  <t:persName role="scribe" ref="https://betamasaheft.eu/PRS11363Galawde">Galāwdewos</t:persName>
+                  <t:persName role="scribe" ref="https://betamasaheft.eu/PRS11363Galawde"/>
                </t:person> 
                <t:person role="other"/>
             </t:listPerson>

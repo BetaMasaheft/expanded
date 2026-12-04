@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="EMIP00233"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Portland, Ethiopic Manuscript Imaging Project, Weiner Codex 74</title>
+         <titleStmt>
             <title xml:id="t1">Weiner Codex 74</title>
             <editor key="JS" corresp="https://betamasaheft.eu/team.html#JS" xml:id="JS">Jonah Sandford</editor>
             <editor key="RL" corresp="https://betamasaheft.eu/team.html#RL" xml:id="RL">Ralph Lee</editor>
@@ -21,7 +21,7 @@
                                                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 17:46:14</date><date type="lastModified">3.3.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00233/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00233</idno><idno type="filename">EMIP00233.xml</idno><idno type="ID">EMIP00233</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:59:20</date><date type="lastModified">3.3.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00233/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00233</idno><idno type="filename">EMIP00233.xml</idno><idno type="ID">EMIP00233</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
@@ -32,9 +32,8 @@
                <msContents>
                   <summary>Antiphonary for the Whole Year, Däggwa, ድጓ፡</summary>
                      <textLang mainLang="gez">Gǝ‘ǝz</textLang>
-                  <msItem xml:id="ms_i1"><locus from="1r" to="117r" facs="003"/><title type="complete" ref="https://betamasaheft.eu/LIT3178Deggwa">Dǝggʷā (general record for multiple-type collections)</title></msItem>
-                  <msItem xml:id="ms_i2"><locus from="117v" to="118v" facs="120"/><title><title type="complete" ref="https://betamasaheft.eu/LIT3178Deggwa#Haleta">Dǝggʷā (general record for multiple-type collections):
-        Table of melodic variations for the Hallelujah አንቀጸ፡ ሃሌታ፡</title></title></msItem>
+                  <msItem xml:id="ms_i1"><locus from="1r" to="117r" facs="003"/><title type="complete" ref="https://betamasaheft.eu/LIT3178Deggwa"/></msItem>
+                  <msItem xml:id="ms_i2"><locus from="117v" to="118v" facs="120"/><title><title type="complete" ref="https://betamasaheft.eu/LIT3178Deggwa#Haleta"/></title></msItem>
                   <msItem xml:id="ms_i3"><locus from="119r" facs="121"/><title>Mnemonic for distinguishing between the melodies of the hymns</title></msItem>
                   <msItem xml:id="ms_i4"><locus from="119v" to="120r" facs="122"/><title>Additional hymn</title><notatedMusic><desc> with musical notation</desc></notatedMusic></msItem>
                   <msItem xml:id="ms_i5"><locus from="121r" facs="123"/><title>Additional hymn</title><notatedMusic><desc>with musical notation</desc></notatedMusic></msItem>
@@ -169,9 +168,9 @@
                   </objectDesc>
                   <handDesc><handNote xml:id="h1" script="Ethiopic"><seg type="rubrication"><foreign xml:lang="gez">ማርያም፡</foreign></seg></handNote></handDesc>
                   <decoDesc>
-                    <decoNote type="miniature" xml:id="d1"><locus target="#22r" facs="024"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1062CoronationMary">Coronation of Mary</ref> interacts with four men</desc></decoNote>
-                    <decoNote type="miniature" xml:id="d2"><locus target="#64v" facs="067"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1099StMary">St Mary</ref> with arms folded across her chest stands under a canopy arch; a man, below, sleeps while an angel hovers over him and holds the shoulders of another man</desc></decoNote>
-                    <decoNote type="miniature" xml:id="d3"><locus target="#120v" facs="123"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan">Holy Man Portrait</ref> an Equestrian Saint trampling an enemy</desc></decoNote>
+                    <decoNote type="miniature" xml:id="d1"><locus target="#22r" facs="024"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1062CoronationMary"/> interacts with four men</desc></decoNote>
+                    <decoNote type="miniature" xml:id="d2"><locus target="#64v" facs="067"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1099StMary"/> with arms folded across her chest stands under a canopy arch; a man, below, sleeps while an angel hovers over him and holds the shoulders of another man</desc></decoNote>
+                    <decoNote type="miniature" xml:id="d3"><locus target="#120v" facs="123"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan"/> an Equestrian Saint trampling an enemy</desc></decoNote>
                   </decoDesc>
                   <additions><list>
                   <item xml:id="e1"><desc><locus target="#ir(ecto) #iiv(erso)" facs="001 003"/> blank</desc></item>
@@ -262,7 +261,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
       <calendarDesc>

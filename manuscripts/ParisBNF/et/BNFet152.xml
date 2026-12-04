@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFet152"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien 152</title>
+         <titleStmt>
             <title>
                <foreign xml:lang="la">Chaldeæ, seu æthiopicæ linguæ institutiones</foreign>
             </title>
@@ -16,12 +16,12 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">24.7.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet152/main</idno><idno type="URI">https://betamasaheft.eu/BNFet152</idno><idno type="filename">BNFet152.xml</idno><idno type="ID">BNFet152</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">24.7.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet152/main</idno><idno type="URI">https://betamasaheft.eu/BNFet152</idno><idno type="filename">BNFet152.xml</idno><idno type="ID">BNFet152</idno></publicationStmt>
       
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <idno facs="https://gallica.bnf.fr/ark:/12148/btv1b100931142" corresp="https://gallica.bnf.fr/ark:/12148/btv1b100931142">BnF Éthiopien 152</idno>
@@ -40,9 +40,9 @@
                   <summary/>
               
                   <msItem xml:id="ms_i1">
-                    <title type="complete">Copy of the Gǝʿǝz Grammar by <persName ref="https://betamasaheft.eu/PRS9769Vittori">Mariano Vittori</persName>
+                    <title type="complete">Copy of the Gǝʿǝz Grammar by <persName ref="https://betamasaheft.eu/PRS9769Vittori"/>
                      </title> 
-                    <note>This exemplar is dedicated to the cardinal <persName ref="https://betamasaheft.eu/PRS3079Cervini">Marcello Cervini</persName>.</note>
+                    <note>This exemplar is dedicated to the cardinal <persName ref="https://betamasaheft.eu/PRS3079Cervini"/>.</note>
                     
                     
                     
@@ -91,7 +91,7 @@
                   <origin>
                      <origDate when="1629-10" evidence="internal-date"/>
                   </origin>
-                  <provenance>From the library of <persName ref="https://betamasaheft.eu/PRS3151Colbert">Jean-Baptiste Colbert</persName>.</provenance>
+                  <provenance>From the library of <persName ref="https://betamasaheft.eu/PRS3151Colbert"/>.</provenance>
                </history>
          
                <additional>
@@ -174,7 +174,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="title" use="@subtype"><desc><list><item>title</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="title" use="@subtype"><desc><list><item>title</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords>
@@ -205,9 +205,9 @@
       </t:revisionDesc>
   </teiHeader><standOff><listRelation>
                         <relation name="saws:isDirectCopyOf" ref="http://purl.org/saws/ontology#isDirectCopyOf" active="https://betamasaheft.eu/BNFet152#ms_i1" passive="https://www.zotero.org/groups/358366/ethiostudies/items/tag/bm:Victorius1552Chaldeae">
-                           <desc>This manuscript was copied from the <date>1552</date> edition of <persName role="author" ref="https://betamasaheft.eu/PRS9769Vittori">Mariano Vittori</persName>'s work.
+                           <desc>This manuscript was copied from the <date>1552</date> edition of <persName role="author" ref="https://betamasaheft.eu/PRS9769Vittori"/>'s work.
                           There have been some mistakes in the copying of Ethiopic words, which can be either more and less correct than the printed text (the <date>1630</date> edition 
-                          available to <persName ref="https://betamasaheft.eu/PRS10747Zotenbe">Hermann Zotenberg</persName>).
+                          available to <persName ref="https://betamasaheft.eu/PRS10747Zotenbe"/>).
                           <bibl>
                                  <ptr target="bm:Victorius1630Chaldeae"/>
                               </bibl>

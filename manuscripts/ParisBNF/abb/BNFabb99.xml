@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFabb99"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien d'Abbadie 99</title>
+         <titleStmt>
             <title>Book of Enoch</title>
             <editor role="cataloguer" key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="ca-DN">Denis Nosnitsin</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,11 +14,11 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                   licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">25.2.2022</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb99/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb99</idno><idno type="filename">BNFabb99.xml</idno><idno type="ID">BNFabb99</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">25.2.2022</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb99/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb99</idno><idno type="filename">BNFabb99.xml</idno><idno type="ID">BNFabb99</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
               <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <collection>d'Abbadie</collection>
@@ -32,7 +32,7 @@
 
                   <msItem xml:id="ms_i1">
                             <locus from="1ra" to="75vb"/>
-                            <title type="complete" ref="https://betamasaheft.eu/LIT1340EnochE">(Ethiopic Book of) Enoch</title>
+                            <title type="complete" ref="https://betamasaheft.eu/LIT1340EnochE"/>
                             <textLang mainLang="gez"/>
                             <incipit xml:lang="gez">
                               ክፍል፡ ፩ቃለ፡ በረከት፡ ዘሄኖክ፡ ዘከመ፡ ባረከ፡ ኅሩያነ፡ ወጻድቃነ፡ እለ፡ ሀለዉ፡
@@ -225,10 +225,10 @@
                   <origin>
                      <origDate notBefore="1800" notAfter="1848" evidence="context">The first half of the
                        19th century, but before 1848.</origDate>
-                       According to <persName ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</persName>, the text was copied by an unnamed scribe
+                       According to <persName ref="https://betamasaheft.eu/PRS1071dAbbadi"/>, the text was copied by an unnamed scribe
                        under the supervision
-                       of his brother <persName ref="https://betamasaheft.eu/PRS1072dAbbadi">Arnauld [Michel] d’Abbadie [d’Arrast]</persName>, from a text that was approved and
-                       accepted by the church scholars of  <placeName ref="https://betamasaheft.eu/LOC3577Gondar">Gondar</placeName>.
+                       of his brother <persName ref="https://betamasaheft.eu/PRS1072dAbbadi"/>, from a text that was approved and
+                       accepted by the church scholars of  <placeName ref="https://betamasaheft.eu/LOC3577Gondar"/>.
                   The manuscript was in possession of <persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d'Abbadie</persName>.
                       </origin>
                 <acquisition>The manuscript entered the <placeName ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque
@@ -336,15 +336,15 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:particDesc>
            <t:listPerson>
                <t:person>
-                 <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                 <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
               </t:person>
               <t:person>
-                 <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                 <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                  </t:person>
 
             </t:listPerson>

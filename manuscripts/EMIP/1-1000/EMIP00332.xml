@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="EMIP00332"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Portland, Ethiopic Manuscript Imaging Project, Weiner Codex 142</title>
+         <titleStmt>
             <title xml:id="t1">Weiner Codex 142</title>
             <editor key="ABe" corresp="https://betamasaheft.eu/team.html#ABe" xml:id="ABe">Ashlee Benson</editor>
             <editor key="JS" corresp="https://betamasaheft.eu/team.html#JS" xml:id="JS">Jonah Sandford</editor>
@@ -20,7 +20,7 @@
                                                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 17:46:14</date><date type="lastModified">11.5.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00332/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00332</idno><idno type="filename">EMIP00332.xml</idno><idno type="ID">EMIP00332</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:59:20</date><date type="lastModified">11.5.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00332/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00332</idno><idno type="filename">EMIP00332.xml</idno><idno type="ID">EMIP00332</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
@@ -30,7 +30,7 @@
                </msIdentifier>
                <msContents>
                   <summary>Sword of the Trinity, ሠይፈ፡ ሥላሴ፡</summary>
-                  <msItem xml:id="ms_i1"><locus from="1r" to="63r" facs="003"/><title type="complete" ref="https://betamasaheft.eu/LIT2296Sayfas">Sayfa Śǝllāse</title>
+                  <msItem xml:id="ms_i1"><locus from="1r" to="63r" facs="003"/><title type="complete" ref="https://betamasaheft.eu/LIT2296Sayfas"/>
                      <textLang mainLang="gez">Gǝ‘ǝz</textLang>
                      <incipit xml:lang="gez">በስመ: አብ: ወወልድ: <gap reason="omitted"/>በስመ: አብ: ወወልድ: ወመንፈስ: ቅዱስ: እነቅህ። በስመ: አብ: ወወልድ: ወመንፈስ: ቅዱስ: እትነሣእ። በስመ: አብ: ወወልድ: ወመንፈስ: ቅዱስ: አአትብ። ገጽየ: በትእምርተ: መስቀል።<gap reason="omitted"/></incipit>
                   </msItem>
@@ -113,11 +113,11 @@
                   </handNote>
                   </handDesc>
                   <decoDesc>
-                      <decoNote type="miniature" xml:id="d1"><locus target="#iv(erso)" facs="002"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan">Holy Man Portrait</ref>,<persName ref="https://betamasaheft.eu/PRS4585Georgeo">St George of Lydda</persName> and the <term key="dragon" ana="#dragon"/></desc></decoNote>
+                      <decoNote type="miniature" xml:id="d1"><locus target="#iv(erso)" facs="002"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan"/>,<persName ref="https://betamasaheft.eu/PRS4585Georgeo"/> and the <term key="dragon" ana="#dragon"/></desc></decoNote>
                       <decoNote type="miniature" xml:id="d2"><locus target="#iir(ecto)" facs="002"/><desc> Two figures under a ḥaräg</desc></decoNote>
-                      <decoNote type="miniature" xml:id="d3"><locus target="#iiv(erso)" facs="003"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1005Crucifixion">Crucifixion of Jesus</ref></desc></decoNote>
-                      <decoNote type="miniature" xml:id="d4"><locus target="#63v" facs="066"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1031VirginAndChild">Virgin and Child</ref></desc></decoNote>
-                      <decoNote type="miniature" xml:id="d5"><locus target="#64r" facs="066"/><desc> Ornate <ref type="authFile" corresp="https://betamasaheft.eu/AT1071Cross">Cross</ref> Underneath is a pen trial by Gäbrä Mika’el</desc></decoNote>
+                      <decoNote type="miniature" xml:id="d3"><locus target="#iiv(erso)" facs="003"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1005Crucifixion"/></desc></decoNote>
+                      <decoNote type="miniature" xml:id="d4"><locus target="#63v" facs="066"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1031VirginAndChild"/></desc></decoNote>
+                      <decoNote type="miniature" xml:id="d5"><locus target="#64r" facs="066"/><desc> Ornate <ref type="authFile" corresp="https://betamasaheft.eu/AT1071Cross"/> Underneath is a pen trial by Gäbrä Mika’el</desc></decoNote>
                       <decoNote type="frame" xml:id="d6">
                       Decorative designs:
                       <locus target="#1r" facs="003"/> (ḥaräg);
@@ -240,7 +240,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
       <calendarDesc>

@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="work" xml:lang="en" xml:id="LIT1297Dersan"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Dǝrsāna Rufāʾel</title>
+         <titleStmt>
             <title xml:lang="gez" xml:id="t1">ድርሳነ፡ ሩፋኤል፡</title>
             <title xml:lang="gez" type="normalized" corresp="#t1">Dǝrsāna Rufāʾel</title>
             <title xml:lang="en" corresp="#t1">Homiletic dossier in honour of the Archangel Raphael</title>
@@ -18,7 +18,7 @@
                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 16:21:02</date><date type="lastModified">20.12.2024</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT1297Dersan/main</idno><idno type="URI">https://betamasaheft.eu/LIT1297Dersan</idno><idno type="filename">LIT1297Dersan.xml</idno><idno type="ID">LIT1297Dersan</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:11:03</date><date type="lastModified">20.12.2024</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT1297Dersan/main</idno><idno type="URI">https://betamasaheft.eu/LIT1297Dersan</idno><idno type="filename">LIT1297Dersan.xml</idno><idno type="ID">LIT1297Dersan</idno></publicationStmt>
          <sourceDesc>
             <p>Work of the literatures of Ethiopia and Eritrea</p>
             <p>A TEI file converted from the ETHIO-authority google spreadsheet</p>
@@ -83,7 +83,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="chapter" use="@subtype"><citeStructure match="t:div" unit="chapter" use="@subtype"><desc><list><item>MiracleImage</item><item>MiracleSeaMonster</item><item>MiracleConstantine</item><item>MiracleTobias</item></list></desc></citeStructure><desc><list><item>LIT7214HomilyJCRuf</item><item>Miracles</item><item>LIT2387Taamme</item><item>LIT7161MRWomb</item><item>LIT7162MRTheophilus</item><item>LIT7163MRKidnapping</item><item>LIT7164MRWhale</item><item>LIT7165MRThief</item><item>LIT7166MRDeacon</item><item>LIT7167MRHealing</item><item>LIT7168MRWidow</item><item>LIT7169MRChurch</item><item>LIT7215HistoryRuf</item><item>LIT7216HistoryJCRuf</item><item>LIT6633SalRufMastafessehe</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="chapter" use="@subtype"><citeStructure match="t:div" unit="chapter" use="@subtype"><desc><list><item>MiracleImage</item><item>MiracleSeaMonster</item><item>MiracleConstantine</item><item>MiracleTobias</item></list></desc></citeStructure><desc><list><item>LIT7214HomilyJCRuf</item><item>Miracles</item><item>LIT2387Taamme</item><item>LIT7161MRWomb</item><item>LIT7162MRTheophilus</item><item>LIT7163MRKidnapping</item><item>LIT7164MRWhale</item><item>LIT7165MRThief</item><item>LIT7166MRDeacon</item><item>LIT7167MRHealing</item><item>LIT7168MRWidow</item><item>LIT7169MRChurch</item><item>LIT7215HistoryRuf</item><item>LIT7216HistoryJCRuf</item><item>LIT6633SalRufMastafessehe</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage>
            <t:language ident="en">English</t:language>
@@ -147,7 +147,7 @@
                   <t:div type="textpart" subtype="chapter" xml:id="MiracleImage">
                      <t:label>On creating a large image of Raphael</t:label>
                      <t:note>
-                        The following incipit is taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BAVet130">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 130</t:ref> according to <t:bibl><t:ptr target="bm:GrebTiss1935Codices"/>
+                        The following incipit is taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BAVet130"/> according to <t:bibl><t:ptr target="bm:GrebTiss1935Codices"/>
                            <t:citedRange unit="page">522</t:citedRange></t:bibl>.
                      </t:note>
                      <t:ab>
@@ -158,8 +158,8 @@
                   </t:div>
                   <t:div type="textpart" subtype="chapter" xml:id="MiracleSeaMonster">
                      <t:label>Miracle of the keeper of a church, who was carried away by a sea monster</t:label>
-                     <t:note>This miracle is different from <t:ref type="work" corresp="https://betamasaheft.eu/LIT7164MRWhale">Dǝrsāna Rufāʾel element t:div with id LIT7164MRWhale</t:ref>, where a king is swallowed by a sea monster.
-                        The following incipit is taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BAVet130">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 130</t:ref> according to <t:bibl><t:ptr target="bm:GrebTiss1935Codices"/>
+                     <t:note>This miracle is different from <t:ref type="work" corresp="https://betamasaheft.eu/LIT7164MRWhale"/>, where a king is swallowed by a sea monster.
+                        The following incipit is taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BAVet130"/> according to <t:bibl><t:ptr target="bm:GrebTiss1935Codices"/>
                            <t:citedRange unit="page">522</t:citedRange></t:bibl>.
                      </t:note>
                      <t:ab>
@@ -171,7 +171,7 @@
                   <t:div type="textpart" subtype="chapter" xml:id="MiracleConstantine">
                      <t:label>On how Raphael appeared to emperor Constantine</t:label>
                      <t:note>
-                        The following incipit is taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BAVet130">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 130</t:ref> according to <t:bibl><t:ptr target="bm:GrebTiss1935Codices"/>
+                        The following incipit is taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BAVet130"/> according to <t:bibl><t:ptr target="bm:GrebTiss1935Codices"/>
                            <t:citedRange unit="page">523</t:citedRange></t:bibl>.
                      </t:note>
                      <t:ab>
@@ -183,7 +183,7 @@
                   <t:div type="textpart" subtype="chapter" xml:id="MiracleTobias">
                      <t:label>Miracle of Tobias</t:label>
                      <t:note>
-                        The following incipit is taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BAVet130">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 130</t:ref> according to <t:bibl><t:ptr target="bm:GrebTiss1935Codices"/>
+                        The following incipit is taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BAVet130"/> according to <t:bibl><t:ptr target="bm:GrebTiss1935Codices"/>
                            <t:citedRange unit="page">523</t:citedRange></t:bibl>.
                      </t:note>
                      <t:ab>
@@ -197,7 +197,7 @@
                
                <t:div type="textpart" subtype="chapter" xml:lang="gez" xml:id="LIT2387Taamme">
                   <t:label>Second collection of miracles of the archangel Raphael</t:label>
-                  <t:note>This collection also has an independent circulation (see <t:ref type="mss" corresp="https://betamasaheft.eu/ANLcr3">Rome, Biblioteca dell’Accademia Nazionale dei Lincei, Conti Rossini 3</t:ref>).</t:note>
+                  <t:note>This collection also has an independent circulation (see <t:ref type="mss" corresp="https://betamasaheft.eu/ANLcr3"/>).</t:note>
                </t:div>
                <t:div type="textpart" subtype="chapter" xml:lang="gez" xml:id="LIT7161MRWomb">
                   <t:label>Miracle of the power of St Raphael to loosen the womb</t:label>
@@ -225,7 +225,7 @@
                </t:div>
                <t:div type="textpart" subtype="chapter" xml:lang="gez" xml:id="LIT7169MRChurch">
                   <t:label>Miracle of the construction of the church of Raphael in Amḥarā</t:label>
-                  <t:note>This miracle is different from <t:ref type="work" corresp="https://betamasaheft.eu/LIT7215HistoryRuf">Dǝrsāna Rufāʾel element t:div with id LIT7215HistoryRuf</t:ref>.</t:note>
+                  <t:note>This miracle is different from <t:ref type="work" corresp="https://betamasaheft.eu/LIT7215HistoryRuf"/>.</t:note>
                </t:div> 
                
                <t:div type="textpart" subtype="chapter" xml:lang="gez" xml:id="LIT7215HistoryRuf">

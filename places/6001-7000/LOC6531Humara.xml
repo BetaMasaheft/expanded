@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en" xml:id="LOC6531Humara"><teiHeader xml:base="https://betamasaheft.eu/">
         <fileDesc>
-            <titleStmt><title type="full">Humarā</title>
+            <titleStmt>
                 <title>Humarā</title>
                 <editor key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="AB">Alessandro Bausi</editor>
                 <funder>Akademie der Wissenschaften in Hamburg</funder>
@@ -16,7 +16,7 @@
                             4.0. 
                     </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 19:25:45</date><date type="lastModified">28.2.2025</date><idno type="collection">places</idno><idno type="url">https://betamasaheft.eu/places/LOC6531Humara/main</idno><idno type="URI">https://betamasaheft.eu/LOC6531Humara</idno><idno type="filename">LOC6531Humara.xml</idno><idno type="ID">LOC6531Humara</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 12:08:32</date><date type="lastModified">28.2.2025</date><idno type="collection">places</idno><idno type="url">https://betamasaheft.eu/places/LOC6531Humara/main</idno><idno type="URI">https://betamasaheft.eu/LOC6531Humara</idno><idno type="filename">LOC6531Humara.xml</idno><idno type="ID">LOC6531Humara</idno></publicationStmt>
             <sourceDesc>
                 <p>A TEI file converted from the ETHIO-authority google spreadsheet</p>
             </sourceDesc>
@@ -80,7 +80,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
             <t:langUsage><t:language ident="en">English</t:language><t:language ident="am">Amharic</t:language></t:langUsage>
         <calendarDesc>
@@ -109,8 +109,8 @@
                 <t:place type="town">
                     <t:placeName xml:id="n1" xml:lang="am">ሁመራ፡</t:placeName>
                     <t:placeName corresp="#n1" xml:lang="am" type="normalized">Humarā</t:placeName>
-                    <t:country ref="https://betamasaheft.eu/LOC3010Ethiop">Ethiopia</t:country>
-                    <t:region notBefore="1991" type="RegionalState" ref="https://betamasaheft.eu/LOC6583WestTegray">Mǝʿrābāwi Tǝgrāy</t:region>  
+                    <t:country ref="https://betamasaheft.eu/LOC3010Ethiop"/>
+                    <t:region notBefore="1991" type="RegionalState" ref="https://betamasaheft.eu/LOC6583WestTegray"/>  
                 </t:place>
                 
             </t:listPlace>

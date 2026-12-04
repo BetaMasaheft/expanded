@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="work" xml:lang="en" xml:id="LIT6971YahegennaYaserat"><teiHeader>
         <fileDesc>
-            <titleStmt><title type="full">Ya-ḥǝgǝnnā ya-śǝrʿat maṣḥaf</title>
+            <titleStmt>
                 <title xml:lang="am" xml:id="t1">የሕግና፡ የሥርዐት፡ መጽሐፍ፡</title>
                 <title xml:lang="am" corresp="#t1" type="normalized">Ya-ḥǝgǝnnā ya-śǝrʿat maṣḥaf</title>
                 <title xml:lang="en" xml:id="t2">Amharic version of the Maṣḥafa śǝrʿat (Book of orders)</title>
@@ -17,7 +17,7 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                                 licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 16:21:20</date><date type="lastModified">26.4.2024</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT6971YahegennaYaserat/main</idno><idno type="URI">https://betamasaheft.eu/LIT6971YahegennaYaserat</idno><idno type="filename">LIT6971YahegennaYaserat.xml</idno><idno type="ID">LIT6971YahegennaYaserat</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 10:11:23</date><date type="lastModified">26.4.2024</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT6971YahegennaYaserat/main</idno><idno type="URI">https://betamasaheft.eu/LIT6971YahegennaYaserat</idno><idno type="filename">LIT6971YahegennaYaserat.xml</idno><idno type="ID">LIT6971YahegennaYaserat</idno></publicationStmt>
             <sourceDesc>
                 <listWit>
                     <witness corresp="https://betamasaheft.eu/BLorient13278"><idno>BL Oriental 13278</idno></witness>
@@ -81,13 +81,12 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="div" unit="incipit" use="@subtype"><desc><list><item>incipit</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="div" unit="incipit" use="@subtype"><desc><list><item>incipit</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
         <profileDesc>
             <creation/>
             <abstract>
                 <p>Amharic version of the <ref type="work" corresp="https://betamasaheft.eu/LIT1968Mashaf">Maṣḥafa śǝrʿat</ref> possibly also with comments
-                    similar to <ref type="work" corresp="https://betamasaheft.eu/LIT5933CommMuallaqa">Amharic Commentary on the Introductory Rite to the Miracles
-        of Mary</ref>.</p>
+                    similar to <ref type="work" corresp="https://betamasaheft.eu/LIT5933CommMuallaqa"/>.</p>
             </abstract>
             <textClass>
                 <keywords>
@@ -119,15 +118,14 @@
         </revisionDesc>
     </teiHeader><standOff><listRelation>
                     <relation name="dc:relation" ref="http://purl.org/dc/terms/relation" active="https://betamasaheft.eu/LIT6971YahegennaYaserat" passive="https://betamasaheft.eu/LIT5933CommMuallaqa"><desc>Similar 
-                        to <ref type="work" corresp="https://betamasaheft.eu/LIT5933CommMuallaqa">Amharic Commentary on the Introductory Rite to the Miracles
-        of Mary</ref>.</desc></relation>
+                        to <ref type="work" corresp="https://betamasaheft.eu/LIT5933CommMuallaqa"/>.</desc></relation>
                 </listRelation></standOff><text>
         <body>
             <div type="bibliography">
                 
             </div>
             <div xml:lang="am" type="edition" xml:id="div2LIT6971YahegennaYaserat">
-                <note>The following incipit is taken from <ref type="mss" corresp="https://betamasaheft.eu/BLorient13278">London, British Library, BL Oriental 13278</ref> as quoted in
+                <note>The following incipit is taken from <ref type="mss" corresp="https://betamasaheft.eu/BLorient13278"/> as quoted in
                     <bibl><ptr target="bm:Strelcyn1978BritishLibrary"/><citedRange unit="page">56-57</citedRange></bibl>.</note>
                 <div type="textpart" subtype="incipit">
                     <ab>በስመ፡ <gap reason="ellipsis"/> በዚህቺ፡ በቅድስት፡ ሥላሴ፡ ሠራነ፡ መስሪነታቺው፡ ፩አምላክ፡ በሚባል፡ አንደነታቺው፡ አብ፡ 

@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="EMIP02285"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Portland, Ethiopic Manuscript Imaging Project, Weiner Codex 279</title>
+         <titleStmt>
             <title xml:id="t1">Weiner Codex 279</title>
             <editor key="JS" corresp="https://betamasaheft.eu/team.html#JS" xml:id="JS">Jonah Sandford</editor>
             <editor key="RL" corresp="https://betamasaheft.eu/team.html#RL" xml:id="RL">Ralph Lee</editor>
@@ -20,7 +20,7 @@
                                                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 17:46:14</date><date type="lastModified">16.12.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP02285/main</idno><idno type="URI">https://betamasaheft.eu/EMIP02285</idno><idno type="filename">EMIP02285.xml</idno><idno type="ID">EMIP02285</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:59:20</date><date type="lastModified">16.12.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP02285/main</idno><idno type="URI">https://betamasaheft.eu/EMIP02285</idno><idno type="filename">EMIP02285.xml</idno><idno type="ID">EMIP02285</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
@@ -32,7 +32,7 @@
                   <summary>F<locus target="#1r"/></summary>
                   <msItem xml:id="ms_i1">
                     <locus from="1r" to="81v" facs="003"/>
-                    <title type="complete" ref="https://betamasaheft.eu/LIT3575Mashaf">Maṣḥafa saʿātāt</title>
+                    <title type="complete" ref="https://betamasaheft.eu/LIT3575Mashaf"/>
                     <textLang mainLang="gez">Gǝ'ǝz</textLang>
                   </msItem>
                </msContents>
@@ -138,11 +138,11 @@
                   </seg>
                 </handNote></handDesc>
                   <decoDesc>
-                    <decoNote type="miniature" xml:id="d1"><locus target="#1r" facs="003"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1105HolyWoman">Holy Woman</ref> (<persName ref="https://betamasaheft.eu/PRS6819Mary">St Mary</persName>?)and <ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan">Holy Man Portrait</ref>, painted over text</desc></decoNote>
-                    <decoNote type="miniature" xml:id="d2"><locus target="#1r" facs="003"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1031VirginAndChild">Virgin and Child</ref> with two <term key="angel" ana="#angel"/>, painted over text</desc></decoNote>
-                    <decoNote type="miniature" xml:id="d3"><locus target="#20r" facs="022"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan">Holy Man Portrait</ref>,<persName ref="https://betamasaheft.eu/PRS4585Georgeo">St George of Lydda</persName> and the <term key="dragon" ana="#dragon"/>, rainted over text</desc></decoNote>
-                    <decoNote type="miniature" xml:id="d4"><locus target="#40r" facs="042"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1041HolyMen">Holy Men Potrait</ref>Three figures: 1. a saint offering a blessing; 2. a person holding a handkerchief; 3. a person folding a handcross and a handkerchief, painted over text</desc></decoNote>
-                    <decoNote type="miniature" xml:id="d5"><locus target="#82v" facs="085"/><desc>Two <ref type="authFile" corresp="https://betamasaheft.eu/AT1041HolyMen">Holy Men Potrait</ref> holding handcrosses and prayer staffs, painted over text</desc></decoNote>
+                    <decoNote type="miniature" xml:id="d1"><locus target="#1r" facs="003"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1105HolyWoman"/> (<persName ref="https://betamasaheft.eu/PRS6819Mary"/>?)and <ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan"/>, painted over text</desc></decoNote>
+                    <decoNote type="miniature" xml:id="d2"><locus target="#1r" facs="003"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1031VirginAndChild"/> with two <term key="angel" ana="#angel"/>, painted over text</desc></decoNote>
+                    <decoNote type="miniature" xml:id="d3"><locus target="#20r" facs="022"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan"/>,<persName ref="https://betamasaheft.eu/PRS4585Georgeo"/> and the <term key="dragon" ana="#dragon"/>, rainted over text</desc></decoNote>
+                    <decoNote type="miniature" xml:id="d4"><locus target="#40r" facs="042"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1041HolyMen"/>Three figures: 1. a saint offering a blessing; 2. a person holding a handkerchief; 3. a person folding a handcross and a handkerchief, painted over text</desc></decoNote>
+                    <decoNote type="miniature" xml:id="d5"><locus target="#82v" facs="085"/><desc>Two <ref type="authFile" corresp="https://betamasaheft.eu/AT1041HolyMen"/> holding handcrosses and prayer staffs, painted over text</desc></decoNote>
                     <decoNote type="frame" xml:id="d6">
                       Decorative designs:
                       <locus target="#1r #10r #59v" facs="003 012 062"/>, ornamental band;
@@ -243,7 +243,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language></t:langUsage>
       <calendarDesc>

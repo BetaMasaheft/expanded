@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BAVet50"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 50</title>
+         <titleStmt>
             <title>
                Prayer of Our Lady Mary in the country of Bartos, ʾAnqaṣa bǝrhān, Prayers of Our Lady Mary to the Christ Child, Magical prayers, Ṣalot za-ʾǝgzǝʾtǝna 
                Māryām ba-Dabra Golgotā, Nǝgǝranni sǝmaka, Prayer of Our Lady Mary in Egypt to heal Joseph's cough
@@ -20,12 +20,12 @@
                </licence>
             </availability>
             <date>2017-02-03T10:57:37.552+02:00</date>
-         <date type="expanded">26.11.2026 at 19:16:28</date><date type="lastModified">3.2.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet50/main</idno><idno type="URI">https://betamasaheft.eu/BAVet50</idno><idno type="filename">BAVet50.xml</idno><idno type="ID">BAVet50</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:59:26</date><date type="lastModified">3.2.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet50/main</idno><idno type="URI">https://betamasaheft.eu/BAVet50</idno><idno type="filename">BAVet50.xml</idno><idno type="ID">BAVet50</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
           
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0003BAV">Biblioteca Apostolica Vaticana</repository>
+                  <repository ref="https://betamasaheft.eu/INS0003BAV"/>
                   <collection>Aethiopici</collection>
                   <idno>Aeth. 50</idno>
                </msIdentifier>
@@ -34,7 +34,7 @@
             
                   <msItem xml:id="ms_i1">
                      <locus from="3" to="34"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT1201Bartos">Bārtos</title> 
+                     <title type="complete" ref="https://betamasaheft.eu/LIT1201Bartos"/> 
                      <bibl> 
                         <ptr target="bm:ContiRossini1896Vergine"/>
                         <citedRange>461-479</citedRange>
@@ -43,7 +43,7 @@
                   
                   <msItem xml:id="ms_i2">
                      <locus from="34" to="46v"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT1113Anqasa">ʾAnqaṣa bǝrhān</title> 
+                     <title type="complete" ref="https://betamasaheft.eu/LIT1113Anqasa"/> 
                      <note>The praises are preceded by the following introduction: 
                         <q xml:lang="gez">ኣውሎግሶን፡ ኪርዮን፡ ኢየሱስ፡ ክርስቶስ፡ ለይኩን፡ ብርሃኑ፡ ለእግዚኣብሔር፡ አምላክነ፡ ላዕሌነ፡ ወይሰርሕ፡ ለነ፡ ኵሎ፡ 
                               <sic>ተግበረ፡</sic>
@@ -137,7 +137,7 @@
                   
                   <msItem xml:id="ms_i8">
                      <locus from="59r" to="85r"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT2246salotz">Ṣalot za-ʾǝgzǝʾtǝna Māryām ba-Dabra Golgotā</title> 
+                     <title type="complete" ref="https://betamasaheft.eu/LIT2246salotz"/> 
                      <incipit xml:lang="gez">
                         በስመ፡ ኣብ፡ <gap reason="omitted" extent="unknown" resp="bm:GrebTiss1935Codices"/> ጸሎት፡ 
                            <sic>ዘእግዚእትነ፡</sic>
@@ -199,7 +199,7 @@
                   
                   <msItem xml:id="ms_i10">
                      <locus from="98r" to="101r"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT3138Negeranni">Nǝgǝranni sǝmaka</title> 
+                     <title type="complete" ref="https://betamasaheft.eu/LIT3138Negeranni"/> 
                   </msItem>
                   
                   <msItem xml:id="ms_i11">
@@ -400,7 +400,7 @@
                      <list>
                         <item xml:id="e1">
                            <locus target="#Ir"/>
-                           <desc>The title of the book <q xml:lang="it">Orationi della madonna</q> was written by <persName ref="https://betamasaheft.eu/PRS11238Contelori">Felice Contelori</persName>. 
+                           <desc>The title of the book <q xml:lang="it">Orationi della madonna</q> was written by <persName ref="https://betamasaheft.eu/PRS11238Contelori"/>. 
                            </desc>
                         </item>
                      </list>
@@ -509,16 +509,16 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:particDesc>
             <t:listPerson>
                <t:person role="donor"/>
                <t:person>
-                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11501Bakimos">Bakimos</t:persName>
+                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11501Bakimos"/>
                </t:person> 
                <t:person>
-                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11502Zaiyasus">Zaʾiyasus</t:persName>
+                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11502Zaiyasus"/>
                </t:person> 
                <t:person role="owner"/>
                <t:person role="other"/>

@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BAVet196"><teiHeader>
         <fileDesc>
-            <titleStmt><title type="full">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 196</title>
+            <titleStmt>
                 <title>Sane Golgotā, Tǝmhǝrta ḫǝbuʿāt, Malkǝʾa Māryām</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="AD" corresp="https://betamasaheft.eu/team.html#AD" xml:id="AD">Augustine Dickinson</editor>
@@ -15,11 +15,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                                 licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 19:16:28</date><date type="lastModified">16.10.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet196/main</idno><idno type="URI">https://betamasaheft.eu/BAVet196</idno><idno type="filename">BAVet196.xml</idno><idno type="ID">BAVet196</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:59:26</date><date type="lastModified">16.10.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet196/main</idno><idno type="URI">https://betamasaheft.eu/BAVet196</idno><idno type="filename">BAVet196.xml</idno><idno type="ID">BAVet196</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0003BAV">Biblioteca Apostolica Vaticana</repository>
+                        <repository ref="https://betamasaheft.eu/INS0003BAV"/>
                         <collection>Aethiopici</collection>
                         <idno>Aeth. 196</idno>
                     </msIdentifier>
@@ -56,20 +56,20 @@
 
                         <msItem xml:id="p1_i1">
                           <locus from="3r" to="25v"/>
-                          <title type="complete" ref="https://betamasaheft.eu/LIT2246salotz">Ṣalot za-ʾǝgzǝʾtǝna Māryām ba-Dabra Golgotā</title>
+                          <title type="complete" ref="https://betamasaheft.eu/LIT2246salotz"/>
                           <textLang mainLang="gez"/>
                           <incipit xml:lang="gez">በስመ፡ አብ፡ <gap reason="ellipsis" extent="unknown" resp="bm:GrebTiss1935Codices"/> ዛቲ፡ ጸሎት፡ ዘእግዝእትነ<supplied reason="omitted">፡</supplied> ቅድስት፡ ድንግል፡ ማርያም፡ እሙ፡ ለብርሃን፡ እንተ፡ ጸሐፋ፡ አብሮኮሮስ፡ ረድአ፡ ዮሐንስ፡</incipit>
                         </msItem>
 
                         <msItem xml:id="p1_i2">
                           <locus from="25v" to="34v"/>
-                          <title type="complete" ref="https://betamasaheft.eu/LIT2444Temher">Tǝmhǝrta ḫǝbuʾāt</title>
+                          <title type="complete" ref="https://betamasaheft.eu/LIT2444Temher"/>
                           <textLang mainLang="gez"/>
                         </msItem>
 
                         <msItem xml:id="p1_i3">
                           <locus from="34v" to="52v"/>
-                          <title type="complete" ref="https://betamasaheft.eu/LIT2891RepCh172">Malkǝʾa Māryām</title>
+                          <title type="complete" ref="https://betamasaheft.eu/LIT2891RepCh172"/>
                           <textLang mainLang="gez"/>
                         </msItem>
 
@@ -190,14 +190,14 @@
                             <item xml:id="e2">
                               <locus target="#13v #24v"/>
                               <desc>
-                                The name <persName role="owner" ref="https://betamasaheft.eu/PRS13202Gabra">Gabra Śǝllāse</persName> is mentioned.
+                                The name <persName role="owner" ref="https://betamasaheft.eu/PRS13202Gabra"/> is mentioned.
                               </desc>
                             </item>
 
                             <item xml:id="e3">
                               <locus target="#1r"/>
                               <desc>
-                                The name <persName role="owner" ref="https://betamasaheft.eu/PRS13203Walda">Walda Giyorgis</persName> is mentioned.
+                                The name <persName role="owner" ref="https://betamasaheft.eu/PRS13203Walda"/> is mentioned.
                               </desc>
                             </item>
 
@@ -216,7 +216,7 @@
 
                         <msItem xml:id="p2_i1">
                           <locus from="55r" to="77v"/>
-                          <title type="complete" ref="https://betamasaheft.eu/LIT2866RepCh147">Malkǝʾa Giyorgis</title>
+                          <title type="complete" ref="https://betamasaheft.eu/LIT2866RepCh147"/>
                           <textLang mainLang="gez"/>
                         </msItem>
 
@@ -344,7 +344,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <profileDesc>
             <creation/>
             <abstract>

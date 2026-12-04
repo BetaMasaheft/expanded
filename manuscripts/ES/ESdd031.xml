@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="ESdd031"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Bǝḥerāwi Kǝllǝlāwi Mangǝśti Tǝgrāy, Dabra Dāmmo ʾAbuna ʾAragāwi, C3-IV-291</title>
+         <titleStmt>
             <title>Maṣḥafa saʿātāt  ‘Book of the Hours’,  Marḥa ʿǝwwurān ‘Guide for the Blind’,  Tārika Walda ʾAmid</title>
             <editor role="cataloguer" key="MK" corresp="https://betamasaheft.eu/team.html#MK" xml:id="ca-MK">Magdalena Krzyzanowska</editor>
             <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
@@ -16,11 +16,11 @@
             under the Creative Commons Attribution-ShareAlike 4.0.</licence>
             </availability>
             
-         <date type="expanded">26.11.2026 at 18:06:16</date><date type="lastModified">26.3.2026</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ESdd031/main</idno><idno type="URI">https://betamasaheft.eu/ESdd031</idno><idno type="filename">ESdd031.xml</idno><idno type="ID">ESdd031</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:08:45</date><date type="lastModified">26.3.2026</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ESdd031/main</idno><idno type="URI">https://betamasaheft.eu/ESdd031</idno><idno type="filename">ESdd031.xml</idno><idno type="ID">ESdd031</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0105DD">Dabra Dāmmo ʾAbuna ʾAragāwi</repository>                  
+                  <repository ref="https://betamasaheft.eu/INS0105DD"/>                  
                   <idno facs="DD/031/DD-031" n="219" corresp="https://betamasaheft.eu/api/iiif/ESdd031/manifest">C3-IV-291</idno>
                   <altIdentifier>
                      <collection>Ethio-SPaRe</collection>
@@ -35,12 +35,12 @@
                   
                   <msItem xml:id="ms_i1">
                      <locus from="5r" to="78v"/>
-                     <title ref="https://betamasaheft.eu/LIT3575Mashaf">Maṣḥafa saʿātāt</title>
+                     <title ref="https://betamasaheft.eu/LIT3575Mashaf"/>
                   </msItem>
                   
                   <msItem xml:id="ms_i2">
                      <locus from="79r" to="121r"/>
-                     <title ref="https://betamasaheft.eu/LIT7679MarhaEwur">Marḥa ʿǝwwurān</title>
+                     <title ref="https://betamasaheft.eu/LIT7679MarhaEwur"/>
                      
                      <note>The text is divided into two parts, each starting with a date, though the dates do not match exactly. 1) <locus target="#79ra"/>: <date calendar="creation" when="7569" when-custom="2076" evidence="internal"> 7569 ʿamata śǝggāwe ‘year of the
                            Incarnation’</date> (most likely the scribe meant the year of Incarnation <date calendar="ethiopian" when="1569" when-custom="2076" evidence="internal">1569, i.e., 1576 A.D.</date>), and 
@@ -52,56 +52,50 @@
                         on the death of Yǝsḥaq, 
                         <locus target="#81ra"/> on killing of ‘ʾAboli Gāllā’, 
                         <locus target="#82ra"/> on campaign to Kʷārā, on the coming of Žān Medā, 
-                        <locus target="#83ra"/> on the death of Queen <persName ref="https://betamasaheft.eu/PRS1429AdmasMo">ʾAdmās Mogasā</persName>, 
-                        <locus target="#83vb"/> on the enthronement of Ḥaḍe <persName ref="https://betamasaheft.eu/PRS10194Yaeqob">Yāʿqob</persName>, 
-                        <locus target="#84vb"/> on the argument between Ḥaḍe <persName ref="https://betamasaheft.eu/PRS10198Yaeqob">Yāʿqob</persName> and Rās <persName ref="https://betamasaheft.eu/PRS2226Atnatewo">ʾAtnātewos</persName>, 
-                        <locus target="#85rb"/> on the death of Ḥaḍe <persName ref="https://betamasaheft.eu/PRS10513Zadenge">Zadǝngǝl</persName>, 
-                        <locus target="#86ra"/> on the victory of Ḥaḍe <persName ref="https://betamasaheft.eu/PRS9038Susenyos">Susǝnyos</persName> over Wǝr(ǝ)nšo (Oromo), 
-                        <locus target="#92va"/> on the death of <persName ref="https://betamasaheft.eu/PRS9038Susenyos">Susǝnyos</persName> and the enthronement of <persName ref="https://betamasaheft.eu/PRS4015Fasilada">Fāsiladas</persName>. 
+                        <locus target="#83ra"/> on the death of Queen <persName ref="https://betamasaheft.eu/PRS1429AdmasMo"/>, 
+                        <locus target="#83vb"/> on the enthronement of Ḥaḍe <persName ref="https://betamasaheft.eu/PRS10194Yaeqob"/>, 
+                        <locus target="#84vb"/> on the argument between Ḥaḍe <persName ref="https://betamasaheft.eu/PRS10198Yaeqob"/> and Rās <persName ref="https://betamasaheft.eu/PRS2226Atnatewo"/>, 
+                        <locus target="#85rb"/> on the death of Ḥaḍe <persName ref="https://betamasaheft.eu/PRS10513Zadenge"/>, 
+                        <locus target="#86ra"/> on the victory of Ḥaḍe <persName ref="https://betamasaheft.eu/PRS9038Susenyos"/> over Wǝr(ǝ)nšo (Oromo), 
+                        <locus target="#92va"/> on the death of <persName ref="https://betamasaheft.eu/PRS9038Susenyos"/> and the enthronement of <persName ref="https://betamasaheft.eu/PRS4015Fasilada"/>. 
                         Some other historical records, in smaller script, by the same and various hand(s) are inserted beside and below the
                         main text on <locus target="#79va #82vb #95va #96rab"/>.</note>
                   </msItem>
                   
                   <msItem xml:id="ms_i3">
                      <locus from="122ra" to="218vb"/>
-                     <title type="incomplete" ref="https://betamasaheft.eu/LIT7447AbrTarWA">Abridged Version of the Tārika Walda ʾAmid (β-recension)</title>
+                     <title type="incomplete" ref="https://betamasaheft.eu/LIT7447AbrTarWA"/>
                      <msItem xml:id="ms_i3.1">
                         <locus from="122ra1" to="122ra4"/>
-                        <title type="complete" ref="https://betamasaheft.eu/LIT7447AbrTarWA#Preface">Abridged Version of the Tārika Walda ʾAmid
-        (β-recension): Attribution to the author by the translator.</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT7447AbrTarWA#Preface"/>
                         <incipit xml:lang="gez">በስመ፡ እግዚአብሔር፡ መሐሪ፡ ወመስተሣህል፡ ንጽሕፍ፡ መጽሐፈ፡ ታሪ<sic>ክ</sic>፡
                            <persName ref="https://betamasaheft.eu/PRS4711Giyorgis">ወልደ፡ አሚድ፡</persName></incipit> 
                      </msItem>
                      <msItem xml:id="ms_i3.2">
                            <locus from="122ra5" to="122va6"/>
-                        <title type="incomplete" ref="https://betamasaheft.eu/LIT7447AbrTarWA#TentaFetrat">Abridged Version of the Tārika Walda ʾAmid
-        (β-recension): Summary on the creation</title>
+                        <title type="incomplete" ref="https://betamasaheft.eu/LIT7447AbrTarWA#TentaFetrat"/>
                            <incipit xml:lang="gez">ይቤ፡ ከመ፡ ቃለ፡ ኦሪት፡ በዕለት፡ እሑድ፡ ፈጠረ፡ ፰ስርዋተ፡ አሐዱ፡ በነቢብ፡ ፯፡ በአርምሞ፡ ዘውእቶሙ፡ ሰማይ፡ ወምድር፡ ማይ፡ 
                               ወነፍስ፡ እሳት፡ መመላእክት፡ ጽልመት፡ ወብርሃን፡</incipit>
                            <explicit xml:lang="gez">ወፍና፡ ሰርክ፡ ስሕቱ፡ ወወፅኡ፤ ወዕለት፡ ሳብዕት፡ አዕረፈ፡ እምኵሉ፡ ግብሩ።</explicit>
                      </msItem>
                      <msItem xml:id="ms_i3.3">
                         <locus from="122va6" to="218vb"/>
-                        <title type="incomplete" ref="https://betamasaheft.eu/LIT7447AbrTarWA#preislamichistory">Abridged Version of the Tārika Walda ʾAmid
-        (β-recension): The pre-Islamic history from Adam to Heraclius.</title>
+                        <title type="incomplete" ref="https://betamasaheft.eu/LIT7447AbrTarWA#preislamichistory"/>
                         <msItem xml:id="ms_i3.3.1">
                            <locus from="122va6" to="122vb6"/>
-                           <title type="incomplete" ref="https://betamasaheft.eu/LIT7447AbrTarWA#Adam">Abridged Version of the Tārika Walda ʾAmid (β-recension):
-        1st Generation - Adam</title>
+                           <title type="incomplete" ref="https://betamasaheft.eu/LIT7447AbrTarWA#Adam"/>
                            <incipit xml:lang="gez">ወወለደ፡ አዳም፡ ቃየልኒ፡ ወአቤልሃ።</incipit>
                            <explicit xml:lang="gez">ወሞተ፡ አዳም፡ በ፱፻፡ ፵ ዓመት፡ እመዋዕሊሁ፤</explicit>
                         </msItem>
                         <msItem xml:id="ms_i3.3.2">
                            <locus from="122vb6" to="123ra6"/>
-                           <title type="incomplete" ref="https://betamasaheft.eu/LIT7447AbrTarWA#Set">Abridged Version of the Tārika Walda ʾAmid (β-recension):
-        2nd Generation - Seth</title>
+                           <title type="incomplete" ref="https://betamasaheft.eu/LIT7447AbrTarWA#Set"/>
                            <incipit xml:lang="gez">ሴት፡ ሐይወ፡ ክልኤተ፡ ምእተ፡ ወኃምስተ፡ ዓመት፤ ወወለደ፡ ለሄኖስ፤</incipit>
                            <explicit xml:lang="gez">ወሞተ፡ ሴት፡ በ፱፻፡ ፲፡ ፪ ዓመት፤</explicit>
                         </msItem>
                         <msItem xml:id="ms_i3.3.3">
                            <locus from="123ra7"/>
-                           <title type="incomplete" ref="https://betamasaheft.eu/LIT7447AbrTarWA#Enos">Abridged Version of the Tārika Walda ʾAmid (β-recension):
-        3rd Generation - Enosh</title>
+                           <title type="incomplete" ref="https://betamasaheft.eu/LIT7447AbrTarWA#Enos"/>
                            <incipit xml:lang="gez">እመዋዕሊሁ፡ ኤኖስ፡ ሶበ፡ ኮኖ፡ ፻ወ፺፡ ዓመት። ወለዶ፡ ለቃይናን፡</incipit>
                         </msItem>
                         
@@ -310,14 +304,14 @@
                         </item>
                         <item xml:id="a4">
                            <locus from="1v" to="2r"/> <locus from="2v" to="3ra"/> 
-                           <desc type="GuestText"><title ref="https://betamasaheft.eu/LIT3038RepCh318">Hymn to St George</title>; on <locus from="1v" to="2r"/> above and on <locus from="2v" to="3ra"/> below;  it is crudely written, most likely in the same hand as additions 
+                           <desc type="GuestText"><title ref="https://betamasaheft.eu/LIT3038RepCh318"/>; on <locus from="1v" to="2r"/> above and on <locus from="2v" to="3ra"/> below;  it is crudely written, most likely in the same hand as additions 
                               <ref target="#a5"/>,  <ref target="#a6"/>, <ref target="#a7"/>, <ref target="#a8"/>,  <ref target="#a13"/>, <ref target="#a14"/>, <ref target="#a15"/>, <ref target="#a16"/>, <ref target="#a17"/>, <ref target="#a18"/>,  <ref target="#a21"/>.</desc>
                            <q xml:lang="gez">አቄርብ፡ ለከ፡ ስብሐት፡ ወጋዳ፡ ለጊዮርጊስ፡ ኮከበ፡ ልዳ። ሐሌሉያ፡ <gap reason="ellipsis" resp="MK"/></q>
   
                         </item>
                         <item xml:id="a5">
                            <locus from="1v" to="2r"/>
-                           <desc type="GuestText"><title ref="https://betamasaheft.eu/LIT2967RepCh248">Ba-samāy wa-ba-mǝdr ʾalbǝya bāʿd</title>; crudely written, most likely in the same hand as additions <ref target="#a4"/>,  <ref target="#a6"/>, <ref target="#a7"/>, <ref target="#a8"/>,  <ref target="#a13"/>, <ref target="#a14"/>, <ref target="#a15"/>, 
+                           <desc type="GuestText"><title ref="https://betamasaheft.eu/LIT2967RepCh248"/>; crudely written, most likely in the same hand as additions <ref target="#a4"/>,  <ref target="#a6"/>, <ref target="#a7"/>, <ref target="#a8"/>,  <ref target="#a13"/>, <ref target="#a14"/>, <ref target="#a15"/>, 
                               <ref target="#a16"/>, <ref target="#a17"/>, <ref target="#a18"/>,  <ref target="#a21"/>, in reddish brown ink.</desc>
                         </item>
                         
@@ -335,14 +329,14 @@
                         
                         <item xml:id="a8">
                            <locus target="#4v"/>
-                           <desc>Excerpt from <title ref="https://betamasaheft.eu/LIT7708SalamGMQ">Salām laka Gabra Manfas Qǝddus ṣādǝq</title>; crudely written, most likely in the same hand as additions <ref target="#a4"/>, <ref target="#a5"/>,  
+                           <desc>Excerpt from <title ref="https://betamasaheft.eu/LIT7708SalamGMQ"/>; crudely written, most likely in the same hand as additions <ref target="#a4"/>, <ref target="#a5"/>,  
                               <ref target="#a6"/>, <ref target="#a7"/>,  <ref target="#a13"/>, <ref target="#a14"/>, <ref target="#a15"/>, <ref target="#a16"/>, <ref target="#a17"/>, <ref target="#a18"/>,  <ref target="#a21"/>.</desc>
                            <q xml:lang="gez">ሰላም፡ ለከ፡ ገብረ፡ መንፈስ፡ ቅዱስ፡ ጻድቅ፡ ሐዋጼ፡ ሰማይ፡ ምውቅ፡ እንዘ፡ ከመ፡ ጸበል፡ ትከይድ፡ <choice><sic>ደማና፡</sic><corr resp="MK">ደመና፡</corr></choice> ረቂቅ፡ ወትጺ<gap reason="illegible" resp="MK"/>ን፡ ዲበ፡ መብረቅ፡ ሰላም፡ ለከ፡ <gap reason="ellipsis" resp="MK"/></q>
                         </item>
                         
                         <item xml:id="a9">
                            <locus target="#5v"/>
-                           <desc type="GuestText">(in the lower margin) Excerpt from <title ref="https://betamasaheft.eu/LIT2940RepCh221">Malkǝʾ-hymn to Our Lady Mary</title>. It is written in a poor hand; some parts of the text are hardly legible
+                           <desc type="GuestText">(in the lower margin) Excerpt from <title ref="https://betamasaheft.eu/LIT2940RepCh221"/>. It is written in a poor hand; some parts of the text are hardly legible
                               because the ink has faded.</desc>
                         </item>
                         
@@ -361,7 +355,7 @@
                         
                         <item xml:id="a12">
                            <locus from="120v" to="121ra"/>
-                           <desc type="GuestText"><title ref="https://betamasaheft.eu/LIT4145Onausp">Ḥasāba ṣǝnǝʿt wa-ṣǝnṣǝnt</title>; it is written in a mediocre hand.</desc>
+                           <desc type="GuestText"><title ref="https://betamasaheft.eu/LIT4145Onausp"/>; it is written in a mediocre hand.</desc>
                         </item>
                         
                         <item xml:id="a13">
@@ -409,8 +403,7 @@
                         
                           <item xml:id="a19">
                            <locus target="#218v"/> <locus target="#219r"/>
-                           <desc type="ProtectivePrayer"><title ref="https://betamasaheft.eu/LIT6751PPAynat">Protective prayer against the evil eye (ʿāynat), containing
-        ʾasmāt</title>;  it is partly illegible due to faded ink; crudely written in Gǝʿǝz and Amharic.</desc>
+                           <desc type="ProtectivePrayer"><title ref="https://betamasaheft.eu/LIT6751PPAynat"/>;  it is partly illegible due to faded ink; crudely written in Gǝʿǝz and Amharic.</desc>
                         </item>
                         
                         <item xml:id="a20">
@@ -421,9 +414,9 @@
                         
                         <item xml:id="a21">
                            <locus target="#219vab"/><locus target="#220ra"/>
-                           <desc type="GuestText">Excerpts from two texts: first comes the 3rd stanza from <title ref="https://betamasaheft.eu/LIT3100RepCh380">Malkǝʾa Giyorgis</title> (till <q xml:lang="gez">ሐቤከ፡ ሐሎ፡</q> on <locus target="#219vb1"/>) 
-                              followed by the 12th stanza from <title ref="https://betamasaheft.eu/LIT4274AkkonuB">ʾAkko-nu bǝʾsi</title> (till <q xml:lang="gez">ወይዘርዘር፡ <sic>ስሙ፡</sic></q> on <locus target="#219vb1"/>); 
-                              subsequently come the 1st and 2nd stanzas of <title ref="https://betamasaheft.eu/LIT3100RepCh380">Malkǝʾa Giyorgis</title> followed by an unidentified stanza <q xml:lang="gez">በጊዜ፡ ምንዳቤ፡ ቀረበኒ፡ <gap reason="ellipsis" resp="MK"/></q>. 
+                           <desc type="GuestText">Excerpts from two texts: first comes the 3rd stanza from <title ref="https://betamasaheft.eu/LIT3100RepCh380"/> (till <q xml:lang="gez">ሐቤከ፡ ሐሎ፡</q> on <locus target="#219vb1"/>) 
+                              followed by the 12th stanza from <title ref="https://betamasaheft.eu/LIT4274AkkonuB"/> (till <q xml:lang="gez">ወይዘርዘር፡ <sic>ስሙ፡</sic></q> on <locus target="#219vb1"/>); 
+                              subsequently come the 1st and 2nd stanzas of <title ref="https://betamasaheft.eu/LIT3100RepCh380"/> followed by an unidentified stanza <q xml:lang="gez">በጊዜ፡ ምንዳቤ፡ ቀረበኒ፡ <gap reason="ellipsis" resp="MK"/></q>. 
                               The text is crudely written, most likely in the same hand as additions <ref target="#a4"/>, <ref target="#a5"/>,  
                               <ref target="#a6"/>, <ref target="#a7"/>, <ref target="#a8"/>, <ref target="#a13"/>, <ref target="#a14"/>, <ref target="#a15"/>, <ref target="#a16"/>, <ref target="#a17"/>,  <ref target="#a18"/>.
                            </desc>
@@ -444,12 +437,11 @@
                         
                         <item xml:id="a24">
                            <locus target="#220v"/>
-                           <desc type="ProtectivePrayer"><title ref="https://betamasaheft.eu/LIT6716PPWegat">Protective prayer against stomachache (wǝgʿāt), containing
-        ʾasmāt</title>; it is written in a mediocre hand.</desc>
+                           <desc type="ProtectivePrayer"><title ref="https://betamasaheft.eu/LIT6716PPWegat"/>; it is written in a mediocre hand.</desc>
                         </item>
                         <item xml:id="a25">
                            <locus from="220vb" to="221ra"/>
-                           <desc type="ProtectivePrayer"><title ref="https://betamasaheft.eu/LIT6797PPStomachache">Protective prayer against wǝgʾat (stomachache)</title>;  it is written in a fine hand, the same as <ref target="#a26">Additio 26</ref> and <ref target="#a27">Additio 27</ref>.
+                           <desc type="ProtectivePrayer"><title ref="https://betamasaheft.eu/LIT6797PPStomachache"/>;  it is written in a fine hand, the same as <ref target="#a26">Additio 26</ref> and <ref target="#a27">Additio 27</ref>.
                               Two individuals appear in the prayer <persName ref="https://betamasaheft.eu/PRS15049Gorgoryos">Gorgoryos</persName> and his mother <persName ref="https://betamasaheft.eu/PRS15051LabasiteKre">Labāsita Krǝstos</persName>. 
                            </desc>
                            <q xml:lang="gez">በስመ፡ አብ፡ <gap reason="ellipsis" resp="MK"/> ጸሎት፡ በእንተ፡ ኅማመ፡ ውግአት፡ በለምለም፡ የየ፡ ፍቅዓ፡ በድም፡ ድም፡ ዘፈቅዓ፡ በአማን፡ 
@@ -460,14 +452,14 @@
                         
                         <item xml:id="a26">
                            <locus from="221ra" to="221rb"/> 
-                           <desc type="GuestText">Most likely it is <title ref="https://betamasaheft.eu/LIT7289PrChest">Ṣalot baʾǝnta ḥǝmāma wǝgʿāt Liqānos bǝhil ʿǝḍub</title>; it is written in a fine hand, the same as <ref target="#a25">Additio 25</ref> and <ref target="#a27">Additio 27</ref>. 
+                           <desc type="GuestText">Most likely it is <title ref="https://betamasaheft.eu/LIT7289PrChest"/>; it is written in a fine hand, the same as <ref target="#a25">Additio 25</ref> and <ref target="#a27">Additio 27</ref>. 
                               Two individuals appear in the prayer <persName ref="https://betamasaheft.eu/PRS15049Gorgoryos">Gorgoryos</persName> and his mother <persName ref="https://betamasaheft.eu/PRS15051LabasiteKre">Labāsita Krǝstos</persName>.</desc>
                               <q xml:lang="gez">ሊቃኖስ፡ ብሂል፡ ዕፁብ፡ ነገር፡ ብሂል፡ በእንተ፡ ገበዋፍ፡ መስቀል፡ መዋኤ፡ ፀር፡ ሰዳቃኤል፡ ስደቱ፡ ለሰይጣን፡ ሕማመ፡ ውግአት፡ ፈውሶ፡ እምሕማመ፡ ውግአት፡ አድኅኖ፡ ለገብርከ፡ ጎርጎርዮስ፡ ወልደ፡ ዓመትከ፡ ለባሲተ፡ ክርስቶስ፡</q>
                         </item>
                               
                         <item xml:id="a27">
                            <locus from="221rb" to="221va"/>
-                           <desc type="GuestText"><title ref="https://betamasaheft.eu/LIT7711SalamSharpPain">Salām lawǝgʾatǝka baʾǝda Langinos zatawagāʾǝka</title>; it is written in a fine hand, the same as <ref target="#a25">Additio 25</ref> and <ref target="#a26">Additio 26</ref>.</desc>
+                           <desc type="GuestText"><title ref="https://betamasaheft.eu/LIT7711SalamSharpPain"/>; it is written in a fine hand, the same as <ref target="#a25">Additio 25</ref> and <ref target="#a26">Additio 26</ref>.</desc>
                         </item>
                         
                         <item xml:id="a28">
@@ -487,7 +479,7 @@
                         </item>
                         <item xml:id="a31">
                            <locus target="#221vb"/>
-                           <desc type="GuestText"><title ref="https://betamasaheft.eu/LIT5920JohnBeg">Beginning of the Gospel of John</title>; it is crudely written and hardly legible due to stains.</desc>
+                           <desc type="GuestText"><title ref="https://betamasaheft.eu/LIT5920JohnBeg"/>; it is crudely written and hardly legible due to stains.</desc>
                         </item>
                         
                         <item xml:id="e1">
@@ -551,7 +543,7 @@
                <history>
                   <origin>
                      <origPlace>
-                        <placeName ref="https://betamasaheft.eu/INS0105DD">Dabra Dāmmo ʾAbuna ʾAragāwi</placeName>
+                        <placeName ref="https://betamasaheft.eu/INS0105DD"/>
                      </origPlace>
                         Based on the latest date provided in <ref target="#ms_i2"/>, the manuscript was most likely written 
                         <origDate notBefore="1705" notAfter="1715" evidence="context">around 1710</origDate>.
@@ -641,7 +633,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          
          <t:textClass>

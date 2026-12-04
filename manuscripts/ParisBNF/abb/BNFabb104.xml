@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFabb104"><teiHeader>
         <fileDesc>
-            <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien d'Abbadie 104</title>
+            <titleStmt>
                 <title>Futūḥ al-Ḥabaša</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="NV" corresp="https://betamasaheft.eu/team.html#NV" xml:id="NV">Nafisa Valieva</editor>
@@ -15,11 +15,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                         licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">21.5.2025</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb104/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb104</idno><idno type="filename">BNFabb104.xml</idno><idno type="ID">BNFabb104</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">21.5.2025</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb104/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb104</idno><idno type="filename">BNFabb104.xml</idno><idno type="ID">BNFabb104</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                        <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                         <collection>Manuscrits orientaux</collection>
                         <collection>Fonds éthiopien</collection>
                         <collection>d'Abbadie</collection>
@@ -31,7 +31,7 @@
                         <msItem xml:id="ms_i1">
                             <locus from="1" to="30"/>
                             <textLang mainLang="ar"/>
-                            <title type="complete" ref="https://betamasaheft.eu/LIT1404Futuha">Futūḥ al-Ḥabaša</title>
+                            <title type="complete" ref="https://betamasaheft.eu/LIT1404Futuha"/>
                         </msItem>
                     </msContents>
                     <physDesc>
@@ -80,7 +80,7 @@
                                 <item xml:id="e3">
                                     <locus target="#1 #30"/>
                                     <desc type="StampExlibris">A circle stamp, with the name
-                                            <persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</persName> in it, is
+                                            <persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi"/> in it, is
                                         stamped in the first and last leaves.</desc>
                                 </item>
                                 <item xml:id="e4">
@@ -100,8 +100,8 @@
                         <origin>
                             <origDate notBefore="1700" notAfter="1800" source="lettering">18th
                                 century. </origDate>. </origin>
-                        <provenance> This manuscript was bought by <persName role="bequeather" ref="https://betamasaheft.eu/PRS1072dAbbadi">Arnauld [Michel] d’Abbadie [d’Arrast]</persName> in Ethiopia. </provenance>
-                        <acquisition>The manuscript entered <placeName ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</placeName> in <date when="1902">1902</date>.</acquisition>
+                        <provenance> This manuscript was bought by <persName role="bequeather" ref="https://betamasaheft.eu/PRS1072dAbbadi"/> in Ethiopia. </provenance>
+                        <acquisition>The manuscript entered <placeName ref="https://betamasaheft.eu/INS0303BNF"/> in <date when="1902">1902</date>.</acquisition>
                     </history>
                     <additional>
                         <adminInfo>
@@ -206,7 +206,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <profileDesc>
             <creation/>
             <abstract>

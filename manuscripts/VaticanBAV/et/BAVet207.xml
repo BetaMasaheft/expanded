@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BAVet207"><teiHeader>
         <fileDesc>
-            <titleStmt><title type="full">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 207</title>
+            <titleStmt>
               <title>Lǝfāfa ṣǝdq, Narration of the torments suffered by Jesus Christ</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="AD" corresp="https://betamasaheft.eu/team.html#AD" xml:id="AD">Augustine Dickinson</editor>
@@ -15,11 +15,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                                 licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 19:16:28</date><date type="lastModified">5.11.2026</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet207/main</idno><idno type="URI">https://betamasaheft.eu/BAVet207</idno><idno type="filename">BAVet207.xml</idno><idno type="ID">BAVet207</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:59:26</date><date type="lastModified">5.11.2026</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet207/main</idno><idno type="URI">https://betamasaheft.eu/BAVet207</idno><idno type="filename">BAVet207.xml</idno><idno type="ID">BAVet207</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0003BAV">Biblioteca Apostolica Vaticana</repository>
+                        <repository ref="https://betamasaheft.eu/INS0003BAV"/>
                         <collection>Aethiopici</collection>
                         <idno>Aeth. 207</idno>
                     </msIdentifier>
@@ -28,12 +28,12 @@
 
                       <msItem xml:id="ms_i1">
                         <locus from="3r" to="24r"/>
-                        <title type="incomplete" ref="https://betamasaheft.eu/LIT1758Lefafa">Lǝfāfa ṣǝdq</title>
+                        <title type="incomplete" ref="https://betamasaheft.eu/LIT1758Lefafa"/>
                         <msItem xml:id="ms_i1.1">
                           <locus from="3r" to="6v"/>
                           <title type="complete">Prologue</title>
                           <textLang mainLang="gez"/>
-                          <note>According to the catalogue, the text is somewhat shorter than in <ref type="item" corresp="https://betamasaheft.eu/BAVet201#ms_i1.1">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 201: </ref>.</note>
+                          <note>According to the catalogue, the text is somewhat shorter than in <ref type="item" corresp="https://betamasaheft.eu/BAVet201#ms_i1.1"/>.</note>
                           </msItem>
                         <msItem xml:id="ms_i1.2">
                           <locus from="6v" to="9v"/>
@@ -136,8 +136,7 @@
                         </msItem>
                         <msItem xml:id="ms_i1.13">
                           <locus from="20v" to="24r"/>
-                          <title type="complete" ref="https://betamasaheft.eu/LIT6967PrayerPassion">Prayer on the Passion of Jesus Christ, which Jesus revealed
-        to Matilda, Bridget and Elizabeth</title>
+                          <title type="complete" ref="https://betamasaheft.eu/LIT6967PrayerPassion"/>
                           <textLang mainLang="gez"/>
                           <incipit xml:lang="gez">
                             በስመ፡ አብ፡ <gap reason="omitted" resp="bm:GrebTiss1935Codices"/> ንጽሕፍ<supplied reason="omitted">፡</supplied> ዜና፡ ሕማማቲሁ፡ 
@@ -243,7 +242,7 @@
                       mentioned throughout the manuscript.                     
                     According to the account on the manuscripts’
                       provenance given by Tisserant, this manuscript is among those acquired
-                      by <persName role="owner" ref="https://betamasaheft.eu/PRS4805Grebaut">Sylvain Grébaut</persName> in <placeName ref="https://betamasaheft.eu/LOC1216AddisA">ʾAddis ʾAbabā</placeName> in <date when="1925"/>
+                      by <persName role="owner" ref="https://betamasaheft.eu/PRS4805Grebaut"/> in <placeName ref="https://betamasaheft.eu/LOC1216AddisA">ʾAddis ʾAbabā</placeName> in <date when="1925"/>
                       with funds of <persName ref="https://betamasaheft.eu/PRS14055SaintJ">Jean Saint</persName>. The
                       manuscripts originated from <placeName ref="https://betamasaheft.eu/LOC0241IHA">Šawā</placeName> (ʾAddis ʾAbabā, <placeName ref="https://betamasaheft.eu/LOC2297DabraL">Dabra Libānos</placeName>, <placeName ref="https://betamasaheft.eu/LOC2246DabraB">Dabra
                             Bǝrhān</placeName>), <placeName ref="https://betamasaheft.eu/LOC3549Gojjam">Goǧǧām</placeName> (<placeName ref="https://betamasaheft.eu/LOC2687DimaG">Dimā Giyorgis</placeName>, <placeName ref="https://betamasaheft.eu/LOC7140Martula">Marṭula Māryām</placeName>, <placeName ref="https://betamasaheft.eu/LOC6927DabraWarq">Dabra Warq</placeName>) and <placeName ref="https://betamasaheft.eu/LOC1713Bagemd">Bagemdǝr</placeName>
@@ -332,15 +331,15 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <profileDesc>
         <particDesc>
           <listPerson>
             <person>
-              <persName role="owner" ref="https://betamasaheft.eu/PRS14674AHaddis">Ḥaddis</persName>
+              <persName role="owner" ref="https://betamasaheft.eu/PRS14674AHaddis"/>
             </person>
             <person>
-              <persName role="owner" ref="https://betamasaheft.eu/PRS14675AmataMa">ʾAmata Māryām</persName>
+              <persName role="owner" ref="https://betamasaheft.eu/PRS14675AmataMa"/>
             </person>
           </listPerson>
         </particDesc>

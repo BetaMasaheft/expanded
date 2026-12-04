@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BDLaethf11"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Oxford, Bodleian Library, Bodleian Aeth. f. 11 (R)</title>
+         <titleStmt>
             <title>Protective Prayers</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor key="AB" role="generalEditor" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,11 +14,11 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                   licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:52:20</date><date type="lastModified">28.10.2025</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BDLaethf11/main</idno><idno type="URI">https://betamasaheft.eu/BDLaethf11</idno><idno type="filename">BDLaethf11.xml</idno><idno type="ID">BDLaethf11</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:43</date><date type="lastModified">28.10.2025</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BDLaethf11/main</idno><idno type="URI">https://betamasaheft.eu/BDLaethf11</idno><idno type="filename">BDLaethf11.xml</idno><idno type="ID">BDLaethf11</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                   <msIdentifier>
-                     <repository ref="https://betamasaheft.eu/INS0312BDL">Bodleian Library</repository>
+                     <repository ref="https://betamasaheft.eu/INS0312BDL"/>
                      <collection>Codices aethiopici</collection>
                      <idno facs="https://iiif.bodleian.ox.ac.uk/iiif/manifest/3e064963-a4ed-4c64-ad50-048e9471226a.json" corresp="https://iiif.bodleian.ox.ac.uk/iiif/manifest/3e064963-a4ed-4c64-ad50-048e9471226a.json">Bodleian Aeth. f. 11 (R)</idno>
                      <altIdentifier>
@@ -29,19 +29,22 @@
                <msContents>
                   <summary/>
                   
-                  
+                  <msItem xml:id="ms_i1">
+                     <title type="complete" ref="https://betamasaheft.eu/LIT4574MagicPr"/> 
+                     <textLang mainLang="gez"/>
+                     <incipit xml:lang="gez">
+                        <gap extent="unknown" reason="omitted" resp="PRS9622Ullendor"/> ጸሎተ፡ <choice><sic>ንጽራ፡</sic><corr resp="MK">ንድራ፡</corr></choice> ዘውእቱ፡ ሕማመ፡ ዓይነት፡ ወዓይነ፡ ወርቅ፡</incipit>
+                  </msItem>
                   
                   <msItem xml:id="ms_i2">
-                     <title type="complete" ref="https://betamasaheft.eu/LIT4575MagicPr">Ṣalot baʾǝnta ḥǝmāma bāryā wa-legewon wa-baʾǝnta māʿśara
-        ʾagānǝnt</title> 
+                     <title type="complete" ref="https://betamasaheft.eu/LIT4575MagicPr"/> 
                      <textLang mainLang="gez"/>
                      <incipit xml:lang="gez">ጸሎት፡ በእንተ፡ ሕማመ፡ ባርያ፡ 
                         ወሌጌ<supplied reason="undefined" resp="PRS9622Ullendor">ዎ</supplied>ን፡ ወበእንተ፡ ማዕሠረ፡ አጋንንት፡</incipit>
                   </msItem>
                   
                   <msItem xml:id="ms_i3">
-                     <title type="complete" ref="https://betamasaheft.eu/LIT4576MagicPr">Ṣalota dǝngāḍe za-wahabo ʾƎgziʾabǝḥer la-ʾAddām kama yǝdangǝṣ
-        lǝbbu</title> 
+                     <title type="complete" ref="https://betamasaheft.eu/LIT4576MagicPr"/> 
                      <textLang mainLang="gez"/>
                      <incipit xml:lang="gez">
                         <gap extent="unknown" reason="omitted" resp="PRS9622Ullendor"/>
@@ -49,7 +52,7 @@
                   </msItem>
                   
                   <msItem xml:id="ms_i4">
-                     <title type="complete" ref="https://betamasaheft.eu/LIT4577MagicPr">Ṣalot baʾǝnta ḥǝmāma qʷǝrṭǝmāt šamdān šamdān šamdān ...</title> 
+                     <title type="complete" ref="https://betamasaheft.eu/LIT4577MagicPr"/> 
                      <textLang mainLang="gez"/>
                      <incipit xml:lang="gez">ጸሎት፡ በእንተ፡ ሕማመ፡ ቍርጥማት፡</incipit> 
                   </msItem>
@@ -87,14 +90,14 @@
                   
                   <decoDesc>
                      <decoNote xml:id="d1" type="drawing">
-                        <desc>Picture of <persName ref="https://betamasaheft.eu/PRS8925Solomon">Solomon</persName> and a demon before <ref target="#ms_i1"/>.</desc>
+                        <desc>Picture of <persName ref="https://betamasaheft.eu/PRS8925Solomon"/> and a demon before <ref target="#ms_i1"/>.</desc>
                      </decoNote>
                   </decoDesc>
                   
                   <additions>
                      <list>
                         <item xml:id="e1">
-                           <desc>The name of the owner was <persName role="owner" ref="https://betamasaheft.eu/PRS11489AmataM">ʾAmata Mikāʾel</persName>.</desc>
+                           <desc>The name of the owner was <persName role="owner" ref="https://betamasaheft.eu/PRS11489AmataM"/>.</desc>
                         </item>
                      </list>
                   </additions>
@@ -111,7 +114,7 @@
                      <origDate notBefore="1800" notAfter="1850" evidence="lettering" cert="low"/>
                   </origin>
                   <provenance>
-                     Both <ref type="mss" corresp="https://betamasaheft.eu/BDLaethf11">Oxford, Bodleian Library, Bodleian Aeth. f. 11 (R) element TEI with id BDLaethf11</ref> and <ref type="mss" corresp="https://betamasaheft.eu/BDLaethf12">Oxford, Bodleian Library, Bodleian Aeth. f. 12 (R)</ref>  were purchased by the <placeName ref="https://betamasaheft.eu/INS0312BDL">Bodleian Library</placeName> in <date>1902</date>. 
+                     Both <ref type="mss" corresp="https://betamasaheft.eu/BDLaethf11"/> and <ref type="mss" corresp="https://betamasaheft.eu/BDLaethf12"/>  were purchased by the <placeName ref="https://betamasaheft.eu/INS0312BDL"/> in <date>1902</date>. 
                   </provenance>
                </history>
                
@@ -196,7 +199,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords scheme="#ethioauthlist">

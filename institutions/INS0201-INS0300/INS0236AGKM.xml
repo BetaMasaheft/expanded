@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="ins" xml:lang="en" xml:id="INS0236AGKM"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">ʾAgulāʿ Getesemani Kidāna Mǝḥrat</title>
+         <titleStmt>
             <title>ʾAgulaʿ Getesemani Kidanä Mǝḥrät</title>
             <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -17,7 +17,7 @@
                                     Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 19:37:49</date><date type="lastModified">20.3.2019</date><idno type="collection">institutions</idno><idno type="url">https://betamasaheft.eu/institutions/INS0236AGKM/main</idno><idno type="URI">https://betamasaheft.eu/INS0236AGKM</idno><idno type="filename">INS0236AGKM.xml</idno><idno type="ID">INS0236AGKM</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 12:14:23</date><date type="lastModified">20.3.2019</date><idno type="collection">institutions</idno><idno type="url">https://betamasaheft.eu/institutions/INS0236AGKM/main</idno><idno type="URI">https://betamasaheft.eu/INS0236AGKM</idno><idno type="filename">INS0236AGKM.xml</idno><idno type="ID">INS0236AGKM</idno></publicationStmt>
          <sourceDesc>
             <p>A TEI file created from Ethio-SPaRe data</p>
          </sourceDesc>
@@ -81,7 +81,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language></t:langUsage>
       <calendarDesc>
@@ -110,13 +110,13 @@
             <t:place type="church monastery gadam" subtype="institution">
                <t:placeName>ʾAgulāʿ Getesemani Kidāna Mǝḥrat</t:placeName>
                <t:placeName type="alt">ʾAgulāʿ Kidāna Mǝḥrat /</t:placeName>
-               <t:country ref="https://betamasaheft.eu/LOC3010Ethiop">Ethiopia</t:country>
-               <t:region notBefore="1991" type="RegionalState" ref="https://betamasaheft.eu/LOC5932Tegray">Bǝḥerāwi Kǝllǝlāwi Mangǝśti Tǝgrāy</t:region>
+               <t:country ref="https://betamasaheft.eu/LOC3010Ethiop"/>
+               <t:region notBefore="1991" type="RegionalState" ref="https://betamasaheft.eu/LOC5932Tegray"/>
                
-               <t:settlement type="province" ref="https://betamasaheft.eu/LOC5932Tegray">Bǝḥerāwi Kǝllǝlāwi Mangǝśti Tǝgrāy</t:settlement>
-               <t:settlement type="warada" from="2014-01-29" to="2014-02-07" ref="https://betamasaheft.eu/LOC4047Kelett">Kǝlǝtta ʾAwlāʿlo</t:settlement>
-               <t:settlement type="tabiya" from="2012-05-26" to="2012-05-26" ref="https://betamasaheft.eu/LOC7261Agula">ʾAgulāʿ</t:settlement>
-               <t:settlement from="2012-05-26" to="2012-05-26" type="town" ref="https://betamasaheft.eu/LOC1283Agula">ʾAgulāʿ</t:settlement>
+               <t:settlement type="province" ref="https://betamasaheft.eu/LOC5932Tegray"/>
+               <t:settlement type="warada" from="2014-01-29" to="2014-02-07" ref="https://betamasaheft.eu/LOC4047Kelett"/>
+               <t:settlement type="tabiya" from="2012-05-26" to="2012-05-26" ref="https://betamasaheft.eu/LOC7261Agula"/>
+               <t:settlement from="2012-05-26" to="2012-05-26" type="town" ref="https://betamasaheft.eu/LOC1283Agula"/>
                
                <t:location>
                   <t:geo>13.691042 39.592547</t:geo>

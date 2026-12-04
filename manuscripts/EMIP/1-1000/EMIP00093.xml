@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="EMIP00093"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Williams, OR, Marwick Collection, Marwick Codex 23</title>
+         <titleStmt>
             <title xml:id="t1">Marwick Codex 23</title>
             <editor key="JS" corresp="https://betamasaheft.eu/team.html#JS" xml:id="JS">Jonah Sandford</editor>
             <editor key="RL" corresp="https://betamasaheft.eu/team.html#RL" xml:id="RL">Ralph Lee</editor>
@@ -21,15 +21,15 @@
                                                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 17:46:14</date><date type="lastModified">19.11.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00093/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00093</idno><idno type="filename">EMIP00093.xml</idno><idno type="ID">EMIP00093</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:59:20</date><date type="lastModified">19.11.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00093/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00093</idno><idno type="filename">EMIP00093.xml</idno><idno type="ID">EMIP00093</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0024Marwick">Marwick Collection</repository>
+                  <repository ref="https://betamasaheft.eu/INS0024Marwick"/>
                   <collection>Marwick</collection>
                   <idno n="129" facs="EMIP/Codices/93/" corresp="https://betamasaheft.eu/api/iiif/EMIP00093/manifest">Marwick Codex 23</idno>
                   <altIdentifier>
-                     <repository ref="https://betamasaheft.eu/INS0447EMIP">Ethiopic Manuscript Imaging Project</repository>
+                     <repository ref="https://betamasaheft.eu/INS0447EMIP"/>
                      <collection>EMIP</collection>
                      <idno>EMIP 93</idno>
                   </altIdentifier>
@@ -40,11 +40,11 @@
 
                   <msItem xml:id="ms_i1">
                      <locus from="1r" to="25v" facs="003"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT1758Lefafa">Lǝfāfa ṣǝdq</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT1758Lefafa"/>
                   </msItem>
                   <msItem xml:id="ms_i2">
                      <locus from="25v" to="35v" facs="028"/>
-                     <title>Prayer for the journey to heaven, part of <title ref="https://betamasaheft.eu/LIT1758Lefafa">Lǝfāfa ṣǝdq</title>
+                     <title>Prayer for the journey to heaven, part of <title ref="https://betamasaheft.eu/LIT1758Lefafa"/>
                      </title>
                   </msItem>
 
@@ -116,25 +116,25 @@
                   <decoDesc>
                     <decoNote type="miniature" xml:id="d1">
                         <locus target="#iv(erso)" facs="002"/>
-                        <desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1082Angel">Angel</ref> with <term key="sword" ana="#sword"/></desc>
+                        <desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1082Angel"/> with <term key="sword" ana="#sword"/></desc>
                      </decoNote>
                     <decoNote type="miniature" xml:id="d2">
                         <locus target="#iir(ecto)" facs="002"/>
-                        <desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1031VirginAndChild">Virgin and Child</ref>
+                        <desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1031VirginAndChild"/>
                         </desc>
                      </decoNote>
                     <decoNote type="miniature" xml:id="d3">
                         <locus target="#34r" facs="036"/>
-                        <desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1084JesusChrist">JesusChrist</ref> debating (?)</desc>
+                        <desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1084JesusChrist"/> debating (?)</desc>
                      </decoNote>
                     <decoNote type="miniature" xml:id="d4">
                         <locus target="#34r" facs="036"/>
-                        <desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1065RoadtoCalvary">Road to Calvary</ref>
+                        <desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1065RoadtoCalvary"/>
                         </desc>
                      </decoNote>
                     <decoNote type="miniature" xml:id="d5">
                         <locus target="#36r" facs="038"/>
-                        <desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1082Angel">Angel</ref> with <term key="sword" ana="#sword"/></desc>
+                        <desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1082Angel"/> with <term key="sword" ana="#sword"/></desc>
                      </decoNote>
                   </decoDesc>
                   <additions>
@@ -229,7 +229,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
       <calendarDesc>

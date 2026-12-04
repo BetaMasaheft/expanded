@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BAVet100"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 100</title>
+         <titleStmt>
             <title>Magical prayers</title>
             <editor key="MV" corresp="https://betamasaheft.eu/team.html#MV" xml:id="MV">Massimo Villa</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -17,12 +17,12 @@
                </licence>
             </availability>
             <date>2017-08-08T17:29:12.552+02:00</date>
-         <date type="expanded">26.11.2026 at 19:16:28</date><date type="lastModified">8.8.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet100/main</idno><idno type="URI">https://betamasaheft.eu/BAVet100</idno><idno type="filename">BAVet100.xml</idno><idno type="ID">BAVet100</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:59:26</date><date type="lastModified">8.8.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet100/main</idno><idno type="URI">https://betamasaheft.eu/BAVet100</idno><idno type="filename">BAVet100.xml</idno><idno type="ID">BAVet100</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
 
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0003BAV">Biblioteca Apostolica Vaticana</repository>
+                  <repository ref="https://betamasaheft.eu/INS0003BAV"/>
                   <collection>Aethiopici</collection>
                   <idno>Aeth. 100</idno>
                </msIdentifier>
@@ -30,8 +30,7 @@
                   <summary/>
 
                   <msItem xml:id="ms_i1">
-                     <title type="complete" ref="https://betamasaheft.eu/LIT4702MagicPr">Ṣalot baʾǝnta māʿśara ʾagānǝnt wa-bāryā wa-legewon wa-ʿayna ṭǝlā
-        wa-ʿayna warq</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT4702MagicPr"/>
                      <incipit xml:lang="gez">
                         በስመ፡ አብ፡ <gap reason="omitted" extent="unknown" resp="bm:GrebTiss1935Codices"/> ጸሎት፡ በእንተ፡ ማዕሠረ፡ አጋንንት፡ ወባርያ፡ ወሌጌዎን፡ ወዓይነ፡
                         ጥላ፡ ወዓይነ፡ ወርቅ፡ ኅቡእ፡ ስሙ፡ ለሚካኤል፡ ዓቢይ፡ ወክቡር፡ ወልዑል፡ 
@@ -55,7 +54,7 @@
                   </msItem>
 
                   <msItem xml:id="ms_i2">
-                     <title type="complete" ref="https://betamasaheft.eu/LIT5690MagicPrayer">Ṣalot baʾǝnta ḥǝmāma ʿaynat</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT5690MagicPrayer"/>
                      <incipit xml:lang="gez">
                         በስመ፡ አብ፡ <gap reason="omitted" extent="unknown" resp="bm:GrebTiss1935Codices"/> ጸሎት፡ በእንተ፡ ሕማመ፡ ዓይነት፡ ወእንዘ፡ የሐውር፡ እግዚእ፡
                         ኢየሱስ፡ ውስተ፡ ባሕረ፡ ጥብርያዶስ፡ ውእቱ፡ ወምስሌሁ፡ 
@@ -222,14 +221,14 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:particDesc>
             <t:listPerson>
                <t:person role="donor"/>
                <t:person role="scribe"/>
                <t:person>
-                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11699TaklaMa">Takla Māryām</t:persName>
+                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11699TaklaMa"/>
                </t:person>
                <t:person role="other"/>
             </t:listPerson>

@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="ANLcr85"><teiHeader xml:base="https://betamasaheft.eu/">
         <fileDesc>
-            <titleStmt><title type="full">Rome, Biblioteca dell’Accademia Nazionale dei Lincei, Conti Rossini 85</title>
+            <titleStmt>
                 <title>Genealogies in Amharic</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="ES" corresp="https://betamasaheft.eu/team.html#ES" xml:id="ES">Eugenia Sokolinski</editor>
@@ -15,11 +15,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                         licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 18:58:07</date><date type="lastModified">27.7.2026</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ANLcr85/main</idno><idno type="URI">https://betamasaheft.eu/ANLcr85</idno><idno type="filename">ANLcr85.xml</idno><idno type="ID">ANLcr85</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:48:52</date><date type="lastModified">27.7.2026</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ANLcr85/main</idno><idno type="URI">https://betamasaheft.eu/ANLcr85</idno><idno type="filename">ANLcr85.xml</idno><idno type="ID">ANLcr85</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0335ANL">Biblioteca dell’Accademia Nazionale dei Lincei</repository>
+                        <repository ref="https://betamasaheft.eu/INS0335ANL"/>
                         <idno>Conti Rossini 85</idno>
                     </msIdentifier>
                     <msContents>
@@ -112,15 +112,12 @@
                                 </item>
                                 <item xml:id="a2">
                                     <locus from="1r"/>
-                                    <desc type="StampExlibris">Stamp of <persName ref="https://betamasaheft.eu/PRS3182ContiRo">
-                  Carlo
-                  Conti Rossini
-               </persName>.</desc>
+                                    <desc type="StampExlibris">Stamp of <persName ref="https://betamasaheft.eu/PRS3182ContiRo"/>.</desc>
                                     <q xml:lang="it">donazione Conti Rossini Carlo</q>
                                 </item>
                                 <item xml:id="a3">
                                     <locus target="#31r"/>
-                                    <desc type="ScribalSignature">The name of the scribe <persName role="scribe" ref="https://betamasaheft.eu/PRS15086MuntazDS">Munṭaz Dallala Yašittā</persName>.</desc>
+                                    <desc type="ScribalSignature">The name of the scribe <persName role="scribe" ref="https://betamasaheft.eu/PRS15086MuntazDS"/>.</desc>
                                     <q xml:lang="gez">ጸሐፊሁ፡ ዘብሔረ፡ ጐጃም፡ ሙንጣዝ፡ ደለለ፡ የሺታ፡</q>
                                 </item>
                             </list>
@@ -135,10 +132,7 @@
                     <history>
                         <origin><origDate notBefore="1900" notAfter="1910">20th century, but not after 1910</origDate>.
                         </origin>
-                        <provenance>Acquired by <persName ref="https://betamasaheft.eu/PRS3182ContiRo">
-                  Carlo
-                  Conti Rossini
-               </persName> during his stay in 
+                        <provenance>Acquired by <persName ref="https://betamasaheft.eu/PRS3182ContiRo"/> during his stay in 
                             <placeName ref="https://betamasaheft.eu/LOC2991Eritre">Eritrea</placeName> from
                             <date notBefore="1900" notAfter="1903">1899 to 1903</date> or shortly after.</provenance>
                     </history>
@@ -222,7 +216,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
             <t:creation/>
             <t:abstract>

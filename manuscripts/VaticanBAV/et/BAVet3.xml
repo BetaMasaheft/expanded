@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BAVet3"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Vatican City, Biblioteca Apostolica Vaticana, BAV Aeth. 3</title>
+         <titleStmt>
             <title>Four Gospels, Psalter</title>
             <editor key="MV" corresp="https://betamasaheft.eu/team.html#MV" xml:id="MV">Massimo Villa</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -16,12 +16,12 @@
             under the Creative Commons Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 19:16:28</date><date type="lastModified">28.9.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet3/main</idno><idno type="URI">https://betamasaheft.eu/BAVet3</idno><idno type="filename">BAVet3.xml</idno><idno type="ID">BAVet3</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:59:26</date><date type="lastModified">28.9.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet3/main</idno><idno type="URI">https://betamasaheft.eu/BAVet3</idno><idno type="filename">BAVet3.xml</idno><idno type="ID">BAVet3</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
           
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0003BAV">Biblioteca Apostolica Vaticana</repository>
+                  <repository ref="https://betamasaheft.eu/INS0003BAV"/>
                   <collection>Aethiopici</collection>
                   <idno>BAV Aeth. 3</idno>
                </msIdentifier>
@@ -95,7 +95,7 @@
                   <additions>
                      <list>
                         <item xml:id="e1">
-                           <desc>The shelfmark <q xml:lang="la">Vat. | 3 | Aethiop.</q> is written on the cover, together with the coat of arms of pope <persName ref="https://betamasaheft.eu/PRS7893PiusIX">Pius IX</persName>.</desc>
+                           <desc>The shelfmark <q xml:lang="la">Vat. | 3 | Aethiop.</q> is written on the cover, together with the coat of arms of pope <persName ref="https://betamasaheft.eu/PRS7893PiusIX"/>.</desc>
                         </item>
                         <item xml:id="e2">
                            <locus target="#I"/>
@@ -157,11 +157,11 @@
                <history>
                   <origin>
                      <origPlace>
-                        <placeName ref="https://betamasaheft.eu/LOC5374Rome">Rome</placeName>
+                        <placeName ref="https://betamasaheft.eu/LOC5374Rome"/>
                         
                      </origPlace>
                      <origDate notBefore="1500" notAfter="1549"/>
-                     <note>Pope <persName ref="https://betamasaheft.eu/PRS7750PaulIII">Paul III</persName>, who died in <date>1549</date>, is mentioned in <ref target="#a3"/>.</note>
+                     <note>Pope <persName ref="https://betamasaheft.eu/PRS7750PaulIII"/>, who died in <date>1549</date>, is mentioned in <ref target="#a3"/>.</note>
                      <p/>
                   </origin>
                </history>
@@ -245,7 +245,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:particDesc>
             <t:listPerson>
@@ -281,7 +281,7 @@
       </t:revisionDesc>
   </teiHeader><standOff><listRelation>
                               <relation name="saws:isDirectCopyOf" ref="http://purl.org/saws/ontology#isDirectCopyOf" active="https://betamasaheft.eu/BAVet3#a1" passive="https://betamasaheft.eu/BAVet10#a1">
-                                 <desc>The text seems to be a direct copy of <ref type="item" corresp="https://betamasaheft.eu/BAVet10#a1">additio 1</ref> in <ref type="mss" corresp="https://betamasaheft.eu/BAVet10">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 10</ref>.
+                                 <desc>The text seems to be a direct copy of <ref type="item" corresp="https://betamasaheft.eu/BAVet10#a1">additio 1</ref> in <ref type="mss" corresp="https://betamasaheft.eu/BAVet10"/>.
                                  </desc>
                               </relation>
                            </listRelation></standOff><t:text xmlns:t="http://www.tei-c.org/ns/1.0" xml:base="https://betamasaheft.eu/">

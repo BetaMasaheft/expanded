@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFet92"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien 92</title>
+         <titleStmt>
             <title>Collection of chants</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,12 +14,12 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">25.11.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet92/main</idno><idno type="URI">https://betamasaheft.eu/BNFet92</idno><idno type="filename">BNFet92.xml</idno><idno type="ID">BNFet92</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">25.11.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet92/main</idno><idno type="URI">https://betamasaheft.eu/BNFet92</idno><idno type="filename">BNFet92.xml</idno><idno type="ID">BNFet92</idno></publicationStmt>
       
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <idno facs="https://gallica.bnf.fr/ark:/12148/btv1b10092996z" corresp="https://gallica.bnf.fr/ark:/12148/btv1b10092996z">BnF Éthiopien 92</idno>
@@ -37,8 +37,7 @@
             
                   <msItem xml:id="ms_i1">
                      <locus from="1r"/>
-                     <title type="incomplete" ref="https://betamasaheft.eu/LIT4078Collectionch">Collection of chants (stages before the formation of Dǝggʷā,
-        with no indication of the authorship by Yared)</title>
+                     <title type="incomplete" ref="https://betamasaheft.eu/LIT4078Collectionch"/>
                      <textLang mainLang="gez"/>
             
                      
@@ -65,7 +64,7 @@
                         <note>Chants with four halleluyās for each day of the year.</note>
                         <note>Each chant has the heading <foreign xml:lang="gez">ዘሂመ፡ በዜማሁ፡ በ፬፡ ሃሌሉያ፡</foreign> and is divided into 
                 stanzas and verses which refer to feasts, commemorations, persons or sacred objects. They usually begin with one or
-              several stanzas dedicated to <persName ref="https://betamasaheft.eu/PRS5741Johnthe">St John the Baptist</persName> followed by others related to different feasts.
+              several stanzas dedicated to <persName ref="https://betamasaheft.eu/PRS5741Johnthe"/> followed by others related to different feasts.
               </note>
                         <note>The end is missing.</note>
               
@@ -276,8 +275,8 @@
                            <title type="incomplete">Winter Hymns</title>
                            <textLang mainLang="gez"/>
                            <note>The beginning and end are missing.</note>
-                           <note>Hymns to ask for rain, to be sung in winter at the feasts of the Apostles, <persName ref="https://betamasaheft.eu/PRS3249Cyriacus">Cyricus</persName>, 
-                  <persName ref="https://betamasaheft.eu/PRS8386SalamaI">Fǝremnāṭos</persName>, the Virgins, etc.</note>
+                           <note>Hymns to ask for rain, to be sung in winter at the feasts of the Apostles, <persName ref="https://betamasaheft.eu/PRS3249Cyriacus"/>, 
+                  <persName ref="https://betamasaheft.eu/PRS8386SalamaI"/>, the Virgins, etc.</note>
                            <note>Most of the hymns are in <foreign xml:lang="gez">ʿǝzl</foreign> mode,
                   some in <foreign xml:lang="gez">gǝʿǝz</foreign>, with two, four or six hālleluyās.</note> 
                            
@@ -407,8 +406,8 @@
                   <origin>
                      <origDate notBefore="1400" notAfter="1499"/>
                   </origin>
-                  <provenance> From the library of <placeName ref="https://betamasaheft.eu/INS0305SGP">Abbaye de Saint-Germain-des-Prés</placeName>, 
-              came to the <placeName ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</placeName> during the French Revolution <date notBefore="1790" notAfter="1795"/>.</provenance>
+                  <provenance> From the library of <placeName ref="https://betamasaheft.eu/INS0305SGP"/>, 
+              came to the <placeName ref="https://betamasaheft.eu/INS0303BNF"/> during the French Revolution <date notBefore="1790" notAfter="1795"/>.</provenance>
                </history>
                <additional>
                   <adminInfo>
@@ -494,7 +493,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="t:div" use="@xml:id"><citeStructure match="t:pb" unit="pb" use="@n"><desc><list><item>17r</item><item>115v</item></list></desc></citeStructure><desc><list><item>IncipitHymn</item><item>HymnZahima</item><item>HymnSerayu</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="t:div" use="@xml:id"><citeStructure match="t:pb" unit="pb" use="@n"><desc><list><item>17r</item><item>115v</item></list></desc></citeStructure><desc><list><item>IncipitHymn</item><item>HymnZahima</item><item>HymnSerayu</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords>

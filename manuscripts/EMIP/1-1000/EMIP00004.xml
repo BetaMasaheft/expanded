@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="EMIP00004"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Denver, CO, private collection of Eliza Bennett, Eliza Codex 3</title>
+         <titleStmt>
             <title xml:id="t1">Eliza Codex 3</title>
             <editor key="JS" corresp="https://betamasaheft.eu/team.html#JS" xml:id="JS">Jonah Sandford</editor>
             <editor key="RL" corresp="https://betamasaheft.eu/team.html#RL" xml:id="RL">Ralph Lee</editor>
@@ -21,15 +21,15 @@
                                                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 17:46:14</date><date type="lastModified">19.11.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00004/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00004</idno><idno type="filename">EMIP00004.xml</idno><idno type="ID">EMIP00004</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:59:20</date><date type="lastModified">19.11.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00004/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00004</idno><idno type="filename">EMIP00004.xml</idno><idno type="ID">EMIP00004</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                 <repository ref="https://betamasaheft.eu/INS0023Eliza">private collection of Eliza Bennett</repository>
+                 <repository ref="https://betamasaheft.eu/INS0023Eliza"/>
                  <collection>Eliza</collection>
                   <idno n="209" facs="EMIP/Codices/4/" corresp="https://betamasaheft.eu/api/iiif/EMIP00004/manifest">Eliza Codex 3</idno>
                  <altIdentifier>
-                   <repository ref="https://betamasaheft.eu/INS0447EMIP">Ethiopic Manuscript Imaging Project</repository>
+                   <repository ref="https://betamasaheft.eu/INS0447EMIP"/>
                    <collection>EMIP</collection>
                    <idno>EMIP 4</idno>
                  </altIdentifier>
@@ -38,24 +38,24 @@
                   <summary>Psalter, ዳዊት፡</summary>
                   <msItem xml:id="ms_i1">
                      <locus from="1r" to="178r" facs="005"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT2701Dawit">Psalter</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT2701Dawit"/>
 
                      <msItem xml:id="ms_i1.1">
                         <locus from="1r" to="136v" facs="005"/>
-                        <title type="complete" ref="https://betamasaheft.eu/LIT2000Mazmur">Psalms of David</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT2000Mazmur"/>
                      </msItem>
                      <msItem xml:id="ms_i1.2">
                         <locus from="137r" to="151v" facs="141"/>
-                        <title type="complete" ref="https://betamasaheft.eu/LIT1828Mahale">Book of Odes</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT1828Mahale"/>
                      </msItem>
                      <msItem xml:id="ms_i1.3">
                         <locus from="151v" to="159v" facs="156"/>
-                        <title type="complete" ref="https://betamasaheft.eu/LIT2362Songof">Song of Songs</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT2362Songof"/>
                         <note>Common Version</note>
                      </msItem>
                      <msItem xml:id="ms_i1.4">
                         <locus from="160r" to="172v" facs="164"/>
-                        <title type="complete" ref="https://betamasaheft.eu/LIT2509Weddas">Wǝddāse Māryām</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT2509Weddas"/>
                         <note>Arranged for the days of the week</note>
                         <msItem xml:id="ms_i1.4.1">
                            <locus from="160r" facs="164"/>
@@ -89,7 +89,7 @@
 
                      <msItem xml:id="ms_i1.5">
                         <locus from="172v" to="178r" facs="177"/>
-                        <title type="complete" ref="https://betamasaheft.eu/LIT1113Anqasa">ʾAnqaṣa bǝrhān</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT1113Anqasa"/>
                      </msItem>
                   </msItem>
 
@@ -243,7 +243,7 @@
                         </item>
                         <item xml:id="a3">
                           <locus target="#iiv(erso) #iiir(ecto) #iiiv(erso) #ivr(ecto) #ivv(erso)" facs="003 004 005"/>
-                           <desc type="GuestText">Excerpt from <title type="incomplete" ref="https://betamasaheft.eu/LIT2444Temher">Tǝmhǝrta ḫǝbuʾāt</title> with incipit: <foreign xml:lang="gez">ፍትሐ፡ ወዘእምታን፡ (sic) ተንስአ፡<gap reason="omitted"/></foreign></desc>
+                           <desc type="GuestText">Excerpt from <title type="incomplete" ref="https://betamasaheft.eu/LIT2444Temher"/> with incipit: <foreign xml:lang="gez">ፍትሐ፡ ወዘእምታን፡ (sic) ተንስአ፡<gap reason="omitted"/></foreign></desc>
                         </item>
                         <item xml:id="a4">
                            <locus target="#178v" facs="183"/>
@@ -385,7 +385,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage>
            <t:language ident="en">English</t:language>

@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="ESbma002"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Gāntā ʾAfašum, ʿĀddigrāt Bet Māryā, BMA-002</title>
+         <titleStmt>
             <title>Sǝnkǝssar “Synaxarion” (the first half of the year)</title>
             <editor role="cataloguer" key="DE" corresp="https://betamasaheft.eu/team.html#DE" xml:id="ca-DE">Daria Elagina</editor>
             <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
@@ -16,11 +16,11 @@
             under the Creative Commons Attribution-ShareAlike 4.0.</licence>
             </availability>
             
-         <date type="expanded">26.11.2026 at 18:06:16</date><date type="lastModified">20.2.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ESbma002/main</idno><idno type="URI">https://betamasaheft.eu/ESbma002</idno><idno type="filename">ESbma002.xml</idno><idno type="ID">ESbma002</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:08:45</date><date type="lastModified">20.2.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ESbma002/main</idno><idno type="URI">https://betamasaheft.eu/ESbma002</idno><idno type="filename">ESbma002.xml</idno><idno type="ID">ESbma002</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0107BMA">ʿĀddigrāt Bet Māryā</repository>
+                  <repository ref="https://betamasaheft.eu/INS0107BMA"/>
                   <collection>Ethio-SPaRe</collection>
                   <idno facs="BMA/002/BMA-002" n="239" corresp="https://betamasaheft.eu/api/iiif/ESbma002/manifest">BMA-002</idno>
                </msIdentifier>
@@ -45,33 +45,27 @@
                      <note>The commemorative notices are followed by ʿarke-hymns</note>
                      <msItem xml:id="ms_i1.1">
                         <locus from="4ra" to="42vb"/>
-                        <title ref="https://betamasaheft.eu/LIT4035SenkessarDL#Maskaram">Sǝnkǝsār (Second revision, Dabra Libānos recension):
-        Maskaram</title>
+                        <title ref="https://betamasaheft.eu/LIT4035SenkessarDL#Maskaram"/>
                      </msItem>
                      <msItem xml:id="ms_i1.2">
                         <locus from="43ra" to="75vc"/>
-                        <title ref="https://betamasaheft.eu/LIT4035SenkessarDL#Teqemt">Sǝnkǝsār (Second revision, Dabra Libānos recension):
-        Ṭǝqǝmt</title>
+                        <title ref="https://betamasaheft.eu/LIT4035SenkessarDL#Teqemt"/>
                      </msItem>
                      <msItem xml:id="ms_i1.3">
                         <locus from="76ra" to="113rc"/>
-                        <title ref="https://betamasaheft.eu/LIT4035SenkessarDL#Hedar">Sǝnkǝsār (Second revision, Dabra Libānos recension):
-        Hedar</title>                        
+                        <title ref="https://betamasaheft.eu/LIT4035SenkessarDL#Hedar"/>                        
                      </msItem>
                      <msItem xml:id="ms_i1.4">
                         <locus from="114ra" to="155vc"/>
-                        <title ref="https://betamasaheft.eu/LIT4035SenkessarDL#Tahsas">Sǝnkǝsār (Second revision, Dabra Libānos recension):
-        Tahsas</title>
+                        <title ref="https://betamasaheft.eu/LIT4035SenkessarDL#Tahsas"/>
                      </msItem>
                      <msItem xml:id="ms_i1.5">
                         <locus from="156ra" to="202vc"/>
-                        <title ref="https://betamasaheft.eu/LIT4035SenkessarDL#Terr">Sǝnkǝsār (Second revision, Dabra Libānos recension):
-        Terr</title>
+                        <title ref="https://betamasaheft.eu/LIT4035SenkessarDL#Terr"/>
                      </msItem>
                      <msItem xml:id="ms_i1.6">
                         <locus from="203ra" to="237ra"/>
-                        <title ref="https://betamasaheft.eu/LIT4035SenkessarDL#Yakkatit">Sǝnkǝsār (Second revision, Dabra Libānos recension):
-        Yakkatit</title>
+                        <title ref="https://betamasaheft.eu/LIT4035SenkessarDL#Yakkatit"/>
                      </msItem>
                      
                   </msItem>
@@ -371,7 +365,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          
          <t:textClass>

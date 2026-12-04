@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFet87"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien 87</title>
+         <titleStmt>
             <title>Prayers from the Maṣḥafa saʿātāt and other prayers</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,12 +14,12 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">9.12.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet87/main</idno><idno type="URI">https://betamasaheft.eu/BNFet87</idno><idno type="filename">BNFet87.xml</idno><idno type="ID">BNFet87</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">9.12.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet87/main</idno><idno type="URI">https://betamasaheft.eu/BNFet87</idno><idno type="filename">BNFet87.xml</idno><idno type="ID">BNFet87</idno></publicationStmt>
       
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <idno facs="https://gallica.bnf.fr/ark:/12148/btv1b10099836h" corresp="https://gallica.bnf.fr/ark:/12148/btv1b10099836h">BnF Éthiopien 87</idno>
@@ -49,7 +49,7 @@
             
             
                   <msItem xml:id="ms_i3">
-                     <title type="incomplete" ref="https://betamasaheft.eu/LIT1961Mashaf">Prayers from the <ref type="work" corresp="https://betamasaheft.eu/LIT1961Mashaf">Maṣḥafa saʿātāt</ref>
+                     <title type="incomplete" ref="https://betamasaheft.eu/LIT1961Mashaf">Prayers from the <ref type="work" corresp="https://betamasaheft.eu/LIT1961Mashaf"/>
                      </title>
                      <textLang mainLang="gez"/>
                   </msItem>
@@ -97,7 +97,7 @@
                   <additions>
                      <list>
                         <item xml:id="e1">
-                           <desc>The name of the owner,<persName role="owner" ref="https://betamasaheft.eu/PRS11119Merqorewos">Marqorewos/Marqoryos (Zotenberg: Mercurius)</persName>, is mentioned very often in invocations.</desc>
+                           <desc>The name of the owner,<persName role="owner" ref="https://betamasaheft.eu/PRS11119Merqorewos"/>, is mentioned very often in invocations.</desc>
                         </item>
                      </list>
                   </additions>
@@ -108,7 +108,7 @@
                      <origDate notBefore="1400" notAfter="1499" evidence="lettering"/>
                   </origin>
                   <provenance>Belonged to <persName ref="https://betamasaheft.eu/PRS8700Seguier">Pierre Séguier</persName>, after
-              whose death it was kept at the library of <placeName ref="https://betamasaheft.eu/INS0305SGP">Abbaye de Saint-Germain-des-Prés</placeName> and came to the <placeName ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</placeName> during the French Revolution <date notBefore="1790" notAfter="1795"/>
+              whose death it was kept at the library of <placeName ref="https://betamasaheft.eu/INS0305SGP"/> and came to the <placeName ref="https://betamasaheft.eu/INS0303BNF"/> during the French Revolution <date notBefore="1790" notAfter="1795"/>
                   </provenance>
                </history>
                <additional>
@@ -190,7 +190,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords>
@@ -202,7 +202,7 @@
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11119Merqorewos">Marqorewos/Marqoryos (Zotenberg: Mercurius)</t:persName>
+                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11119Merqorewos"/>
                </t:person>
             </t:listPerson>
          </t:particDesc>

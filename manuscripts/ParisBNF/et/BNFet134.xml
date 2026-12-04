@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFet134"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien 134</title>
+         <titleStmt>
             <title>Gadla ʾAbrǝhām, Gadla Yāʿqob, Gadla Yǝsḥāq, Gadla Qirqos, Gadla Giyorgis</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,12 +14,12 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">29.11.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet134/main</idno><idno type="URI">https://betamasaheft.eu/BNFet134</idno><idno type="filename">BNFet134.xml</idno><idno type="ID">BNFet134</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">29.11.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet134/main</idno><idno type="URI">https://betamasaheft.eu/BNFet134</idno><idno type="filename">BNFet134.xml</idno><idno type="ID">BNFet134</idno></publicationStmt>
       
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <idno facs="https://gallica.bnf.fr/ark:/12148/btv1b10093451h" corresp="https://gallica.bnf.fr/ark:/12148/btv1b10093451h">BnF Éthiopien 134</idno>
@@ -39,7 +39,7 @@
               
                   <msItem xml:id="ms_i1">
                       <locus from="1ra" to="5rb"/>
-                    <title type="incomplete" ref="https://betamasaheft.eu/LIT4058GadlaAII">Gadla ʾAbrǝhām (Recension II)</title>
+                    <title type="incomplete" ref="https://betamasaheft.eu/LIT4058GadlaAII"/>
                       <textLang mainLang="gez"/>
                       <note>The beginning is missing.</note>
                       <listBibl type="text">
@@ -184,7 +184,7 @@
                         <item xml:id="e1">
                            <locus target="#4v #74v"/> 
                            
-                           <desc>The name of the owner <persName role="owner" ref="https://betamasaheft.eu/PRS11261GabraQ">Gabra Qirqos</persName> is mentioned on <locus target="#4v"/> and <locus target="#74v"/>.</desc>
+                           <desc>The name of the owner <persName role="owner" ref="https://betamasaheft.eu/PRS11261GabraQ"/> is mentioned on <locus target="#4v"/> and <locus target="#74v"/>.</desc>
                            <q xml:lang="gez"/>
                         </item>
                 
@@ -196,8 +196,8 @@
                   <origin>
                      <origDate notBefore="1400" notAfter="1450" evidence="lettering"/>
                   </origin>
-                  <provenance> Belonged to <persName role="owner" ref="https://betamasaheft.eu/PRS8700Seguier">Pierre Séguier</persName>, after whose death it was kept at the library of <placeName ref="https://betamasaheft.eu/INS0305SGP">Abbaye de Saint-Germain-des-Prés</placeName>
-              and came to the <placeName ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</placeName> during the French Revolution <date notBefore="1790" notAfter="1795"/>.</provenance>
+                  <provenance> Belonged to <persName role="owner" ref="https://betamasaheft.eu/PRS8700Seguier"/>, after whose death it was kept at the library of <placeName ref="https://betamasaheft.eu/INS0305SGP"/>
+              and came to the <placeName ref="https://betamasaheft.eu/INS0303BNF"/> during the French Revolution <date notBefore="1790" notAfter="1795"/>.</provenance>
                </history>
          
                <additional>
@@ -294,7 +294,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="t:div" use="@xml:id"><desc><list><item>FinalNote</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="t:div" use="@xml:id"><desc><list><item>FinalNote</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords>
@@ -305,7 +305,7 @@
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11261GabraQ">Gabra Qirqos</t:persName>
+                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11261GabraQ"/>
                </t:person>
             </t:listPerson>
          </t:particDesc>
@@ -332,7 +332,7 @@
          <t:div type="edition" xml:id="div1BNFet134">
             <t:div type="textpart" xml:id="FinalNote" xml:lang="gez" corresp="https://betamasaheft.eu/BNFet134#ms_i5">
                <t:note xml:lang="en">Final note of the <t:foreign xml:lang="gez">Gadla Giyorgis</t:foreign>. The name <t:foreign xml:lang="gez">Ṗāṗṗās Qerǝllos</t:foreign>
-            is probably a variant of <t:persName ref="https://betamasaheft.eu/PRS8767Seqrates">Sǝqraṭǝs</t:persName>.</t:note> 
+            is probably a variant of <t:persName ref="https://betamasaheft.eu/PRS8767Seqrates"/>.</t:note> 
                
                <t:ab>
             ለእግዚእየ፡ አነ፡ ገብሩ፡ ለቅዱስ፡ ጊዮርጊስ፡ ጳጳስ፡ ቄርሎስ፡ ተላዊያኒሁ፡ ለእግዚእየ፡ ጊዮርጊስ፡ በከመ፡ ሐተትክዎ፡ ለሠብዐ፡ ነገሥት፡

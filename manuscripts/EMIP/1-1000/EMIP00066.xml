@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="EMIP00066"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Denver, CO, private collection of Eliza Bennett, Eliza Codex 36</title>
+         <titleStmt>
             <title xml:id="t1">Eliza Codex 36</title>
             <editor key="JS" corresp="https://betamasaheft.eu/team.html#JS" xml:id="JS">Jonah Sandford</editor>
             <editor key="RL" corresp="https://betamasaheft.eu/team.html#RL" xml:id="RL">Ralph Lee</editor>
@@ -21,15 +21,15 @@
                                                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 17:46:14</date><date type="lastModified">13.11.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00066/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00066</idno><idno type="filename">EMIP00066.xml</idno><idno type="ID">EMIP00066</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:59:20</date><date type="lastModified">13.11.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00066/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00066</idno><idno type="filename">EMIP00066.xml</idno><idno type="ID">EMIP00066</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0023Eliza">private collection of Eliza Bennett</repository>
+                  <repository ref="https://betamasaheft.eu/INS0023Eliza"/>
                   <collection>Eliza</collection>
                   <idno n="129" facs="EMIP/Codices/66/" corresp="https://betamasaheft.eu/api/iiif/EMIP00066/manifest">Eliza Codex 36</idno>
                   <altIdentifier>
-                     <repository ref="https://betamasaheft.eu/INS0447EMIP">Ethiopic Manuscript Imaging Project</repository>
+                     <repository ref="https://betamasaheft.eu/INS0447EMIP"/>
                      <collection>EMIP</collection>
                      <idno>EMIP 66</idno>
                   </altIdentifier>
@@ -40,20 +40,20 @@
 
                   <msItem xml:id="ms_i1">
                      <locus from="1r" to="40r" facs="003"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT2246salotz">Ṣalot za-ʾǝgzǝʾtǝna Māryām ba-Dabra Golgotā</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT2246salotz"/>
                   </msItem>
                   <msItem xml:id="ms_i2">
                      <locus from="41r" to="50v" facs="043"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT2444Temher">Tǝmhǝrta ḫǝbuʾāt</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT2444Temher"/>
                   </msItem>
                   <msItem xml:id="ms_i3">
                      <locus from="52v" to="53v" facs="055"/>
                      <locus from="50v" to="51r" facs="053"/>
-                     <title type="incomplete" ref="https://betamasaheft.eu/LIT2295Sayfam">Sayfa malakot</title>
+                     <title type="incomplete" ref="https://betamasaheft.eu/LIT2295Sayfam"/>
                   </msItem>
                   <msItem xml:id="ms_i4">
                      <locus from="53v" to="55r" facs="056"/>
-                     <title type="incomplete" ref="https://betamasaheft.eu/LIT3083RepCh363">ʾƎgziʾabǝḥer za-bǝrhānāt ʾǝgziʾabǝḥer za-śǝlṭānāt</title>
+                     <title type="incomplete" ref="https://betamasaheft.eu/LIT3083RepCh363"/>
                      </msItem>
 
                </msContents>
@@ -140,17 +140,17 @@
                      </decoNote>
                     <decoNote type="miniature" xml:id="d2">
                         <locus target="#4r" facs="006"/>
-                        <desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1084JesusChrist">JesusChrist</ref> (to the right) holds his hand up to two other people
+                        <desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1084JesusChrist"/> (to the right) holds his hand up to two other people
                         </desc>
                      </decoNote>
                     <decoNote type="miniature" xml:id="d3">
                         <locus target="#28r" facs="030"/>
-                        <desc>Saint <persName ref="https://betamasaheft.eu/PRS4585Georgeo">St George of Lydda</persName> and the <term key="dragon" ana="#dragon"/>, <ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan">Holy Man Portrait</ref>
+                        <desc>Saint <persName ref="https://betamasaheft.eu/PRS4585Georgeo"/> and the <term key="dragon" ana="#dragon"/>, <ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan"/>
                         </desc>
                      </decoNote>
                     <decoNote type="miniature" xml:id="d4">
                         <locus target="#56v" facs="059"/>
-                        <desc>Jesus with three others, man in front of Jesus has one eye closed <ref type="authFile" corresp="https://betamasaheft.eu/AT1084JesusChrist">JesusChrist</ref>
+                        <desc>Jesus with three others, man in front of Jesus has one eye closed <ref type="authFile" corresp="https://betamasaheft.eu/AT1084JesusChrist"/>
                         </desc>
                      </decoNote>
                     <decoNote type="frame" xml:id="d5">
@@ -279,7 +279,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
       <calendarDesc>

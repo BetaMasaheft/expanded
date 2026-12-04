@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFabb173"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien d'Abbadie 173</title>
+         <titleStmt>
             <title>Four Gospels</title>
             <editor role="cataloguer" key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="ca-DN">Denis Nosnitsin</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -17,11 +17,11 @@
                </licence>
             </availability>
 
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">28.6.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb173/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb173</idno><idno type="filename">BNFabb173.xml</idno><idno type="ID">BNFabb173</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">28.6.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb173/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb173</idno><idno type="filename">BNFabb173.xml</idno><idno type="ID">BNFabb173</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
               <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <collection>d'Abbadie</collection>
@@ -35,25 +35,25 @@
 
                   <msItem xml:id="ms_i1">
                     <locus from="1ra" to="107ra"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT1560Gospel">Four Gospels</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT1560Gospel"/>
                      <note>The Four Gospels lack prefatory texts.</note>
 
                            <msItem xml:id="ms_i1.1">
                               <locus from="1ra" to="30rb"/>
-                              <title type="complete" ref="https://betamasaheft.eu/LIT2709Matthew">Gospel of Matthew (Mt)</title>
+                              <title type="complete" ref="https://betamasaheft.eu/LIT2709Matthew"/>
                               <textLang mainLang="gez"/>
                               </msItem>
 
 
                               <msItem xml:id="ms_i1.2">
                                 <locus from="31ra" to="55ra"/>
-                                 <title type="complete" ref="https://betamasaheft.eu/LIT2711Mark">Gospel of Mark (Mk)</title>
+                                 <title type="complete" ref="https://betamasaheft.eu/LIT2711Mark"/>
                                  <textLang mainLang="gez"/>
                               </msItem>
 
                                  <msItem xml:id="ms_i1.3">
                                     <locus from="55rb" to="85rb"/>
-                                    <title type="complete" ref="https://betamasaheft.eu/LIT2713Luke">Bǝsrāta Luqās</title>
+                                    <title type="complete" ref="https://betamasaheft.eu/LIT2713Luke"/>
                                     <textLang mainLang="gez"/>
                                     <note>The Gospel of Luke starts not on the recto side of a new folium, but in the column b (<ref target="#55rb"/>) immediately
                                     after the preceeding Gospel of Mark.</note>
@@ -61,7 +61,7 @@
 
                               <msItem xml:id="ms_i1.4">
                                  <locus from="86ra" to="107rb"/>
-                                 <title type="complete" ref="https://betamasaheft.eu/LIT2715John">Gospel of John</title>
+                                 <title type="complete" ref="https://betamasaheft.eu/LIT2715John"/>
                                  <textLang mainLang="gez"/>
                                </msItem>
                              </msItem>
@@ -174,7 +174,7 @@
                              <seg type="ink">Black, red.</seg>
                              <desc>Somewhat irregular, careful; by a mediocre scribe.
                                The script is very small and nearly impossible to
-                               to read, as in <ref type="mss" corresp="https://betamasaheft.eu/BNFabb95">Paris, Bibliothèque nationale de France, BnF Éthiopien d'Abbadie 95</ref>; in some parts of the
+                               to read, as in <ref type="mss" corresp="https://betamasaheft.eu/BNFabb95"/>; in some parts of the
                                manuscript it's size is bigger, according to the number of written lines.</desc>
                              </handNote>
                   </handDesc>
@@ -289,7 +289,7 @@
                      <origDate notBefore="1750" notAfter="1848"/>
                      A small-size Four Gospels. The name
                       of the commissioner has been erased from the headings and explicits.                  </origin>
-                    <provenance>The manuscript was possibly in possession of <persName cert="medium" ref="https://betamasaheft.eu/PRS13441WaldaYohannes">Walda Yoḥannǝs</persName> before it was
+                    <provenance>The manuscript was possibly in possession of <persName cert="medium" ref="https://betamasaheft.eu/PRS13441WaldaYohannes"/> before it was
                       acquired by <persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d'Abbadie</persName>
                       sometime between <date>1840</date> and <date>1848</date>.
                     </provenance>
@@ -392,15 +392,15 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                  <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                </t:person>
                <t:person>
-                <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                </t:person>
                <t:person>
                 <t:persName role="owner" cert="low" ref="https://betamasaheft.eu/PRS13446GabraKrestos">Gabra Krǝstos</t:persName>

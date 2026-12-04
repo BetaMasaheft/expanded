@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="ESaqm001"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Gulo Maḵadā, ʾAgarhǝse ʾAbuna Māmās, AQM-035</title>
+         <titleStmt>
             <title>Gadla Māmās "Vita of Māmās" / Taʾammǝra Māmās "Miracles of Māmās"</title>
             <editor role="cataloguer" key="SH" corresp="https://betamasaheft.eu/team.html#SH" xml:id="ca-SH">Susanne Hummel</editor>
             <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
@@ -16,11 +16,11 @@
             under the Creative Commons Attribution-ShareAlike 4.0.</licence>
             </availability>
             
-         <date type="expanded">26.11.2026 at 18:06:16</date><date type="lastModified">16.8.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ESaqm001/main</idno><idno type="URI">https://betamasaheft.eu/ESaqm001</idno><idno type="filename">ESaqm001.xml</idno><idno type="ID">ESaqm001</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:08:45</date><date type="lastModified">16.8.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ESaqm001/main</idno><idno type="URI">https://betamasaheft.eu/ESaqm001</idno><idno type="filename">ESaqm001.xml</idno><idno type="ID">ESaqm001</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0091AQM">ʾAgarhǝse ʾAbuna Māmās</repository>
+                  <repository ref="https://betamasaheft.eu/INS0091AQM"/>
                   <collection>Ethio-SPaRe</collection>                  
                   <idno facs="AQM/001/AQM-001" n="43" corresp="https://betamasaheft.eu/api/iiif/ESaqm001/manifest">AQM-035</idno>
                </msIdentifier>
@@ -32,10 +32,10 @@
                      Additiones 1-3.</summary>
                   <msItem xml:id="ms_i1">
                      <locus from="3ra" to="39va"/>
-                     <title ref="https://betamasaheft.eu/LIT6481DossierMamas">Hagiographic Dossier of Māmās</title> 
+                     <title ref="https://betamasaheft.eu/LIT6481DossierMamas"/> 
                      <msItem xml:id="ms_i1.1">
                         <locus from="3ra" to="24rb"/>
-                        <title ref="https://betamasaheft.eu/LIT6470GadlaMamas">Gadla Māmās za-Gʷǝdgʷǝdā</title>  
+                        <title ref="https://betamasaheft.eu/LIT6470GadlaMamas"/>  
                         <note>Text I ("Vita of Mamas") does not contain the last chapter (kidan-scene)
                            as presented in<ref type="mss" corresp="https://betamasaheft.eu/ESaqm002">AQM-002</ref> (<locus from="24va" to="29ra">24va-29ra</locus>).</note>
                         
@@ -43,7 +43,7 @@
                      <msItem xml:id="ms_i1.2">
                         <locus from="1ra" to="2rb"/>
                         <locus from="24rb" to="39va"/>
-                        <title ref="https://betamasaheft.eu/LIT6471TaammeraMamas">Taʾammǝra Māmās</title> 
+                        <title ref="https://betamasaheft.eu/LIT6471TaammeraMamas"/> 
                         <note>In Text II ("Miracles of Mamas") most of the miracles are numbered. The
                            8th miracle is missing in<ref type="mss" corresp="https://betamasaheft.eu/ESaqm002">AQM-002</ref>.
                            The 12th miracle begins on <locus target="#38vb">38vb</locus> l.5. Its
@@ -181,7 +181,7 @@
                <history>
                   <origin>
                      <origPlace>
-                        <placeName ref="https://betamasaheft.eu/INS0091AQM">ʾAgarhǝse ʾAbuna Māmās</placeName>
+                        <placeName ref="https://betamasaheft.eu/INS0091AQM"/>
                      </origPlace>
                      <origDate notBefore="1750" notAfter="1800">According to Additio 2, the Ms. was
                         written in the time of King Takla Giyorgis (r. several periods between
@@ -277,7 +277,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          
          <t:textClass>

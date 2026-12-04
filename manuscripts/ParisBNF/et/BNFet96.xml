@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFet96"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien 96</title>
+         <titleStmt>
             <title>Ḫoḫǝta bǝrhān</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,12 +14,12 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">15.9.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet96/main</idno><idno type="URI">https://betamasaheft.eu/BNFet96</idno><idno type="filename">BNFet96.xml</idno><idno type="ID">BNFet96</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">15.9.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet96/main</idno><idno type="URI">https://betamasaheft.eu/BNFet96</idno><idno type="filename">BNFet96.xml</idno><idno type="ID">BNFet96</idno></publicationStmt>
       
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <idno>BnF Éthiopien 96</idno>
@@ -71,7 +71,7 @@
                   <additions>
                      <list>
                         <item xml:id="e1">
-                           <desc>The name of the owner,  <persName role="owner" ref="https://betamasaheft.eu/PRS11148MalakS">Malʾak Śamrā</persName>,  is mentioned in several invocations.</desc>
+                           <desc>The name of the owner,  <persName role="owner" ref="https://betamasaheft.eu/PRS11148MalakS"/>,  is mentioned in several invocations.</desc>
                         </item>
                      </list>
                   </additions>
@@ -81,9 +81,9 @@
                   <origin>
                      <origDate notBefore="1500" notAfter="1599" evidence="lettering"/>
                   </origin>
-                  <provenance>Belonged to <persName ref="https://betamasaheft.eu/PRS8700Seguier">Pierre Séguier</persName>, after whose death it was kept at the library of 
-              <placeName ref="https://betamasaheft.eu/INS0305SGP">Abbaye de Saint-Germain-des-Prés</placeName> and came to the 
-              <placeName ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</placeName> during the French Revolution <date notBefore="1790" notAfter="1795"/>
+                  <provenance>Belonged to <persName ref="https://betamasaheft.eu/PRS8700Seguier"/>, after whose death it was kept at the library of 
+              <placeName ref="https://betamasaheft.eu/INS0305SGP"/> and came to the 
+              <placeName ref="https://betamasaheft.eu/INS0303BNF"/> during the French Revolution <date notBefore="1790" notAfter="1795"/>
                   </provenance>
                </history>
                <additional>
@@ -165,7 +165,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords>
@@ -178,7 +178,7 @@
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11148MalakS">Malʾak Śamrā</t:persName>
+                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11148MalakS"/>
                </t:person>
             </t:listPerson>
          </t:particDesc>

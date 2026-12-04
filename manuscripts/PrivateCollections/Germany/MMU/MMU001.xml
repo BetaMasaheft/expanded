@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="MMU001"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Hamburg, MMU private collection, MMU-001</title>
+         <titleStmt>
             <title>Sawāsǝw</title>
             <editor key="DE" corresp="https://betamasaheft.eu/team.html#DE" xml:id="DE">Daria Elagina</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -16,11 +16,11 @@
             under the Creative Commons Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:55:25</date><date type="lastModified">11.8.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/MMU001/main</idno><idno type="URI">https://betamasaheft.eu/MMU001</idno><idno type="filename">MMU001.xml</idno><idno type="ID">MMU001</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:45:19</date><date type="lastModified">11.8.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/MMU001/main</idno><idno type="URI">https://betamasaheft.eu/MMU001</idno><idno type="filename">MMU001.xml</idno><idno type="ID">MMU001</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
               <msIdentifier>
-                <repository ref="https://betamasaheft.eu/INS0963MM">MMU private collection</repository>
+                <repository ref="https://betamasaheft.eu/INS0963MM"/>
                 <collection>MMU private collection</collection>
                 
                 <idno facs="privatecollections/mss/MM-001/MM-001_" n="35" corresp="https://betamasaheft.eu/api/iiif/MMU001/manifest">MMU-001</idno>
@@ -29,7 +29,7 @@
                 <summary/>
                 <msItem xml:id="ms_i1">
                   <locus from="1r"/>
-                  <title xml:lang="en" type="incomplete" ref="https://betamasaheft.eu/LIT2293Sawase">Sawāsǝw (general record)</title>
+                  <title xml:lang="en" type="incomplete" ref="https://betamasaheft.eu/LIT2293Sawase"/>
                   <textLang mainLang="am" otherLangs="gez"/>
                   <note>The text is imperfect at the beginning.</note>
                 </msItem>
@@ -102,27 +102,27 @@
                     <decoNote type="miniature" xml:id="d1">
                       <locus target="#2v"/>
                       <desc>Miniature
-                        of <ref type="authFile" corresp="https://betamasaheft.eu/AT1012Equestrian">Equestrian Saint</ref>,
+                        of <ref type="authFile" corresp="https://betamasaheft.eu/AT1012Equestrian"/>,
                       namely of<persName ref="https://betamasaheft.eu/PRS4585Georgeo">St George</persName>,
                    the <term key="dragon" ana="#dragon">dragon</term>, and the <term key="angel" ana="#angel"/>.</desc>
                     </decoNote>
                     <decoNote type="miniature" xml:id="d2">
                       <locus target="#6r"/>
                       <desc>
-                      Miniature of <ref type="authFile" corresp="https://betamasaheft.eu/AT1031VirginAndChild">Virgin and Child</ref>,
+                      Miniature of <ref type="authFile" corresp="https://betamasaheft.eu/AT1031VirginAndChild"/>,
                       and two
                       <term key="angel" ana="#angel">angels</term> with <term key="sword" ana="#sword">swords</term>.</desc>
                     </decoNote>
                     <decoNote xml:id="d3" type="miniature">
                       <locus target="#27r"/>
                       <desc>Miniature of
-                        <ref type="authFile" corresp="https://betamasaheft.eu/AT1005Crucifixion">Crucifixion of Jesus</ref>, depicting
-                      also <persName ref="https://betamasaheft.eu/PRS6819Mary">St Mary</persName> and
-                    <persName ref="https://betamasaheft.eu/PRS5695John">John</persName>.</desc>
+                        <ref type="authFile" corresp="https://betamasaheft.eu/AT1005Crucifixion"/>, depicting
+                      also <persName ref="https://betamasaheft.eu/PRS6819Mary"/> and
+                    <persName ref="https://betamasaheft.eu/PRS5695John"/>.</desc>
                     </decoNote>
                     <decoNote xml:id="d4" type="miniature">
                       <locus target="#35r"/>
-                      <desc>Miniature of the <ref type="authFile" corresp="https://betamasaheft.eu/AT1050ApparitionResur">Post-Resurrection Appearance of Jesus</ref>.</desc>
+                      <desc>Miniature of the <ref type="authFile" corresp="https://betamasaheft.eu/AT1050ApparitionResur"/>.</desc>
                     </decoNote>
                   </decoDesc>
                   <additions>
@@ -154,7 +154,7 @@
                  </origin>
                <acquisition>The manuscript was acquired
                  in <placeName ref="https://betamasaheft.eu/LOC3010Ethiop">Ethiopia</placeName>
-                 in <placeName ref="https://betamasaheft.eu/LOC2753Dungur">Dungur</placeName>.</acquisition>
+                 in <placeName ref="https://betamasaheft.eu/LOC2753Dungur"/>.</acquisition>
                  
                </history>
                <additional>
@@ -233,7 +233,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords>

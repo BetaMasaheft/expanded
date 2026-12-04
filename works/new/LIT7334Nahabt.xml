@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="work" xml:lang="en" xml:id="LIT7334Nahabt"><teiHeader>
         <fileDesc>
-            <titleStmt><title type="full">Ṣalot baʾǝnta nahabt ʾasmāta Salomon</title>
+            <titleStmt>
                 
                 <title xml:lang="gez" xml:id="t1">ጸሎት፡ በእንተ፡ ነሀብት፡ አስማተ፡ ሰሎሞን፡ </title>
                 <title xml:lang="gez" corresp="#t1" type="normalized">Ṣalot baʾǝnta nahabt ʾasmāta Salomon</title>
@@ -18,7 +18,7 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                                 licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 19:45:54</date><date type="lastModified">25.11.2025</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT7334Nahabt/main</idno><idno type="URI">https://betamasaheft.eu/LIT7334Nahabt</idno><idno type="filename">LIT7334Nahabt.xml</idno><idno type="ID">LIT7334Nahabt</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 12:21:38</date><date type="lastModified">25.11.2025</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT7334Nahabt/main</idno><idno type="URI">https://betamasaheft.eu/LIT7334Nahabt</idno><idno type="filename">LIT7334Nahabt.xml</idno><idno type="ID">LIT7334Nahabt</idno></publicationStmt>
             <sourceDesc>
                 <p/>
             </sourceDesc>
@@ -80,11 +80,15 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="div" unit="incipit" use="@subtype"><desc><list><item>incipit</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="div" unit="incipit" use="@subtype"><desc><list><item>incipit</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
         <profileDesc>
             <creation/>
             <abstract>
-                
+                <p>Prayer against the evil deeds of blacksmiths, recurring on the 'net of <persName ref="https://betamasaheft.eu/PRS8925Solomon"/>' which occurs 
+                    frequently in Ethiopian magic texts and with almost identical incipit text to 
+                    <ref type="work" corresp="https://betamasaheft.eu/LIT4644MagicPr"/>, 
+                    except for the exhortation against blacksmiths, which differs from the spell against ʾaynat Bāryā, the evil eye of people and 
+                    Legewon in <ref type="work" corresp="https://betamasaheft.eu/LIT4644MagicPr"/>.</p>
             </abstract>
             <textClass>
                 <keywords>
@@ -117,7 +121,7 @@
         </revisionDesc>
     </teiHeader><standOff><listRelation>
                     <relation name="saws:isRelatedTo" ref="http://purl.org/saws/ontology#isRelatedTo" active="https://betamasaheft.eu/LIT7334Nahabt" passive="https://betamasaheft.eu/LIT4644MagicPr">
-                        </relation>
+                        <desc>Similar to <ref type="work" corresp="https://betamasaheft.eu/LIT4644MagicPr"/>.</desc></relation>
                 </listRelation></standOff><text>
         <body>
             <div type="bibliography">
@@ -125,7 +129,7 @@
             </div>
             <div type="edition" xml:id="div2LIT7334Nahabt">
                 <div type="textpart" subtype="incipit" xml:lang="gez">
-                    <note>This incipit is taken from <ref type="mss" corresp="https://betamasaheft.eu/BLorient11620">London, British Library, BL Oriental 11620</ref> according to the catalogue description in 
+                    <note>This incipit is taken from <ref type="mss" corresp="https://betamasaheft.eu/BLorient11620"/> according to the catalogue description in 
                         <bibl><ptr target="bm:Strelcyn1978BritishLibrary"/><citedRange unit="page">139</citedRange></bibl>.</note>
                     <ab>በስመ፡ <gap reason="omitted"/> ጸሎት፡ በእንተ፡ ነሀብት፡ አስማተ፡ ሰሎሞን፡ ዘረበቦሙ፡ ለአጋንንት፡ ከመ፡ መርበብ፡ ዘዓሣ፡ ዘባሕር፡ እንዘ፡ ይብል፡ ሰደቃኤል፡ 
                         ጸደቃታኤል፡</ab>

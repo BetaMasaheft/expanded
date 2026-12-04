@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="nar" xml:id="NAR0009history"><teiHeader xml:base="https://betamasaheft.eu/">
         <fileDesc>
-            <titleStmt><title type="full">History of the world</title>
+            <titleStmt>
                 <title>History of the world</title>
                 <editor key="MV" corresp="https://betamasaheft.eu/team.html#MV" xml:id="MV">Massimo Villa</editor>
                 <editor key="AB" role="generalEditor" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,7 +14,7 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                         licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 19:44:43</date><date type="lastModified">2.9.2016</date><idno type="collection">narratives</idno><idno type="url">https://betamasaheft.eu/narratives/NAR0009history/main</idno><idno type="URI">https://betamasaheft.eu/NAR0009history</idno><idno type="filename">NAR0009history.xml</idno><idno type="ID">NAR0009history</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 12:18:23</date><date type="lastModified">2.9.2016</date><idno type="collection">narratives</idno><idno type="url">https://betamasaheft.eu/narratives/NAR0009history/main</idno><idno type="URI">https://betamasaheft.eu/NAR0009history</idno><idno type="filename">NAR0009history.xml</idno><idno type="ID">NAR0009history</idno></publicationStmt>
             <sourceDesc><p>Beta maṣāḥǝft</p></sourceDesc>
         </fileDesc>
       <encodingDesc>
@@ -76,7 +76,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <t:revisionDesc xmlns:t="http://www.tei-c.org/ns/1.0">
             <change when="2016-09-02" who="#MV"><!--{let $resp := $node/@who return $expand:editorslist//t:item[@xml:id = string($resp)]/text()}: --></change>
         </t:revisionDesc>

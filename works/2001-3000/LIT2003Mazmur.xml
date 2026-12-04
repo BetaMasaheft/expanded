@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="work" xml:lang="en" xml:id="LIT2003Mazmur"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Mazmura Krǝstos</title>
+         <titleStmt>
             <title xml:id="t1" xml:lang="gez">መዝሙረ፡ ክርስቶስ፡</title>
             <title xml:lang="gez" corresp="#t1" type="normalized">Mazmura Krǝstos</title>
             <title xml:lang="en" corresp="#t1">Psalter of Jesus Christ</title>
@@ -18,7 +18,7 @@
                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 16:21:01</date><date type="lastModified">14.10.2025</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT2003Mazmur/main</idno><idno type="URI">https://betamasaheft.eu/LIT2003Mazmur</idno><idno type="filename">LIT2003Mazmur.xml</idno><idno type="ID">LIT2003Mazmur</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:11:37</date><date type="lastModified">14.10.2025</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT2003Mazmur/main</idno><idno type="URI">https://betamasaheft.eu/LIT2003Mazmur</idno><idno type="filename">LIT2003Mazmur.xml</idno><idno type="ID">LIT2003Mazmur</idno></publicationStmt>
          <sourceDesc>
             <p>Work of the literatures of Ethiopia and Eritrea</p>
             <p>A TEI file converted from the ETHIO-authority google spreadsheet</p>
@@ -83,7 +83,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="t:div" use="@xml:id"><citeStructure match="t:lg" unit="t:lg" use="@n"><citeStructure match="t:l" unit="t:l" use="@n"><desc><list><item>1</item><item>2</item><item>3</item><item>4</item><item>5</item></list></desc></citeStructure><desc><list><item>1</item><item>44</item><item>150</item><item>151</item><item>152</item><item>167</item><item>171</item></list></desc></citeStructure><desc><list><item>malke</item></list></desc></citeStructure><citeStructure match="t:div" unit="Psalms" use="@subtype"><citeStructure match="t:div" unit="section" use="@subtype"><desc><list><item>Book1</item><item>Book2</item><item>Book3</item><item>Book4</item><item>Book5</item></list></desc></citeStructure><desc><list><item>Psalms</item></list></desc></citeStructure><citeStructure match="t:div" unit="Introduction" use="@xml:id"><desc><list><item>Intro</item></list></desc></citeStructure><citeStructure match="t:div" unit="Canticles" use="@xml:id"><desc><list><item>Canticles</item></list></desc></citeStructure><citeStructure match="t:div" unit="Conclusion" use="@xml:id"><desc><list><item>Concl</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="t:div" use="@xml:id"><citeStructure match="t:lg" unit="t:lg" use="@n"><citeStructure match="t:l" unit="t:l" use="@n"><desc><list><item>1</item><item>2</item><item>3</item><item>4</item><item>5</item></list></desc></citeStructure><desc><list><item>1</item><item>44</item><item>150</item><item>151</item><item>152</item><item>167</item><item>171</item></list></desc></citeStructure><desc><list><item>malke</item></list></desc></citeStructure><citeStructure match="t:div" unit="Psalms" use="@subtype"><citeStructure match="t:div" unit="section" use="@subtype"><desc><list><item>Book1</item><item>Book2</item><item>Book3</item><item>Book4</item><item>Book5</item></list></desc></citeStructure><desc><list><item>Psalms</item></list></desc></citeStructure><citeStructure match="t:div" unit="Introduction" use="@xml:id"><desc><list><item>Intro</item></list></desc></citeStructure><citeStructure match="t:div" unit="Canticles" use="@xml:id"><desc><list><item>Canticles</item></list></desc></citeStructure><citeStructure match="t:div" unit="Conclusion" use="@xml:id"><desc><list><item>Concl</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
          
@@ -96,7 +96,7 @@
          
          <t:abstract>
             <t:p>A <t:date notBefore="1400" notAfter="1500">15th century</t:date> composition in honour
-            of <t:persName ref="https://betamasaheft.eu/PRS5684JesusCh">Jesus Christ</t:persName> attributed to <t:persName role="author" ref="https://betamasaheft.eu/PRS6956Mazmura">Mäzmurä Krǝstos</t:persName>.</t:p>
+            of <t:persName ref="https://betamasaheft.eu/PRS5684JesusCh">Jesus Christ</t:persName> attributed to <t:persName role="author" ref="https://betamasaheft.eu/PRS6956Mazmura"/>.</t:p>
           </t:abstract>
          
       <calendarDesc>
@@ -146,34 +146,34 @@
             <t:div type="textpart" xml:id="Intro">
                <t:label>Introduction</t:label>
                <t:note>The introduction explains in seven sections the plan of the work and enumerates the books which were used in its composition, listed here 
-                  according to the description of <t:ref type="mss" corresp="https://betamasaheft.eu/BLorient534">London, British Library, BL Oriental 534</t:ref> in 
+                  according to the description of <t:ref type="mss" corresp="https://betamasaheft.eu/BLorient534"/> in 
                   <t:bibl>
                      <t:ptr target="bm:Wright1877BM"/>
                      <t:citedRange unit="page">82ab</t:citedRange>
                   </t:bibl>:
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2477Penta">Pentateuch</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1700Judges">Book of Judges</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1696Joshua">Book of Joshua</t:ref>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1697Jubilees">Maṣḥafa kufāle</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1340EnochE">(Ethiopic Book of) Enoch</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1688Job">Book of Job</t:ref>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1719Bookso">Books of Kings</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT2701Dawit">Psalter</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT2195Prover">Proverbs</t:ref>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2516Wisdom">Ṭǝbaba Salomon</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1320Eccles">Ecclesiastes</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT2362Songof">Song of Songs</t:ref>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2358Sirach">Book of Sirach</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1672Isaiah">Book of Isaiah</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1685Bookof">Book of Jeremiah</t:ref>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1373Bookof">Book of Ezekiel (General record)</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1259Daniel">Daniel, Book of</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1374Bookof">Book of Ezra and Nehemiah</t:ref>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1820Maccab">Maccabees, Books of (Vulgata)</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1336Vision">Rāʾǝya ʾElyās</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1315Dodeka">Daqiqa nabiyāt</t:ref>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1560Gospel">Four Gospels</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT4664Introduction">Maqdǝma Ṗawlos ḥawāryā</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1352Epistl">Epistles</t:ref>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1019Actsof">Gǝbra ḥawāryāt</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT3179Revela">Revelation of John</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT2317Senodo">Senodos</t:ref>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1309Didesq">Didǝsqǝlyā</t:ref>, <t:foreign xml:lang="gez">ኪዳን፡</t:foreign>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1957Mashaf">Book of Clement</t:ref>, 
-                  works by <t:persName ref="https://betamasaheft.eu/PRS2546Basilth">Basil of Caesarea</t:persName> and <t:persName ref="https://betamasaheft.eu/PRS2209Athanasi">Athanasius</t:persName>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1586Hayman">Hāymānota ʾabaw</t:ref>, 
-                  works by <t:persName ref="https://betamasaheft.eu/PRS5720JohnChr">John Chrysostom</t:persName>, 
-                  the Book of the 318 Fathers, a Chronicle (<t:foreign xml:lang="gez">ታሪክ፡</t:foreign>), <t:ref type="work" corresp="https://betamasaheft.eu/LIT1395Fethan">Fǝtḥa nagaśt</t:ref>,
-                  works by <t:persName ref="https://betamasaheft.eu/PRS4822Gregory">Gregory of Nazianzos</t:persName>, <t:persName ref="https://betamasaheft.eu/PRS3828Epiphani">Epiphanius of Salamis</t:persName>, <t:persName ref="https://betamasaheft.eu/PRS5651JacobBa">Jacob Baradaeus</t:persName>,
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1919Mashaf">Maṣḥafa bāḥrǝy</t:ref>,  <t:foreign xml:lang="gez">ረድእ፡ ወመምህር፡</t:foreign>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2375Synaxa">Sǝnkǝsār (General record)</t:ref>, 
-                  works by <t:persName ref="https://betamasaheft.eu/PRS3827Ephrem">St Ephrem the Syrian</t:persName>, <t:persName ref="https://betamasaheft.eu/PRS5655Jacobof">Jacob of Sarug</t:persName>, <t:persName ref="https://betamasaheft.eu/PRS2659Benjamin">Benjamin of Alexandria</t:persName>, 
-                  <t:persName ref="https://betamasaheft.eu/PRS3252Cyriacus">Cyriacus of Jerusalem (Hǝryaqos)</t:persName>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/PRS8788Severos">Severos of Ašmunayn</t:ref>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT3989Aragawi">ʾAragāwi manfasāwi</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1399Filkes">Filkǝsyos</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT2382Taamme">Taʾammǝra ʾIyasus</t:ref>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2598Yosipp">Josippon</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1925Mashaf">Maṣḥafa falāsfā ṭabibān (general record)</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1705Kalila">Kalīla wa-Dimna</t:ref>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1401Physio">Physiologus (general record)</t:ref>,  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1199Barala">Baralām wa-Yǝwāsǝf</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT2611Zenaab">Zenā ʾabaw qǝddusān</t:ref>, 
-                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2384Taamme">Taʾammǝra Māryām</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1952Mashaf">Maṣḥafa mǝśṭir</t:ref>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1046Aksima">ʾAksimāros</t:ref>.
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2477Penta"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1700Judges"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1696Joshua"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1697Jubilees"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1340EnochE"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1688Job"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1719Bookso"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT2701Dawit"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT2195Prover"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2516Wisdom"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1320Eccles"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT2362Songof"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2358Sirach"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1672Isaiah"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1685Bookof"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1373Bookof"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1259Daniel"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1374Bookof"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1820Maccab"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1336Vision"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1315Dodeka"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1560Gospel"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT4664Introduction"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1352Epistl"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1019Actsof"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT3179Revela"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT2317Senodo"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1309Didesq"/>, <t:foreign xml:lang="gez">ኪዳን፡</t:foreign>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1957Mashaf"/>, 
+                  works by <t:persName ref="https://betamasaheft.eu/PRS2546Basilth"/> and <t:persName ref="https://betamasaheft.eu/PRS2209Athanasi"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1586Hayman"/>, 
+                  works by <t:persName ref="https://betamasaheft.eu/PRS5720JohnChr"/>, 
+                  the Book of the 318 Fathers, a Chronicle (<t:foreign xml:lang="gez">ታሪክ፡</t:foreign>), <t:ref type="work" corresp="https://betamasaheft.eu/LIT1395Fethan"/>,
+                  works by <t:persName ref="https://betamasaheft.eu/PRS4822Gregory"/>, <t:persName ref="https://betamasaheft.eu/PRS3828Epiphani"/>, <t:persName ref="https://betamasaheft.eu/PRS5651JacobBa"/>,
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1919Mashaf"/>,  <t:foreign xml:lang="gez">ረድእ፡ ወመምህር፡</t:foreign>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2375Synaxa"/>, 
+                  works by <t:persName ref="https://betamasaheft.eu/PRS3827Ephrem"/>, <t:persName ref="https://betamasaheft.eu/PRS5655Jacobof"/>, <t:persName ref="https://betamasaheft.eu/PRS2659Benjamin"/>, 
+                  <t:persName ref="https://betamasaheft.eu/PRS3252Cyriacus"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/PRS8788Severos"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT3989Aragawi"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1399Filkes"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT2382Taamme"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2598Yosipp"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1925Mashaf"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1705Kalila"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1401Physio"/>,  <t:ref type="work" corresp="https://betamasaheft.eu/LIT1199Barala"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT2611Zenaab"/>, 
+                  <t:ref type="work" corresp="https://betamasaheft.eu/LIT2384Taamme"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1952Mashaf"/>, <t:ref type="work" corresp="https://betamasaheft.eu/LIT1046Aksima"/>.
                </t:note>
             </t:div>
             

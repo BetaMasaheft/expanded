@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="ESmm002"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Gāntā ʾAfašum, Māryām Makān, MM-002</title>
+         <titleStmt>
             <title>Maṣḥafa gǝbra ḥǝmāmāt “Book of the Rite of the Holy Week”</title>
             <editor role="cataloguer" key="VP" corresp="https://betamasaheft.eu/team.html#VP" xml:id="ca-VP">Vitagrazia Pisani</editor>
             <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
@@ -16,11 +16,11 @@
             under the Creative Commons Attribution-ShareAlike 4.0.</licence>
             </availability>
             
-         <date type="expanded">26.11.2026 at 18:06:16</date><date type="lastModified">20.11.2019</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ESmm002/main</idno><idno type="URI">https://betamasaheft.eu/ESmm002</idno><idno type="filename">ESmm002.xml</idno><idno type="ID">ESmm002</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:08:45</date><date type="lastModified">20.11.2019</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ESmm002/main</idno><idno type="URI">https://betamasaheft.eu/ESmm002</idno><idno type="filename">ESmm002.xml</idno><idno type="ID">ESmm002</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0141MM">Māryām Makān</repository>
+                  <repository ref="https://betamasaheft.eu/INS0141MM"/>
                   <collection>Ethio-SPaRe</collection>
                   <idno facs="MM/002/MM-002" n="219" corresp="https://betamasaheft.eu/api/iiif/ESmm002/manifest">MM-002</idno>
                </msIdentifier>
@@ -69,7 +69,7 @@
  Additio 1; colophon.</summary>
                   <msItem xml:id="ms_i1">
                      <locus from="3ra" to="205rb"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT1544Gebrah">Gǝbra Ḥǝmāmāt</title>                     
+                     <title type="complete" ref="https://betamasaheft.eu/LIT1544Gebrah"/>                     
                      <msItem xml:id="ms_i1.1">
                         <locus from="3ra" to="6ra"/>
                         <title type="complete" ref="https://betamasaheft.eu/LIT1544Gebrah#Introduction">Introduction</title>
@@ -159,11 +159,11 @@
                            <title type="complete" ref="https://betamasaheft.eu/LIT1544Gebrah#FridayNight">Night hours</title>            
                            <msItem xml:id="ms_i1.8.1.1">
                               <locus from="118vc" to="123rc"/>
-                              <title type="complete" ref="https://betamasaheft.eu/LIT2142OntheS">On the Saying of Christ "If it be Possible, Let this Cup Pass from Me"</title>                           
+                              <title type="complete" ref="https://betamasaheft.eu/LIT2142OntheS"/>                           
                            </msItem>
                            <msItem xml:id="ms_i1.8.1.2">
                               <locus from="127va" to="129rc"/>
-                              <title type="complete" ref="https://betamasaheft.eu/LIT2444Temher">Tǝmhǝrta ḫǝbuʾāt</title> 
+                              <title type="complete" ref="https://betamasaheft.eu/LIT2444Temher"/> 
                            </msItem>
                            
                            <colophon xml:id="coloph1" xml:lang="gez">
@@ -183,7 +183,7 @@
                            <title type="complete" ref="https://betamasaheft.eu/LIT1544Gebrah#FridayDay">Day hours</title>
                            <msItem xml:id="ms_i1.8.2.1">
                               <locus from="153vc" to="162va"/>
-                              <title type="complete" ref="https://betamasaheft.eu/LIT1180Baenta">Baʾǝnta ʾabuna ʾAbrǝhām</title>     
+                              <title type="complete" ref="https://betamasaheft.eu/LIT1180Baenta"/>     
                               
                               <explicit xml:lang="gez" type="subscriptio" xml:id="subGH1" corresp="LIT1180Baenta#colophon">
                                  <locus target="#162rc">162rc-va</locus><note>The Homily by Jacob of Serug on
@@ -532,7 +532,7 @@
                <history>
                   <origin>
                      <origPlace>
-                        <placeName ref="https://betamasaheft.eu/INS0141MM">Māryām Makān</placeName>
+                        <placeName ref="https://betamasaheft.eu/INS0141MM"/>
                      </origPlace>
                      <origDate notBefore="1800" notAfter="1830">Early 19th cent. (?)<note><persName role="donor" ref="https://betamasaheft.eu/PRS8265Sabagadi">Sabā Gādis</persName>
                       is mentioned as the commissioner on <locus target="#205rb">205rb</locus>.
@@ -626,7 +626,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          
          <t:textClass>

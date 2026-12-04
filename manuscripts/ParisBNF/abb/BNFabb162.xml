@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFabb162"><teiHeader xml:base="https://betamasaheft.eu/">
         <fileDesc>
-            <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien d'Abbadie 162</title>
+            <titleStmt>
                 <title>Book of Confession, Book of Christening, Rampant of the Cross, Lament of the Virgin </title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
@@ -18,11 +18,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                         licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">17.6.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb162/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb162</idno><idno type="filename">BNFabb162.xml</idno><idno type="ID">BNFabb162</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">17.6.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb162/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb162</idno><idno type="filename">BNFabb162.xml</idno><idno type="ID">BNFabb162</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                        <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                         <collection>Manuscrits orientaux</collection>
                         <collection>Fonds éthiopien</collection>
                         <collection>d'Abbadie</collection>
@@ -32,13 +32,13 @@
                           
                           <msItem xml:id="ms_i1">
                               <locus from="1r" to="7rb"/>
-                              <title type="complete" ref="https://betamasaheft.eu/LIT1956Mashaf">Maṣḥafa nuzāze</title>
+                              <title type="complete" ref="https://betamasaheft.eu/LIT1956Mashaf"/>
                               <textLang mainLang="gez"/>                              
                           </msItem>
                         
                         <msItem xml:id="ms_i2">
                             <locus from="7va" to="20rb"/>
-                            <title type="complete" ref="https://betamasaheft.eu/LIT1940Mashaf">Maṣḥafa krǝstǝnnā (General record)</title>
+                            <title type="complete" ref="https://betamasaheft.eu/LIT1940Mashaf"/>
                             <textLang mainLang="gez"/>
                             <explicit xml:lang="gez">ተተርጐመት፡ ዛቲ፡ መጽሐፍ፡ እምልሳነ፡ ቅብጢ፡ ወዓረቢ፡ 
                                 ኀበ፡ ነገረ፡ ግዕዝ፡ አሜን።                                
@@ -47,7 +47,7 @@
                         
                         <msItem xml:id="ms_i3">
                             <locus from="20va" to="34ra"/>
-                            <title type="complete" ref="https://betamasaheft.eu/LIT5696MagicPrayer">Rampart of the Cross (General record)</title>
+                            <title type="complete" ref="https://betamasaheft.eu/LIT5696MagicPrayer"/>
                             <textLang mainLang="gez"/>
                             <incipit xml:lang="gez"><hi rend="rubric">በስመ፡ አብ፡ ወወልድ፡ ወመንፈስ፡ ቅዱስ፡ ፩አምላክ፡ አአ</hi>ትብ፡ ወእትነሣእ፡ በስመ፡ አብ፡ ወወልድ፡ ወመንፈስ፡ ቅዱስ፡
                                 ፫አስማተ፡ ነሢእየ፡ እትመረጐዝ፡ እመኒ፡ ወደቁ፡ እትነሣእ፨ ወእመሂ፡ ሖርኩ፡ ውስተ፡ ጽልመት፡ እግዚአብሔር፡ ያበርህ፡ ሊተ፡ በእግዚአብሔር፡ ተወከልኩ፡ አመንኩ፡
@@ -116,7 +116,7 @@
                            The manuscript was written for <persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d'Abbadie</persName>,
                           sometime between <date>1840</date> and <date>1848</date>.
                         </origin>  
-                        <acquisition>The manuscript entered <placeName ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</placeName> in
+                        <acquisition>The manuscript entered <placeName ref="https://betamasaheft.eu/INS0303BNF"/> in
                             <date>1902</date>.</acquisition>
                     </history>
                     <additional>
@@ -208,7 +208,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
             <t:creation/>
             <t:abstract>
@@ -217,10 +217,10 @@
             <t:particDesc>
                <t:listPerson>
                    <t:person>
-                       <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                       <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                    </t:person> 
                   <t:person>
-                     <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                     <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                   </t:person>                  
                  </t:listPerson>
                 </t:particDesc>

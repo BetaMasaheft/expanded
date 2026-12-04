@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFet4"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien 4</title>
+         <titleStmt>
             <title>Genesis, Exodus</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,12 +14,12 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">20.5.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet4/main</idno><idno type="URI">https://betamasaheft.eu/BNFet4</idno><idno type="filename">BNFet4.xml</idno><idno type="ID">BNFet4</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">20.5.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet4/main</idno><idno type="URI">https://betamasaheft.eu/BNFet4</idno><idno type="filename">BNFet4.xml</idno><idno type="ID">BNFet4</idno></publicationStmt>
 
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <idno facs="https://gallica.bnf.fr/ark:/12148/btv1b100933694" corresp="https://gallica.bnf.fr/ark:/12148/btv1b100933694">BnF Éthiopien 4</idno>
@@ -55,7 +55,7 @@
                      </note>
                      <note>Pericopes are marked in the margins</note>
                      <note>The manuscript's text  nearly always agrees with that of
-                <ref type="mss" corresp="https://betamasaheft.eu/BSLet169">Cambridge, Cambridge University Library Collections, BFBS Mss 169</ref>
+                <ref type="mss" corresp="https://betamasaheft.eu/BSLet169"/>
                      </note>
                   </msItem>
 
@@ -94,14 +94,14 @@
                      <list>
                         <item xml:id="a1">
                            <locus target="#130v"/>
-                           <desc type="GuestText">A fragment of <title type="incomplete" ref="https://betamasaheft.eu/LIT1367Exodus">Exodus</title> (20:10-11)</desc>
+                           <desc type="GuestText">A fragment of <title type="incomplete" ref="https://betamasaheft.eu/LIT1367Exodus"/> (20:10-11)</desc>
                         </item>
                         <item xml:id="a2">
 
                            <locus target="#130r">130r, right column, bottom</locus>
                            <desc type="PurchaseNote">A note added at the end of the text of the Genesis states
                   that it had been bought by
-                  <persName ref="https://betamasaheft.eu/PRS10794Marqos">Marqos</persName> from the Jews for 300 silver coins</desc>
+                  <persName ref="https://betamasaheft.eu/PRS10794Marqos"/> from the Jews for 300 silver coins</desc>
                            <q xml:lang="gez">ዝመጽሐፍ፡
                   ዘተስ<supplied reason="undefined" resp="PRS10747Zotenbe">ተ</supplied>ሰየጦ፡
                   እምአይሁድ፡ 
@@ -131,9 +131,9 @@
                   <origin>
                      <origDate notBefore="1400" notAfter="1499" evidence="lettering"/>
                   </origin>
-                  <provenance>The manuscripts belonged to <persName ref="https://betamasaheft.eu/PRS8700Seguier">Pierre Séguier</persName>, who  bequeathed it to 
-                     <persName ref="https://betamasaheft.eu/PRS13038Coislin">Henri-Charles du Cambout de Coislin</persName>, after whose death  in <date>1732</date> it was bequeathed to the library of the <placeName ref="https://betamasaheft.eu/INS0305SGP">Abbaye de Saint-Germain-des-Prés</placeName> and came to the
-              <placeName ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</placeName> during the French Revolution <date notBefore="1790" notAfter="1795"/>
+                  <provenance>The manuscripts belonged to <persName ref="https://betamasaheft.eu/PRS8700Seguier"/>, who  bequeathed it to 
+                     <persName ref="https://betamasaheft.eu/PRS13038Coislin"/>, after whose death  in <date>1732</date> it was bequeathed to the library of the <placeName ref="https://betamasaheft.eu/INS0305SGP"/> and came to the
+              <placeName ref="https://betamasaheft.eu/INS0303BNF"/> during the French Revolution <date notBefore="1790" notAfter="1795"/>
                   </provenance>
                </history>
                <additional>
@@ -215,15 +215,15 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS10794Marqos">Marqos</t:persName>
+                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS10794Marqos"/>
                </t:person>
                <t:person>
-                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS8700Seguier">Pierre Séguier</t:persName>
+                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS8700Seguier"/>
                </t:person>
             </t:listPerson>
          </t:particDesc>

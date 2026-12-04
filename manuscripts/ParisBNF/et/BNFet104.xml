@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFet104"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien 104</title>
+         <titleStmt>
             <title>Salāms and Homily</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -15,12 +15,12 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                   licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">16.1.2025</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet104/main</idno><idno type="URI">https://betamasaheft.eu/BNFet104</idno><idno type="filename">BNFet104.xml</idno><idno type="ID">BNFet104</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">16.1.2025</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet104/main</idno><idno type="URI">https://betamasaheft.eu/BNFet104</idno><idno type="filename">BNFet104.xml</idno><idno type="ID">BNFet104</idno></publicationStmt>
 
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <idno>BnF Éthiopien 104</idno>
@@ -40,7 +40,7 @@
                      <summary/>
 
                      <msItem xml:id="p1_i1">
-                        <title type="complete" ref="https://betamasaheft.eu/LIT2741RepCh25">Malkǝʾa ḥǝmāmāta masqal</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT2741RepCh25"/>
                         <textLang mainLang="gez"/>
                         <note>This <foreign xml:lang="gez">salām</foreign> has 54 stanzas, the
                            following is the first. <foreign xml:lang="gez">
@@ -111,7 +111,7 @@
                      <summary/>
 
                      <msItem xml:id="p2_i1">
-                        <title type="complete" ref="https://betamasaheft.eu/LIT2886RepCh167">Malkǝʾa Mikāʾel</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT2886RepCh167"/>
                         <textLang mainLang="gez"/>
                         <incipit xml:lang="gez">
                            <lb/>እኁዛነ፡ አርማ<supplied reason="undefined" resp="PRS10747Zotenbe">ሕ፡</supplied> ወማእፀድ። <lb/> ማኅበረ፡ ሚካኤል፡ ተስዓ፡ ወትስዐቱ፡ ነገድ። </incipit>
@@ -211,7 +211,7 @@
                      </msItem>
 
                      <msItem xml:id="p3_i2">
-                        <title type="incomplete">Prayer to <persName ref="https://betamasaheft.eu/PRS6819Mary">St Mary</persName>
+                        <title type="incomplete">Prayer to <persName ref="https://betamasaheft.eu/PRS6819Mary"/>
                         </title>
                         <textLang mainLang="gez"/>
                      </msItem>
@@ -247,7 +247,7 @@
                         <list>
                            <item xml:id="a1">
                               <locus target="#39r"/>
-                              <desc type="DonationNote">The donation note states that <persName ref="https://betamasaheft.eu/PRS11166TaklaH">Takla Hāymānot</persName> gave this manuscript to a convent or
+                              <desc type="DonationNote">The donation note states that <persName ref="https://betamasaheft.eu/PRS11166TaklaH"/> gave this manuscript to a convent or
                                  church in the name of <persName ref="https://betamasaheft.eu/PRS4585Georgeo">St
                                     George</persName>.</desc>
                               <q xml:lang="gez">ለዝንቱ፡ መጽሐፍ፡ ዘወሐበ፡ <persName ref="https://betamasaheft.eu/PRS11166TaklaH">ተክለ፡ ሃይማኖት፡</persName> ለ<persName ref="https://betamasaheft.eu/PRS4585Georgeo">ጊዮርጊስ፡</persName> ዘ<supplied reason="undefined" resp="PRS10747Zotenbe">ሰ</supplied>ረቀ፡ <sic resp="PRS10747Zotenbe">ውጉሳ፡</sic> ለይኵን።</q>
@@ -350,7 +350,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords>
@@ -368,7 +368,7 @@
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="donor" corresp="#p3" ref="https://betamasaheft.eu/PRS11166TaklaH">Takla Hāymānot</t:persName>
+                  <t:persName role="donor" corresp="#p3" ref="https://betamasaheft.eu/PRS11166TaklaH"/>
                </t:person>
             </t:listPerson>
          </t:particDesc>

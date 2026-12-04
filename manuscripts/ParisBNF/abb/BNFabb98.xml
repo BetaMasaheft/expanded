@@ -1,5 +1,5 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFabb98"><teiHeader xml:base="https://betamasaheft.eu/">       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien d'Abbadie 98</title>
+         <titleStmt>
              <title>Sǝnkǝsār (Maggābit-Gǝnbot)</title>
             <editor role="cataloguer" key="NV" corresp="https://betamasaheft.eu/team.html#NV" xml:id="ca-NV">Nafisa Valieva</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,11 +14,11 @@
                </licence>
             </availability>
 
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">6.5.2025</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb98/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb98</idno><idno type="filename">BNFabb98.xml</idno><idno type="ID">BNFabb98</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">6.5.2025</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb98/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb98</idno><idno type="filename">BNFabb98.xml</idno><idno type="ID">BNFabb98</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
               <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <collection>d'Abbadie</collection>
@@ -66,7 +66,7 @@
                         <bindingDesc>
                             <binding xml:id="binding">
                                 <decoNote xml:id="b1">European binding.</decoNote>
-                                <decoNote xml:id="b2">According to <persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</persName>, <cit>
+                                <decoNote xml:id="b2">According to <persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>, <cit>
                                         <quote>without boards.</quote>
                                     </cit> (<cit>
                                         <quote xml:lang="fr">sans planches.</quote>
@@ -77,8 +77,8 @@
 
                           <history>
                              <origin>
-                                 <origDate notBefore="1840" notAfter="1848" evidence="context">The manuscript was copied for  <persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</persName> in <placeName ref="https://betamasaheft.eu/LOC3577Gondar">Gondar</placeName> by means of <persName role="sponsor" ref="https://betamasaheft.eu/PRS1072dAbbadi">Arnauld [Michel] d’Abbadie [d’Arrast]</persName>
-                                 sometime between <date when="1840">1840</date> and <date when="1848">1848</date> to complete the other half of the work contained in <ref type="mss" corresp="https://betamasaheft.eu/BNFabb1">Paris, Bibliothèque nationale de France, BnF Éthiopien d'Abbadie 1</ref>.</origDate></origin>
+                                 <origDate notBefore="1840" notAfter="1848" evidence="context">The manuscript was copied for  <persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi"/> in <placeName ref="https://betamasaheft.eu/LOC3577Gondar"/> by means of <persName role="sponsor" ref="https://betamasaheft.eu/PRS1072dAbbadi"/>
+                                 sometime between <date when="1840">1840</date> and <date when="1848">1848</date> to complete the other half of the work contained in <ref type="mss" corresp="https://betamasaheft.eu/BNFabb1"/>.</origDate></origin>
                              <acquisition>The manuscript entered
                                <placeName ref="https://betamasaheft.eu/INS0303BNF">the Bibliothèque nationale</placeName> in
                                <date when="1902">1902</date>.
@@ -178,15 +178,15 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                  <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                </t:person>
                <t:person>
-                <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                </t:person>
             </t:listPerson>
          </t:particDesc>

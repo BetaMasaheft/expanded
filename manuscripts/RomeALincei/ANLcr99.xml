@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="ANLcr99"><teiHeader>
         <fileDesc>
-            <titleStmt><title type="full">Rome, Biblioteca dell’Accademia Nazionale dei Lincei, Conti Rossini 99</title>
+            <titleStmt>
                 <title>Tripolitanian Proverbs (Arabic)</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="CH" corresp="https://betamasaheft.eu/team.html#CH" xml:id="CH">Carsten Hoffmann</editor>
@@ -15,11 +15,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                         licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 18:58:07</date><date type="lastModified">29.9.2026</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ANLcr99/main</idno><idno type="URI">https://betamasaheft.eu/ANLcr99</idno><idno type="filename">ANLcr99.xml</idno><idno type="ID">ANLcr99</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:48:52</date><date type="lastModified">29.9.2026</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ANLcr99/main</idno><idno type="URI">https://betamasaheft.eu/ANLcr99</idno><idno type="filename">ANLcr99.xml</idno><idno type="ID">ANLcr99</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0335ANL">Biblioteca dell’Accademia Nazionale dei Lincei</repository>
+                        <repository ref="https://betamasaheft.eu/INS0335ANL"/>
                         <idno>Conti Rossini 99</idno>
                     </msIdentifier>
                     <msContents><summary/>
@@ -27,10 +27,7 @@
                             <locus from="1r" to="11r"/>
                             <title>Tripolitanian proverbs collected by Mohammed Smirli (Arabic)</title>
                             <note>Arabic proverbs from Tripolis, collected by Mohammed Smirli. The proverbs are numbered by 
-                                <persName ref="https://betamasaheft.eu/PRS3182ContiRo">
-                  Carlo
-                  Conti Rossini
-               </persName> from ‘1’ to ‘786’. Seven proverbs on <locus target="#10v"/> have been 
+                                <persName ref="https://betamasaheft.eu/PRS3182ContiRo"/> from ‘1’ to ‘786’. Seven proverbs on <locus target="#10v"/> have been 
                                 skipped from the enumeration, resulting in the total number of 793 proverbs.</note>
                             <incipit xml:lang="ar">امِشى مع الله صحيح لا تدعدة ولا تطيح <foreign xml:lang="it">.1</foreign><lb/>
                                 حبيب الله منه صدقه <foreign xml:lang="it">.2</foreign><lb/>
@@ -71,26 +68,17 @@
                         <additions>
                             <list>
                                 <item xml:id="e1">
-                                    <desc>Numbers for the proverbs from ‘1’ to ‘786’, written by <persName ref="https://betamasaheft.eu/PRS3182ContiRo">
-                  Carlo
-                  Conti Rossini
-               </persName> in pencil.</desc>
+                                    <desc>Numbers for the proverbs from ‘1’ to ‘786’, written by <persName ref="https://betamasaheft.eu/PRS3182ContiRo"/> in pencil.</desc>
                                 </item>
                                 <item xml:id="e2">
                                     <locus target="#11v"/>
                                     <desc type="StampExlibris">Stamp of the library indicating the donation by
-                                        <persName role="owner" ref="https://betamasaheft.eu/PRS3182ContiRo">
-                  Carlo
-                  Conti Rossini
-               </persName>.</desc>
+                                        <persName role="owner" ref="https://betamasaheft.eu/PRS3182ContiRo"/>.</desc>
                                     <q xml:lang="it">donazione Conti Rossini Carlo</q>
                                 </item>
                                 <item xml:id="e3">
                                     <locus target="#12v"/>
-                                    <desc>Italian title by <persName role="owner" ref="https://betamasaheft.eu/PRS3182ContiRo">
-                  Carlo
-                  Conti Rossini
-               </persName>.</desc>
+                                    <desc>Italian title by <persName role="owner" ref="https://betamasaheft.eu/PRS3182ContiRo"/>.</desc>
                                     <q xml:lang="it">Proverbi di Tripoli raccolti da Mahommed Smirli</q>
                                 </item>
                             </list>
@@ -178,7 +166,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <profileDesc>          
             <langUsage>
                 <language ident="en">English</language>

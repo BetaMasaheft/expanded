@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFabb199"><teiHeader xml:base="https://betamasaheft.eu/">
         <fileDesc>
-            <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien d'Abbadie 199</title>
+            <titleStmt>
                 <title>Testament of Our Lord Jesus Christ, Testamentum Domini in Galilea</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
@@ -18,11 +18,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                         licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">13.7.2022</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb199/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb199</idno><idno type="filename">BNFabb199.xml</idno><idno type="ID">BNFabb199</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">13.7.2022</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb199/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb199</idno><idno type="filename">BNFabb199.xml</idno><idno type="ID">BNFabb199</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                        <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                         <collection>Manuscrits orientaux</collection>
                         <collection>Fonds éthiopien</collection>
                         <collection>d'Abbadie</collection>
@@ -32,7 +32,7 @@
                     <msContents>
                       <msItem xml:id="ms_i1">
                         <locus from="1ra" to="39vb"/>
-                         <title type="complete" ref="https://betamasaheft.eu/LIT2461Testam">Testamentum Domini</title>
+                         <title type="complete" ref="https://betamasaheft.eu/LIT2461Testam"/>
                          <textLang mainLang="gez"/>
                          <incipit xml:lang="gez"><hi rend="rubric">ኪዳን፡ ዘእግዚእነ፡
                          ወመ</hi>ድኃኒነ፡ ኢየሱስ፡ ክርስቶ<hi rend="rubric">ስ፡ ኮነ፡ እንከ፡ እምድኅረ፡ ተ</hi>ንሥአ፡ እግዚእነ፡
@@ -51,7 +51,7 @@
 
                         <msItem xml:id="ms_i2">
                           <locus from="39vb" to="57ra"/>
-                           <title type="complete" ref="https://betamasaheft.eu/LIT2462Testam">Testamentum Domini in Galilea</title>
+                           <title type="complete" ref="https://betamasaheft.eu/LIT2462Testam"/>
                            <textLang mainLang="gez"/>
                            <incipit xml:lang="gez"><hi rend="rubric">ነገር፡ ዘተናገሮሙ፡</hi>
                            ኢየሱስ፡ ክርስቶ<hi rend="rubric">ስ፡ ለአርደአ</hi>ኢሁ፡ በገሊላ፡ እ<hi rend="rubric">ምድኅረ፡ ተንሥኣ፡</hi>
@@ -215,8 +215,8 @@
                           <placeName ref="https://betamasaheft.eu/LOC5843Tadbab">Tadbāba Māryām</placeName> from some anonymous sellers called
                            disciples of <persName ref="https://betamasaheft.eu/PRS13840Yamesrac">ʾabbā Yamǝsrāč</persName>, on <date>1 October 1849 CE</date>
                            (according to <ref target="#a2">Addition 2</ref>).
-                           It is one of the manuscripts that <persName role="owner" ref="https://betamasaheft.eu/PRS9683Urbino">Giusto da Urbino</persName>
-                           bequeathed to <persName ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</persName>.
+                           It is one of the manuscripts that <persName role="owner" ref="https://betamasaheft.eu/PRS9683Urbino"/>
+                           bequeathed to <persName ref="https://betamasaheft.eu/PRS1071dAbbadi"/>.
                   </provenance>
                 <acquisition>The manuscript entered <placeName ref="https://betamasaheft.eu/INS0303BNF">the Bibliothèque nationale</placeName> in
                   <date>1902</date>.
@@ -321,7 +321,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
             <t:creation/>
             <t:abstract>
@@ -330,10 +330,10 @@
             <t:particDesc>
                <t:listPerson>
                   <t:person>
-                     <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                     <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                   </t:person>
                   <t:person>
-                     <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                     <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                   </t:person>
 
                  </t:listPerson>

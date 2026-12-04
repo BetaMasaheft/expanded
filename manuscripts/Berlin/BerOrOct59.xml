@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BerOrOct59"><teiHeader>
     <fileDesc>
-      <titleStmt><title type="full">Berlin, Berlin State Library, SBP, Ms. orient. oct. 59</title>
+      <titleStmt>
         <title> Magic prayers, part of Bārtos, part of Wǝddāse Māryām </title>
         <editor key="SD" corresp="https://betamasaheft.eu/team.html#SD" xml:id="SD">Sophia Dege-Müller</editor>
       <respStmt corresp="https://betamasaheft.eu/team.html#SD" xml:id="ed-SD"><resp>editor</resp><name>Sophia Dege-Müller</name></respStmt><respStmt corresp="https://betamasaheft.eu/team.html#ES" xml:id="ES"><resp>contributor</resp><name>Eugenia Sokolinski</name></respStmt></titleStmt>
@@ -18,11 +18,11 @@
           <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
         </availability>
-      <date type="expanded">26.11.2026 at 17:22:09</date><date type="lastModified">4.2.2022</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BerOrOct59/main</idno><idno type="URI">https://betamasaheft.eu/BerOrOct59</idno><idno type="filename">BerOrOct59.xml</idno><idno type="ID">BerOrOct59</idno></publicationStmt>
+      <date type="expanded">4.12.2026 at 10:38:36</date><date type="lastModified">4.2.2022</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BerOrOct59/main</idno><idno type="URI">https://betamasaheft.eu/BerOrOct59</idno><idno type="filename">BerOrOct59.xml</idno><idno type="ID">BerOrOct59</idno></publicationStmt>
       <sourceDesc>
         <msDesc xml:id="ms">
           <msIdentifier>
-            <repository ref="https://betamasaheft.eu/INS0333SBB">Berlin State Library</repository>
+            <repository ref="https://betamasaheft.eu/INS0333SBB"/>
             <collection>Ms. orient. oct.</collection>
             <idno facs="https://content.staatsbibliothek-berlin.de/dc/863180108/manifest" corresp="https://content.staatsbibliothek-berlin.de/dc/863180108/manifest">SBP, Ms.
               orient. oct. 59</idno>
@@ -124,8 +124,8 @@
                 <handNote xml:id="h2" script="Latin" corresp="https://betamasaheft.eu/BerOrOct59#p1_i1">
                   <locus from="1r" to="4v"/>
                   <date when="1692" evidence="internal"/>
-                  <persName role="scribe" ref="https://betamasaheft.eu/PRS6378Ludolf">Hiob Ludolf</persName>
-                  <desc> Handwritten description of the content of the manuscript by <persName role="scribe" ref="https://betamasaheft.eu/PRS6378Ludolf">Hiob Ludolf</persName>) himself.</desc>
+                  <persName role="scribe" ref="https://betamasaheft.eu/PRS6378Ludolf"/>
+                  <desc> Handwritten description of the content of the manuscript by <persName role="scribe" ref="https://betamasaheft.eu/PRS6378Ludolf"/>) himself.</desc>
                 </handNote>
               </handDesc>
 
@@ -146,7 +146,7 @@
               </msItem>
               <msItem xml:id="p2_i2">
                 <locus from="15r" to="55r"/>
-                <title ref="https://betamasaheft.eu/LIT1201Bartos">Bārtos</title>
+                <title ref="https://betamasaheft.eu/LIT1201Bartos"/>
                 <textLang mainLang="gez"/>
               </msItem>
               <msItem xml:id="p2_i3">
@@ -168,19 +168,19 @@
               </msItem>
               <msItem xml:id="p2_i5">
                 <locus from="82r" to="86r"/>
-                <title type="complete" ref="https://betamasaheft.eu/LIT5013Prayer">Magic prayer to Mary</title>
+                <title type="complete" ref="https://betamasaheft.eu/LIT5013Prayer"/>
                 <textLang mainLang="gez"> </textLang>
               </msItem>
               <msItem xml:id="p2_i6">
                 <locus from="86v" to="97r"/>
-                <title type="complete" ref="https://betamasaheft.eu/LIT1113Anqasa">ʾAnqaṣa bǝrhān</title>
+                <title type="complete" ref="https://betamasaheft.eu/LIT1113Anqasa"/>
                 <textLang mainLang="gez"> </textLang>
                 <incipit xml:lang="gez"><hi rend="rubric"> በስመ፡ አብ፡ ወወልድ ወመንፈስ፡ ቅዱስ።</hi> አሐዱ፡ አምላክ።
                     ጸሎት፡<hi rend="rubric"> ዘእግዚእትነ፡ ማርያም። </hi> ዘጸለየት፡ ወትቤ። በርታፍ<hi rend="rubric">ዮስ። ተሐዝልፍዮስ። ዐምድ፡</hi> ወዮስ። ዘቆሮልዮስ። </incipit>
               </msItem>
               <msItem xml:id="p2_i7">
                 <locus from="98r" to="108r"/>
-                <title type="complete" ref="https://betamasaheft.eu/LIT2509Weddas">Wǝddāse Māryām</title>
+                <title type="complete" ref="https://betamasaheft.eu/LIT2509Weddas"/>
                 <textLang mainLang="gez"> </textLang>
                 <incipit xml:lang="gez">
                   <hi rend="rubric">አውሎግሶን፡ ኢየሱስ፡ ክርስቶስ፡ ለይኩን፡ ብርሃኑ፡ ለእግዚአብ</hi>ሔር፡ አምላከነ፡ ላዕሌነ፡
@@ -425,7 +425,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
     <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
       <t:langUsage>
         <t:language ident="en">English</t:language>

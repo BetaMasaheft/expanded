@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="work" xml:lang="en" xml:id="LIT6842TentaLe"><teiHeader>
         <fileDesc>
-            <titleStmt><title type="full">Ṭǝnta lǝdatomu la-manakosāt</title>
+            <titleStmt>
                 <title xml:lang="gez" xml:id="t1">ጥንተ፡ ልደቶሙ፡ ለመነኮሳት፡</title>
                 <title xml:lang="gez" type="normalized" corresp="#t1">Ṭǝnta lǝdatomu la-manakosāt</title>
                 <title xml:lang="en" corresp="#t1">Commencement of the genealogy of the monks</title>      
@@ -18,7 +18,7 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                         licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 16:21:20</date><date type="lastModified">22.6.2022</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT6842TentaLe/main</idno><idno type="URI">https://betamasaheft.eu/LIT6842TentaLe</idno><idno type="filename">LIT6842TentaLe.xml</idno><idno type="ID">LIT6842TentaLe</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 10:11:23</date><date type="lastModified">22.6.2022</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT6842TentaLe/main</idno><idno type="URI">https://betamasaheft.eu/LIT6842TentaLe</idno><idno type="filename">LIT6842TentaLe.xml</idno><idno type="ID">LIT6842TentaLe</idno></publicationStmt>
             <sourceDesc>
                 <p/>
             </sourceDesc>
@@ -80,12 +80,12 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="div" unit="explicit" use="@subtype"><desc><list><item>explicit</item></list></desc></citeStructure><citeStructure match="div" unit="incipit" use="@subtype"><desc><list><item>incipit</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="div" unit="explicit" use="@subtype"><desc><list><item>explicit</item></list></desc></citeStructure><citeStructure match="div" unit="incipit" use="@subtype"><desc><list><item>incipit</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
         <profileDesc>
             <creation/>
             <abstract>
                 <p>This is the record for the monastic genealogy of <placeName ref="https://www.wikidata.org/entity/Q595895">Dabra Dāmmo</placeName>, illustrating the spiritual descendance of 
-                    <persName ref="https://betamasaheft.eu/PRS1962Anthony">Antony</persName> through <persName ref="https://betamasaheft.eu/PRS10581Zamika">Zamikāʾel ʾAragāwi</persName> and his spiritual successors 
+                    <persName ref="https://betamasaheft.eu/PRS1962Anthony"/> through <persName ref="https://betamasaheft.eu/PRS10581Zamika"/> and his spiritual successors 
                     up to to the recent abbots of the monastery.</p>
             </abstract>
             <textClass>
@@ -129,14 +129,14 @@
             </div>
             <div type="edition" xml:id="div2LIT6842TentaLe">
                 <div type="textpart" subtype="incipit" xml:lang="gez">
-                    <note>This incipit is taken from <ref type="mss" corresp="https://betamasaheft.eu/BDLeu6">Oxford, Bodleian Library, Bodleian Ullendorff 6</ref>.</note>
+                    <note>This incipit is taken from <ref type="mss" corresp="https://betamasaheft.eu/BDLeu6"/>.</note>
                     <ab>
                         ዝውእቱ፡ ጥንተ፡ ልደቶሙ፡ ለመነኮሳት፡ እንጦንዮስ፡ ወለዶ፡ ለመቃርዮስ፡ መቃርዮስ፡ ወለዶ፡ ለጳኵሚስ፡ ጳኵሙስ፡ ወለዶ፡ 
                         ለዘሚካኤል፡ ዝውእቱ፡ አቡነ፡ አረጋዊ፡ አረጋዊ፡ ወለዶ፡ ለማትያስ፡ ማትያስ፡ ወለዶ፡ ለዮሴፍ፡
                     </ab>
                 </div>
                 <div type="textpart" subtype="explicit" xml:lang="gez">
-                    <note>This explicit is taken from <ref type="mss" corresp="https://betamasaheft.eu/BDLeu6">Oxford, Bodleian Library, Bodleian Ullendorff 6</ref>.</note>
+                    <note>This explicit is taken from <ref type="mss" corresp="https://betamasaheft.eu/BDLeu6"/>.</note>
                     <ab>
                         ወአባ፡ ዓፅፈ፡ ወልድ፡ ወአባ፡ ገብረ፡ ክርስቶስ፡ ወአባ፡ ተወልደ፡ መድኅን፡ ወአባ፡ ዘሥላሴ፡ ጸሎቶሙ፡ ወረድኤተ፡ ትዕግሥቶሙ፡ ይዕቀቦ፡ ለፍቁሮሙ፡ 
                         <gap reason="ellipsis" resp="MV"/> ለዓለመ፡ ዓለም፡ አሜን፡

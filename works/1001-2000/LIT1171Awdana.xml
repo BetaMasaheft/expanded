@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="work" xml:lang="en" xml:id="LIT1171Awdana"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">ʿAwda nagaśt</title>
+         <titleStmt>
             <title xml:lang="gez" xml:id="t1">ዐውደ፡ ነገሥት፡</title>
             <title xml:lang="gez" corresp="#t1" type="normalized">ʿAwda nagaśt</title>
             <title xml:lang="en" corresp="#t1">Cycle of the Kings</title>
@@ -21,7 +21,7 @@
                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 16:21:02</date><date type="lastModified">31.7.2026</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT1171Awdana/main</idno><idno type="URI">https://betamasaheft.eu/LIT1171Awdana</idno><idno type="filename">LIT1171Awdana.xml</idno><idno type="ID">LIT1171Awdana</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:11:03</date><date type="lastModified">31.7.2026</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT1171Awdana/main</idno><idno type="URI">https://betamasaheft.eu/LIT1171Awdana</idno><idno type="filename">LIT1171Awdana.xml</idno><idno type="ID">LIT1171Awdana</idno></publicationStmt>
          <sourceDesc>
             <p>Work of the literatures of Ethiopia and Eritrea</p>
             <p>A TEI file converted from the ETHIO-authority google spreadsheet</p>
@@ -86,7 +86,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="Sixteen-&#34;seas&#34;-(ባሕር፡),-each-containing-16-sentences-as-a-response-to-the-previous-questions" use="@xml:id"><citeStructure match="t:div" unit="chapter" use="@subtype"><citeStructure match="t:div" unit="explicit" use="@subtype"><desc><list><item>explicit</item></list></desc></citeStructure><desc><list><item>Intro</item><item>Tana</item><item>Kwera</item><item>Ela</item><item>Shakla</item><item>Zway</item><item>Alzazo</item><item>Wanj</item><item>Gojjam</item><item>Dago</item><item>Hayq</item><item>Heno</item><item>Semazebe</item><item>Hawash</item><item>Gemb</item><item>Takkaze</item><item>Abawi</item></list></desc></citeStructure><desc><list><item>seas</item></list></desc></citeStructure><citeStructure match="t:div" unit="Sixteen-circular-tables,-each-subdivided-into-sixteen-parts-with-questions-on-various-topics" use="@xml:id"><desc><list><item>tables</item></list></desc></citeStructure><citeStructure match="t:div" unit="List-of-names-and-letters-used-to-label-parts-of-the-circles" use="@xml:id"><desc><list><item>list</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="Sixteen-&#34;seas&#34;-(ባሕር፡),-each-containing-16-sentences-as-a-response-to-the-previous-questions" use="@xml:id"><citeStructure match="t:div" unit="chapter" use="@subtype"><citeStructure match="t:div" unit="explicit" use="@subtype"><desc><list><item>explicit</item></list></desc></citeStructure><desc><list><item>Intro</item><item>Tana</item><item>Kwera</item><item>Ela</item><item>Shakla</item><item>Zway</item><item>Alzazo</item><item>Wanj</item><item>Gojjam</item><item>Dago</item><item>Hayq</item><item>Heno</item><item>Semazebe</item><item>Hawash</item><item>Gemb</item><item>Takkaze</item><item>Abawi</item></list></desc></citeStructure><desc><list><item>seas</item></list></desc></citeStructure><citeStructure match="t:div" unit="Sixteen-circular-tables,-each-subdivided-into-sixteen-parts-with-questions-on-various-topics" use="@xml:id"><desc><list><item>tables</item></list></desc></citeStructure><citeStructure match="t:div" unit="List-of-names-and-letters-used-to-label-parts-of-the-circles" use="@xml:id"><desc><list><item>list</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords>
@@ -161,11 +161,11 @@
                <t:label>Sixteen "seas" (<t:foreign xml:lang="gez">ባሕር፡</t:foreign>), each containing 16 sentences as a response to the previous questions</t:label>
                <t:note>The division in textparts is taken from 
                   <t:bibl><t:ptr target="bm:ContiRossini1941AwdaNagast"/><t:citedRange unit="page">131</t:citedRange></t:bibl>.
-                  The Ethiopic titles of textparts are taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BLorient12034">London, British Library, BL Oriental 12034</t:ref> according to the description in
+                  The Ethiopic titles of textparts are taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BLorient12034"/> according to the description in
                   <t:bibl><t:ptr target="bm:Strelcyn1978BritishLibrary"/><t:citedRange unit="item">98,20</t:citedRange>
                      <t:citedRange unit="page">146</t:citedRange></t:bibl>.</t:note>
                <t:div type="textpart" subtype="chapter" xml:id="Intro">
-                  <t:note>The following incipit is taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BAVet119">Vatican City, Biblioteca Apostolica Vaticana, Aeth.119</t:ref> according to
+                  <t:note>The following incipit is taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BAVet119"/> according to
                      <t:bibl><t:ptr target="bm:GrebTiss1935Codices"/><t:citedRange unit="page">480</t:citedRange></t:bibl>.</t:note>
                   <t:ab>
                      በስመ፡ አብ፡ <t:gap reason="ellipsis"/> ፩ አምላክ፡ መሐሪ፡ ወመስተሣህል፡ ዘተናገረ፡ ፩ ጠቢ<t:surplus>ቢ</t:surplus>ብ፡ እምነ፡ ብዙኃን፡ ጠቢባን፡ ወፈላስፋውያን፡
@@ -240,7 +240,7 @@
                   <t:label>16th story on lake ʾAbāwi</t:label>
                   <t:ab>ዘባሕረ፡ አባዊ፡</t:ab>
                   <t:div type="textpart" subtype="explicit" xml:lang="gez">
-                     <t:note>The following explicit is taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BAVet119">Vatican City, Biblioteca Apostolica Vaticana, Aeth.119</t:ref> according to
+                     <t:note>The following explicit is taken from <t:ref type="mss" corresp="https://betamasaheft.eu/BAVet119"/> according to
                         <t:bibl><t:ptr target="bm:GrebTiss1935Codices"/><t:citedRange unit="page">480</t:citedRange></t:bibl>.</t:note>
                      <t:ab>
                         ፲፮ ሐቲ<t:supplied reason="omitted">ት፡</t:supplied> በተዋስቦ፡ እመሰ፡ ትፈቅድ፡ ተዋስቦ፡ ተዓገሥ፡ እስመ፡ <t:sic>በተዓገሦ፡</t:sic> ይትረከብ፡

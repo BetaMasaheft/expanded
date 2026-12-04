@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="EMIP02264"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Portland, Ethiopic Manuscript Imaging Project, Weiner Codex 265</title>
+         <titleStmt>
             <title xml:id="t1">Weiner Codex 265</title>
             <editor key="JS" corresp="https://betamasaheft.eu/team.html#JS" xml:id="JS">Jonah Sandford</editor>
             <editor key="RL" corresp="https://betamasaheft.eu/team.html#RL" xml:id="RL">Ralph Lee</editor>
@@ -20,7 +20,7 @@
                                                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 17:46:14</date><date type="lastModified">27.1.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP02264/main</idno><idno type="URI">https://betamasaheft.eu/EMIP02264</idno><idno type="filename">EMIP02264.xml</idno><idno type="ID">EMIP02264</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:59:20</date><date type="lastModified">27.1.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP02264/main</idno><idno type="URI">https://betamasaheft.eu/EMIP02264</idno><idno type="filename">EMIP02264.xml</idno><idno type="ID">EMIP02264</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
@@ -32,7 +32,7 @@
                   <summary/>
                   <msItem xml:id="ms_i1">
                     <locus from="1r" to="75v" facs="003"/>
-                    <title type="complete" ref="https://betamasaheft.eu/LIT1693John">Gospel of John (Collection)</title>
+                    <title type="complete" ref="https://betamasaheft.eu/LIT1693John"/>
                     <textLang mainLang="gez"/>
                       <msItem xml:id="ms_i1.1"><locus from="14r" facs="016"/><title>Saturday</title></msItem>
                       <msItem xml:id="ms_i1.2"><locus from="17v" facs="020"/><title>Tuesday</title></msItem>
@@ -44,11 +44,11 @@
                   </msItem>
                   <msItem xml:id="ms_i2">
                     <locus from="75v" to="85r" facs="078"/>
-                    <title type="complete" ref="https://betamasaheft.eu/LIT1918Mashaf">Maṣḥafa bāḥrǝy</title>
+                    <title type="complete" ref="https://betamasaheft.eu/LIT1918Mashaf"/>
                   </msItem>
                   <msItem xml:id="ms_i3">
                     <locus from="85r" to="91v" facs="088"/>
-                    <title type="complete" ref="https://betamasaheft.eu/LIT3177Canon">Canon of the Doctors of the Church on those who abjure</title>
+                    <title type="complete" ref="https://betamasaheft.eu/LIT3177Canon"/>
                   </msItem>
                 </msContents>
                <physDesc>
@@ -154,10 +154,10 @@
                   </objectDesc>
                   <handDesc><handNote xml:id="h1" script="Ethiopic"><seg type="rubrication"><foreign xml:lang="gez">ኢየሱስ፡</foreign></seg></handNote></handDesc>
                   <decoDesc>
-                    <decoNote type="miniature" xml:id="d1"><locus target="#ir" facs="001"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1106HolyWomen">Holy Women</ref>Three female saints, with a prostrate patron below</desc></decoNote>
-                    <decoNote type="miniature" xml:id="d3"><locus target="#iir" facs="002"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1041HolyMen">Holy Men Potrait</ref>Three figures (the three members of the Trinity?), with the patron prostrate below</desc></decoNote>
-                    <decoNote type="miniature" xml:id="d2"><locus target="#iv" facs="002"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1031VirginAndChild">Virgin and Child</ref> two <term type="angel" ana="#"/>s</desc></decoNote>
-                    <decoNote type="miniature" xml:id="d4"><locus target="#iiv" facs="003"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan">Holy Man Portrait</ref><persName ref="https://betamasaheft.eu/PRS4585Georgeo">St George of Lydda</persName> and the <term key="dragon" ana="#dragon"/></desc></decoNote>
+                    <decoNote type="miniature" xml:id="d1"><locus target="#ir" facs="001"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1106HolyWomen"/>Three female saints, with a prostrate patron below</desc></decoNote>
+                    <decoNote type="miniature" xml:id="d3"><locus target="#iir" facs="002"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1041HolyMen"/>Three figures (the three members of the Trinity?), with the patron prostrate below</desc></decoNote>
+                    <decoNote type="miniature" xml:id="d2"><locus target="#iv" facs="002"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1031VirginAndChild"/> two <term type="angel" ana="#"/>s</desc></decoNote>
+                    <decoNote type="miniature" xml:id="d4"><locus target="#iiv" facs="003"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan"/><persName ref="https://betamasaheft.eu/PRS4585Georgeo"/> and the <term key="dragon" ana="#dragon"/></desc></decoNote>
                     <decoNote type="frame" xml:id="d5">    
                       Decorative designs:
                       <locus target="#1r #75v" facs="003 078"/>, ornamental band;
@@ -255,7 +255,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language></t:langUsage>
       <calendarDesc>

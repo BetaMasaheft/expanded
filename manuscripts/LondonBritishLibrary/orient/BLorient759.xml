@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BLorient759"><teiHeader xml:base="https://betamasaheft.eu/">
         <fileDesc>
-            <titleStmt><title type="full">London, British Library, BL Oriental 759</title>
+            <titleStmt>
                 <title>ʾAragāwi Manfasāwi, Philoxenus, the work of Mār Isaac of Nineveh
                 </title>
                 <editor key="SG" corresp="https://betamasaheft.eu/team.html#SG" xml:id="SG">Solomon Gebreyes</editor>
@@ -15,11 +15,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                         licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 18:33:07</date><date type="lastModified">7.3.2022</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BLorient759/main</idno><idno type="URI">https://betamasaheft.eu/BLorient759</idno><idno type="filename">BLorient759.xml</idno><idno type="ID">BLorient759</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:30:52</date><date type="lastModified">7.3.2022</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BLorient759/main</idno><idno type="URI">https://betamasaheft.eu/BLorient759</idno><idno type="filename">BLorient759.xml</idno><idno type="ID">BLorient759</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS00001BL">British Library</repository>
+                        <repository ref="https://betamasaheft.eu/INS00001BL"/>
                         <collection>Oriental</collection>
                         <idno>BL Oriental 759</idno>
                         <altIdentifier>
@@ -36,14 +36,14 @@
                         
                         <msItem xml:id="ms_i1">
                             <locus from="2r"/>
-                            <title type="complete" ref="https://betamasaheft.eu/LIT3989Aragawi">ʾAragāwi manfasāwi</title>
+                            <title type="complete" ref="https://betamasaheft.eu/LIT3989Aragawi"/>
                             <textLang mainLang="gez"/>
                             <note>See the text of the colophon of translation in <ref target="#ColophonTranslation"/>.</note>
                         </msItem>
                         
                         <msItem xml:id="ms_i2">
                             <locus from="81r"/>
-                            <title type="complete" ref="https://betamasaheft.eu/LIT1399Filkes">Filkǝsyos</title>
+                            <title type="complete" ref="https://betamasaheft.eu/LIT1399Filkes"/>
                             <textLang mainLang="gez"/>
                             <incipit xml:lang="gez" type="inscriptio expanded embedded">በስመ፡ አብ፡ <gap reason="ellipsis"/> እዌጥን፡ በኃይለ፡ እግዚአብሔር፡ ወስነ፡ ሀብቱ፡
                                 ጽሒፈ፡ ዘአስተጋብኦ፡ ዝመጽሐፍ፡ ወውእቱ፡ ክፍል፡ ቀዳሚ፡ ዘእምተስእሎታተ፡ ዜናሆሙ፡ ለአበው፡ መነኮሳት፡ ግብጻውያን። 
@@ -59,7 +59,7 @@
                         
                         <msItem xml:id="ms_i3">
                             <locus from="129r"/>
-                            <title type="complete" ref="https://betamasaheft.eu/LIT1948Mashaf">Maṣḥafa Mār Yǝṣhāq</title>
+                            <title type="complete" ref="https://betamasaheft.eu/LIT1948Mashaf"/>
                             <textLang mainLang="gez"/>
                             <incipit xml:lang="gez" type="inscriptio embedded">ዝንቱ፡ መገሥፅ፡ ቃለ፡ መጽሐፍ፡ ዘይነግር፡ ቃላተ፡ ዘአቡነ፡ ትሩፈ፡ ምግባር፡ መንፈሳዊ፡
                                 ቅዱስ፡ ወብፁዕ፡ ማር፡ ይስሐቅ፡
@@ -129,9 +129,9 @@
                         <origin>
                             <origDate notBefore="1650" notAfter="1749" evidence="lettering"/>
                         </origin>
-                        <provenance>The manuscript had very probably belonged to a church in the <placeName ref="https://betamasaheft.eu/LOC3577Gondar">Gondar</placeName> area, 
+                        <provenance>The manuscript had very probably belonged to a church in the <placeName ref="https://betamasaheft.eu/LOC3577Gondar"/> area, 
                             from where it was taken by
-                            <persName ref="https://betamasaheft.eu/PRS9430Tewodros">Tewodros II</persName> and brought to <placeName ref="https://betamasaheft.eu/INS0101MadhaneAlam">Madḫāne ʿĀlam</placeName>. It was then looted 
+                            <persName ref="https://betamasaheft.eu/PRS9430Tewodros"/> and brought to <placeName ref="https://betamasaheft.eu/INS0101MadhaneAlam"/>. It was then looted 
                             by the British <persName ref="https://betamasaheft.eu/PRS7484Napier">Napier</persName> expedition in <date>1868</date>.
                         </provenance>
                         
@@ -218,7 +218,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="title-subscriptio-translation" use="@subtype"><citeStructure match="t:pb" unit="pb" use="@n"><desc><list><item>80r</item></list></desc></citeStructure><desc><list><item>ColophonTranslation</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="t:div" unit="title-subscriptio-translation" use="@subtype"><citeStructure match="t:pb" unit="pb" use="@n"><desc><list><item>80r</item></list></desc></citeStructure><desc><list><item>ColophonTranslation</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
         <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
             <t:textClass>
                 <t:keywords>

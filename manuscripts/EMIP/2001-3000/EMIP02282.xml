@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="EMIP02282"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Portland, Ethiopic Manuscript Imaging Project, Weiner Codex 276</title>
+         <titleStmt>
             <title xml:id="t1">Weiner Codex 276 </title>
             <editor key="JS" corresp="https://betamasaheft.eu/team.html#JS" xml:id="JS">Jonah Sandford</editor>
             <editor key="ABe" corresp="https://betamasaheft.eu/team.html#ABe" xml:id="ABe">Ashlee Benson</editor>
@@ -20,7 +20,7 @@
                                                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 17:46:14</date><date type="lastModified">17.2.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP02282/main</idno><idno type="URI">https://betamasaheft.eu/EMIP02282</idno><idno type="filename">EMIP02282.xml</idno><idno type="ID">EMIP02282</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:59:20</date><date type="lastModified">17.2.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP02282/main</idno><idno type="URI">https://betamasaheft.eu/EMIP02282</idno><idno type="filename">EMIP02282.xml</idno><idno type="ID">EMIP02282</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
@@ -32,7 +32,7 @@
                   <summary>Gospel of John</summary>
                 <msItem xml:id="ms_i1">
                   <locus from="1r" to="93r" facs="003"/>
-                  <title type="complete" ref="https://betamasaheft.eu/LIT1693John">Gospel of John (Collection)</title>
+                  <title type="complete" ref="https://betamasaheft.eu/LIT1693John"/>
                 <textLang mainLang="gez">Gǝ'ǝz</textLang>
                 </msItem>
                 </msContents>
@@ -147,12 +147,12 @@
                   </handNote>
                   </handDesc>
                   <decoDesc>
-                  <decoNote type="miniature" xml:id="d1"><locus target="#ir(ecto)" facs="001"/><desc>A <ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan">Holy Man Portrait</ref> (member of the Trinity?) flanked by two <term key="angel" ana="#angel"/>s with <term key="sword" ana="#sword"/>s</desc></decoNote>
-                  <decoNote type="miniature" xml:id="d2"><locus target="#iv(erso)" facs="002"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1030Trinity">The Trinity</ref>, surrounded by two of the Four Living Creatures: the <term key="angel" ana="#angel"/> and the eagle</desc></decoNote>
-                  <decoNote type="miniature" xml:id="d3"><locus target="#iir(ecto)" facs="002"/><desc>Two <ref type="authFile" corresp="https://betamasaheft.eu/AT1041HolyMen">Holy Men Potrait</ref> with hand-crosses and censures</desc></decoNote>
-                  <decoNote type="miniature" xml:id="d4"><locus target="#iiv(erso)" facs="003"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1031VirginAndChild">Virgin and Child</ref> flanked by two <term key="angel" ana="#angel"/>s with <term key="sword" ana="#sword"/>s</desc></decoNote>
-                  <decoNote type="miniature" xml:id="d5"><locus target="#93v" facs="096"/><desc>Two <ref type="authFile" corresp="https://betamasaheft.eu/AT1041HolyMen">Holy Men Potrait</ref> with hand-crosses</desc></decoNote>
-                  <decoNote type="miniature" xml:id="d6"><locus target="#94r" facs="096"/><desc>Two <ref type="authFile" corresp="https://betamasaheft.eu/AT1041HolyMen">Holy Men Potrait</ref> with hand-crosses</desc></decoNote>
+                  <decoNote type="miniature" xml:id="d1"><locus target="#ir(ecto)" facs="001"/><desc>A <ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan"/> (member of the Trinity?) flanked by two <term key="angel" ana="#angel"/>s with <term key="sword" ana="#sword"/>s</desc></decoNote>
+                  <decoNote type="miniature" xml:id="d2"><locus target="#iv(erso)" facs="002"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1030Trinity"/>, surrounded by two of the Four Living Creatures: the <term key="angel" ana="#angel"/> and the eagle</desc></decoNote>
+                  <decoNote type="miniature" xml:id="d3"><locus target="#iir(ecto)" facs="002"/><desc>Two <ref type="authFile" corresp="https://betamasaheft.eu/AT1041HolyMen"/> with hand-crosses and censures</desc></decoNote>
+                  <decoNote type="miniature" xml:id="d4"><locus target="#iiv(erso)" facs="003"/><desc><ref type="authFile" corresp="https://betamasaheft.eu/AT1031VirginAndChild"/> flanked by two <term key="angel" ana="#angel"/>s with <term key="sword" ana="#sword"/>s</desc></decoNote>
+                  <decoNote type="miniature" xml:id="d5"><locus target="#93v" facs="096"/><desc>Two <ref type="authFile" corresp="https://betamasaheft.eu/AT1041HolyMen"/> with hand-crosses</desc></decoNote>
+                  <decoNote type="miniature" xml:id="d6"><locus target="#94r" facs="096"/><desc>Two <ref type="authFile" corresp="https://betamasaheft.eu/AT1041HolyMen"/> with hand-crosses</desc></decoNote>
                   <decoNote type="frame" xml:id="d7">
                   Decorative designs:
                   <locus target="#1r #40v #46v #73r" facs="003 043 049 075"/> (ornamental bands added secondarily, probably for the tourist market);
@@ -277,7 +277,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language></t:langUsage>
       <calendarDesc>

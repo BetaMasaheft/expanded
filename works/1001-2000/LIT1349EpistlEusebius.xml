@@ -1,20 +1,20 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="work" xml:lang="en" xml:id="LIT1349EpistlEusebius"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Epistle of Eusebius to Carpianus (General record)</title>
+         <titleStmt>
             <title xml:id="t1">Epistle of Eusebius to Carpianus (General record)</title>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
             <editor key="AE" role="encoder annotator" corresp="https://betamasaheft.eu/team.html#AE" xml:id="en-AE">Andreas Ellwardt</editor>
             <editor key="ES" role="metadata" corresp="https://betamasaheft.eu/team.html#ES" xml:id="me-ES">Eugenia Sokolinski</editor>
             <respStmt>
                <resp>digitization</resp>
-               <persName from="2015" to="2017" ref="#AB"><seg corresp="AB">No item: AB</seg></persName>
+               <persName from="2015" to="2017" ref="#AB"/>
             </respStmt>
             <funder>Akademie der Wissenschaften in Hamburg</funder>
             <funder>ERC</funder>
             <respStmt>
                <resp>digitization</resp>
-               <persName from="2014" to="2015" ref="#AB"><seg corresp="AB">No item: AB</seg></persName>
-               <persName from="2017" to="2018" ref="#AE"><seg corresp="AE">No item: AE</seg></persName>
+               <persName from="2014" to="2015" ref="#AB"/>
+               <persName from="2017" to="2018" ref="#AE"/>
                
             </respStmt>
          <respStmt corresp="https://betamasaheft.eu/team.html#AB" xml:id="ged-AB"><resp>general editor</resp><name>Alessandro Bausi</name></respStmt><respStmt corresp="https://betamasaheft.eu/team.html#AE" xml:id="enc-AE"><resp>encoder annotator</resp><name>Andreas Ellwardt</name></respStmt><respStmt corresp="https://betamasaheft.eu/team.html#ES" xml:id="met-ES"><resp>metadata</resp><name>Eugenia Sokolinski</name></respStmt><respStmt corresp="https://betamasaheft.eu/team.html#PL" xml:id="PL"><resp>contributor</resp><name>Pietro Maria Liuzzo</name></respStmt><respStmt corresp="https://betamasaheft.eu/team.html#MV" xml:id="MV"><resp>contributor</resp><name>Massimo Villa</name></respStmt><respStmt corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR"><resp>contributor</resp><name>Dorothea Reule</name></respStmt></titleStmt>
@@ -34,7 +34,7 @@
                      4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 16:21:02</date><date type="lastModified">27.11.2018</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT1349EpistlEusebius/main</idno><idno type="URI">https://betamasaheft.eu/LIT1349EpistlEusebius</idno><idno type="filename">LIT1349EpistlEusebius.xml</idno><idno type="ID">LIT1349EpistlEusebius</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:11:03</date><date type="lastModified">27.11.2018</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT1349EpistlEusebius/main</idno><idno type="URI">https://betamasaheft.eu/LIT1349EpistlEusebius</idno><idno type="filename">LIT1349EpistlEusebius.xml</idno><idno type="ID">LIT1349EpistlEusebius</idno></publicationStmt>
          <sourceDesc>
             <p>Work of the literatures of Ethiopia and Eritrea</p>
          </sourceDesc>
@@ -137,7 +137,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:revisionDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <change when="2016-03-21" who="#PL"><!--{let $resp := $node/@who return $expand:editorslist//t:item[@xml:id = string($resp)]/text()}: --> Created file from google spreadsheet </change>
          <change when="2016-02-09" who="#ES"><!--{let $resp := $node/@who return $expand:editorslist//t:item[@xml:id = string($resp)]/text()}: -->CREATED: text record</change>

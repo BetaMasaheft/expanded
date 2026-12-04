@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFabb6"><teiHeader xml:base="https://betamasaheft.eu/">
         <fileDesc>
-            <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien d'Abbadie 6</title>
+            <titleStmt>
                 <title>The Five Pillars of Mystery, Beauty of the Creation</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
@@ -15,11 +15,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                         licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">4.1.2023</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb6/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb6</idno><idno type="filename">BNFabb6.xml</idno><idno type="ID">BNFabb6</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">4.1.2023</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb6/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb6</idno><idno type="filename">BNFabb6.xml</idno><idno type="ID">BNFabb6</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                        <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                         <collection>Manuscrits orientaux</collection>
                         <collection>Fonds éthiopien</collection>
                         <collection>d'Abbadie</collection>
@@ -28,8 +28,7 @@
                     <msContents> 
                         <msItem xml:id="ms_i1">
                             <locus from="1ra" to="40rb"/>
-                            <title type="complete" ref="https://betamasaheft.eu/LIT1097Ammest#Incarnation">ʾAmmǝstu ʾaʿmāda mǝśṭir: Mystery of the Incarnation
-        (ምሥጢረ፡ ሥጋዌ፡)</title> 
+                            <title type="complete" ref="https://betamasaheft.eu/LIT1097Ammest#Incarnation"/> 
                             <textLang mainLang="am"/>
                             <incipit xml:lang="am"><hi rend="rub">ጥንቱን፡ እግዚአብሔር፡ ለ</hi>አዳም፡ ፭ሽህ፡ ከ፭፻፡ ዓመት፡ 
                                 ከልጅህልጅ፡ ተወልጄ፡ ሕፃን፡ 
@@ -39,7 +38,7 @@
                         
                         <msItem xml:id="ms_i2">
                             <locus from="40rb" to="62vb"/>
-                            <title type="incomplete" cert="medium" ref="https://betamasaheft.eu/LIT2314senafe">Śǝna fǝṭrat (General record)</title>
+                            <title type="incomplete" cert="medium" ref="https://betamasaheft.eu/LIT2314senafe"/>
                             <textLang mainLang="am"/>
                             <incipit xml:lang="am"><hi rend="rub">በስመ፡ አብ፡ ወወልድ፡ ወመንፈስ፡ ቅዱስ፡ 
                             </hi>፩አምላክ፡ ንቄጥን፡ ጽሒፈ፡ ፳ወ፪ስነ፡ ፍጥረታት፡  
@@ -176,9 +175,9 @@
                         <origin>
                      <origDate notBefore="1801" notAfter="1848"/>
                   </origin> 
-                       <provenance>The manuscript is a part of the collection gathered by <persName ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</persName> during his stay in Ethiopia and neighbouring regions
+                       <provenance>The manuscript is a part of the collection gathered by <persName ref="https://betamasaheft.eu/PRS1071dAbbadi"/> during his stay in Ethiopia and neighbouring regions
                         in years 1837 to 1848.</provenance>
-                        <acquisition>The manuscript entered <placeName ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</placeName> in <date>1902</date>.
+                        <acquisition>The manuscript entered <placeName ref="https://betamasaheft.eu/INS0303BNF"/> in <date>1902</date>.
                         </acquisition>
                         </history>                
                     
@@ -278,7 +277,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
             <t:creation/>
             <t:abstract>

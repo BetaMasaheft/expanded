@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="pers" xml:lang="en" xml:id="PRS4317GabraMa"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Gabra Māryām ʾAmante</title>
+         <titleStmt>
             <title>Gabra Māryām ʾAmante</title>
             <author/>
          <respStmt corresp="https://betamasaheft.eu/team.html#PL" xml:id="PL"><resp>contributor</resp><name>Pietro Maria Liuzzo</name></respStmt><respStmt corresp="https://betamasaheft.eu/team.html#ES" xml:id="ES"><resp>contributor</resp><name>Eugenia Sokolinski</name></respStmt><respStmt corresp="https://betamasaheft.eu/team.html#CH" xml:id="CH"><resp>contributor</resp><name>Carsten Hoffmann</name></respStmt></titleStmt>
@@ -14,7 +14,7 @@
                 Attribution-ShareAlike 4.0. </licence>
             </availability>
             <date>2016-03-21</date>
-         <date type="expanded">26.11.2026 at 16:49:39</date><date type="lastModified">29.8.2026</date><idno type="collection">persons</idno><idno type="url">https://betamasaheft.eu/persons/PRS4317GabraMa/main</idno><idno type="URI">https://betamasaheft.eu/PRS4317GabraMa</idno><idno type="filename">PRS4317GabraMa.xml</idno><idno type="ID">PRS4317GabraMa</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:24:38</date><date type="lastModified">29.8.2026</date><idno type="collection">persons</idno><idno type="url">https://betamasaheft.eu/persons/PRS4317GabraMa/main</idno><idno type="URI">https://betamasaheft.eu/PRS4317GabraMa</idno><idno type="filename">PRS4317GabraMa.xml</idno><idno type="ID">PRS4317GabraMa</idno></publicationStmt>
          <sourceDesc>
             <p>Prosopography of the Ethiopian and Eritrean written tradition</p>
             <p>A TEI file converted from the ETHIO-authority
@@ -80,7 +80,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
       <calendarDesc>
@@ -105,7 +105,7 @@
       </t:revisionDesc>
    </teiHeader><standOff><listRelation>
             <relation name="snap:ProfessionalRelationship" ref="http://data.snapdrgn.net/ontology/snap#ProfessionalRelationship" active="https://betamasaheft.eu/PRS4317GabraMa" passive="https://betamasaheft.eu/PRS4056FeqraMa"><t:desc xmlns:t="http://www.tei-c.org/ns/1.0">He was sent as a
-               diocesan seminarian to <t:placeName ref="https://betamasaheft.eu/LOC5374Rome">Rome</t:placeName> together with <t:persName ref="https://betamasaheft.eu/PRS4056FeqraMa">Fǝqra Māryām Gammačču</t:persName> in 1947.</t:desc></relation>
+               diocesan seminarian to <t:placeName ref="https://betamasaheft.eu/LOC5374Rome"/> together with <t:persName ref="https://betamasaheft.eu/PRS4056FeqraMa"/> in 1947.</t:desc></relation>
          </listRelation></standOff><t:text xmlns:t="http://www.tei-c.org/ns/1.0" xml:base="https://betamasaheft.eu/">
       <t:body>
          <t:listPerson>
@@ -115,7 +115,7 @@
                <t:persName><t:roleName type="title">ʾabbā</t:roleName></t:persName>
                <t:faith type="Catholicism"/>
                <t:residence ref="LOC6178Wallag">He was from Wallagā.</t:residence>
-               <t:occupation type="ecclesiastic">He worked at the Catholic Cathedral of <t:placeName ref="https://betamasaheft.eu/LOC1216AddisA">ʾAddis ʾAbabā</t:placeName>.</t:occupation>
+               <t:occupation type="ecclesiastic">He worked at the Catholic Cathedral of <t:placeName ref="https://betamasaheft.eu/LOC1216AddisA"/>.</t:occupation>
                <t:floruit notBefore="1900" notAfter="1999">Twentieth century</t:floruit>
             </t:person>
          </t:listPerson>

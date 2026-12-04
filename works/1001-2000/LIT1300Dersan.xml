@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="work" xml:lang="en" xml:id="LIT1300Dersan"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Dǝrsāna Śǝllāse</title>
+         <titleStmt>
             <title xml:id="t1" xml:lang="gez">ድርሳነ፡ ሥላሴ፡</title>
             <title corresp="#t1" xml:lang="gez" type="normalized">Dǝrsāna Śǝllāse</title>
             <title corresp="#t1" xml:lang="en">Homily on the Trinity</title>
@@ -27,7 +27,7 @@
                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 16:21:02</date><date type="lastModified">25.3.2025</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT1300Dersan/main</idno><idno type="URI">https://betamasaheft.eu/LIT1300Dersan</idno><idno type="filename">LIT1300Dersan.xml</idno><idno type="ID">LIT1300Dersan</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:11:03</date><date type="lastModified">25.3.2025</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT1300Dersan/main</idno><idno type="URI">https://betamasaheft.eu/LIT1300Dersan</idno><idno type="filename">LIT1300Dersan.xml</idno><idno type="ID">LIT1300Dersan</idno></publicationStmt>
          <sourceDesc>
             <p>Work of the literatures of Ethiopia and Eritrea</p>
             <p>A TEI file converted from the ETHIO-authority google spreadsheet</p>
@@ -92,7 +92,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
          <t:textClass>
@@ -111,8 +111,8 @@
             by a <t:ref type="work" corresp="https://betamasaheft.eu/LIT2282Trinity">collection of miracles of the Trinity</t:ref>,
             and by a final doxology divided into seven reading-
             units, one for each day of the week.</t:p>
-            <t:p>This work is attested in <t:ref type="mss" corresp="https://betamasaheft.eu/EMML150">Collegeville, Hill Museum and Manuscript Library, MS EMML no. 150</t:ref>, <t:ref type="mss" corresp="https://betamasaheft.eu/EMML1882">Collegeville, Hill Museum and Manuscript Library, MS EMML no. 1882</t:ref>
-               and <t:ref type="mss" corresp="https://betamasaheft.eu/SHOr409">Hamburg, State and University Library Hamburg Carl von Ossietzky, Cod. orient. 409</t:ref>.</t:p>
+            <t:p>This work is attested in <t:ref type="mss" corresp="https://betamasaheft.eu/EMML150"/>, <t:ref type="mss" corresp="https://betamasaheft.eu/EMML1882"/>
+               and <t:ref type="mss" corresp="https://betamasaheft.eu/SHOr409"/>.</t:p>
          </t:abstract>
       <calendarDesc>
 	<calendar xml:id="world"><p>ʿĀmata ʿālam/ʿĀmata ʾəm-fəṭrat (Era of the World)</p></calendar>
@@ -140,8 +140,8 @@
                <relation name="saws:isDifferentTo" ref="http://purl.org/saws/ontology#isDifferentTo" active="https://betamasaheft.eu/LIT1300Dersan" passive="https://betamasaheft.eu/LIT2281Trinity"/>
                <relation name="saws:isVersionOf" ref="http://purl.org/saws/ontology#isVersionOf" active="https://betamasaheft.eu/LIT1300Dersan" passive="https://betamasaheft.eu/LIT1966Mashaf"/>
                <relation name="saws:formsPartOf" ref="http://purl.org/saws/ontology#formsPartOf" active="https://betamasaheft.eu/LIT1300Dersan" passive="https://betamasaheft.eu/LIT2296Sayfas">
-                  <t:desc xmlns:t="http://www.tei-c.org/ns/1.0">Parts of the <t:ref type="work" corresp="https://betamasaheft.eu/LIT1300Dersan">Dǝrsāna Śǝllāse element TEI with id LIT1300Dersan</t:ref>
-                  are contained in <t:ref type="work" corresp="https://betamasaheft.eu/LIT2296Sayfas">Sayfa Śǝllāse</t:ref>.</t:desc>
+                  <t:desc xmlns:t="http://www.tei-c.org/ns/1.0">Parts of the <t:ref type="work" corresp="https://betamasaheft.eu/LIT1300Dersan"/>
+                  are contained in <t:ref type="work" corresp="https://betamasaheft.eu/LIT2296Sayfas"/>.</t:desc>
                </relation>
                <relation name="ecrm:P129_is_about" ref="http://erlangen-crm.org/current/P129_is_about" active="https://betamasaheft.eu/LIT1300Dersan" passive="https://betamasaheft.eu/PRS10775Trinity"/>
                <relation name="saws:contains" ref="http://purl.org/saws/ontology#contains" active="https://betamasaheft.eu/LIT1300Dersan" passive="https://betamasaheft.eu/LIT2282Trinity"/>

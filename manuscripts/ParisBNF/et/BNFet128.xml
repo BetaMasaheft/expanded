@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFet128"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien 128</title>
+         <titleStmt>
             <title>Sǝnkǝsār for the second half of the year</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,12 +14,12 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">27.10.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet128/main</idno><idno type="URI">https://betamasaheft.eu/BNFet128</idno><idno type="filename">BNFet128.xml</idno><idno type="ID">BNFet128</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">27.10.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet128/main</idno><idno type="URI">https://betamasaheft.eu/BNFet128</idno><idno type="filename">BNFet128.xml</idno><idno type="ID">BNFet128</idno></publicationStmt>
       
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <idno facs="https://gallica.bnf.fr/ark:/12148/btv1b10093071t" corresp="https://gallica.bnf.fr/ark:/12148/btv1b10093071t">BnF Éthiopien 128</idno>
@@ -75,9 +75,9 @@
                   <additions>
                      <list>
                         <item xml:id="e1">
-                           <desc>The name of the owner, <persName role="owner" ref="https://betamasaheft.eu/PRS11267Atnatewos">ʾAtnātewos</persName>, is mentioned in the invocations at the end of each entry.
+                           <desc>The name of the owner, <persName role="owner" ref="https://betamasaheft.eu/PRS11267Atnatewos"/>, is mentioned in the invocations at the end of each entry.
                     In the first half of the manuscript, 
-                    the name of his wife <persName ref="https://betamasaheft.eu/PRS11268Katolikawit">Katolikāwit</persName> is mostly mentioned next to his.</desc>
+                    the name of his wife <persName ref="https://betamasaheft.eu/PRS11268Katolikawit"/> is mostly mentioned next to his.</desc>
                            <q xml:lang="gez"/>
                         </item>
                      </list>
@@ -171,7 +171,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords>
@@ -185,7 +185,7 @@
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11267Atnatewos">ʾAtnātewos</t:persName>
+                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11267Atnatewos"/>
                </t:person>
             </t:listPerson>
          </t:particDesc>

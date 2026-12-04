@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BLorient5421"><teiHeader>
         <fileDesc>
-            <titleStmt><title type="full">London, British Library, BL Oriental 5421</title>
+            <titleStmt>
                 <title>Prayer of the Virgin Mary at Golgotha, Tǝmhǝrta ḫǝbuʾat</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="CH" corresp="https://betamasaheft.eu/team.html#CH" xml:id="CH">Carsten Hoffmann</editor>
@@ -15,11 +15,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                                 licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 18:33:07</date><date type="lastModified">21.2.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BLorient5421/main</idno><idno type="URI">https://betamasaheft.eu/BLorient5421</idno><idno type="filename">BLorient5421.xml</idno><idno type="ID">BLorient5421</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:30:52</date><date type="lastModified">21.2.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BLorient5421/main</idno><idno type="URI">https://betamasaheft.eu/BLorient5421</idno><idno type="filename">BLorient5421.xml</idno><idno type="ID">BLorient5421</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS00001BL">British Library</repository>
+                        <repository ref="https://betamasaheft.eu/INS00001BL"/>
                         <collection>Oriental</collection>
                         <idno>BL Oriental 5421</idno>
                         <altIdentifier><idno>Strelcyn 10</idno></altIdentifier>
@@ -27,7 +27,7 @@
                     <msContents>
                         <msItem xml:id="ms_i1">
                             <locus from="2r" to="31v"/>
-                            <title ref="https://betamasaheft.eu/LIT2246salotz">Ṣalot za-ʾǝgzǝʾtǝna Māryām ba-Dabra Golgotā</title>
+                            <title ref="https://betamasaheft.eu/LIT2246salotz"/>
                             <incipit xml:lang="gez">በስመ፡ <gap reason="ellipsis"/> ዛቲ፡ ጸሎት፡ 
                                 <gap reason="lost"/><supplied reason="undefined" resp="PRS8999Strelcyn">ወላ</supplied>ዲተ፡ አምላክ፡ እሙ፡ ለብርሃን፡ 
                                 እንተ፡ ጸሐፋ፡ አብሮኮሮስ፡ ረድአ፡ <pb n="2v"/> ዮሐንስ፡ ጸሎታ፡ ወበረከታ፡ የሃሉ፡ ምስለ፡ አመታ፡ ወለተ፡ ማርያም፡ ለዓለመ፡ ዓለም፡ አሜን። ዘጸለየት፡ ባቲ፡ አመ፡ 
@@ -35,7 +35,7 @@
                         </msItem>
                         <msItem xml:id="ms_i2">
                             <locus from="32r" to="44r"/>
-                            <title ref="https://betamasaheft.eu/LIT2444Temher">Tǝmhǝrta ḫǝbuʾāt</title>
+                            <title ref="https://betamasaheft.eu/LIT2444Temher"/>
                             <incipit xml:lang="gez">በእንተ፡ ትምህርተ፡ ኅቡአት፡ ቅድመ፡ ዘትትነገር፡ እምጵርስሮራ፡ ለምዕመናን፡ ኅቡአት፡ ትምህርተ፡ ኅቡአትሰ፡ ከመዝ፡ ንግር፡ ዘቅድመ፡
                                 ሀሎ፡ ወይሄሉ፡ ዘወጽአ፡ ዘሐመ፡ ወሞተ፡ ወተቀብረ፡ ወተንሥአ፡ </incipit>
                         </msItem>
@@ -71,9 +71,9 @@
                             <list>
                                 <item xml:id="e1">
                                     <desc type="OwnershipNote">The original owner of the manuscript was 
-                                        <persName role="owner" ref="https://betamasaheft.eu/PRS14339WalattaMaryam">Walatta Māryām</persName>. The names of 
-                                        <persName role="owner" ref="https://betamasaheft.eu/PRS14340WaldaMaryamZal">Walda Māryām Zallalaw</persName> and 
-                                        <persName role="owner" ref="https://betamasaheft.eu/PRS14341GabraMaryam">Gabra Māryām</persName> have been  scribbeled in.</desc>
+                                        <persName role="owner" ref="https://betamasaheft.eu/PRS14339WalattaMaryam"/>. The names of 
+                                        <persName role="owner" ref="https://betamasaheft.eu/PRS14340WaldaMaryamZal"/> and 
+                                        <persName role="owner" ref="https://betamasaheft.eu/PRS14341GabraMaryam"/> have been  scribbeled in.</desc>
                                 </item>
                             </list>
                         </additions>
@@ -146,7 +146,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <profileDesc>
             <creation/>
             <abstract>

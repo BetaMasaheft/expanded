@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BDLaethg14"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Oxford, Bodleian Library, Bodleian Aeth. g. 14</title>
+         <titleStmt>
             <title>Golgotā, Tǝmhǝrta ḫǝbuʾāt</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor key="AB" role="generalEditor" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,11 +14,11 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                   licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:52:20</date><date type="lastModified">20.6.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BDLaethg14/main</idno><idno type="URI">https://betamasaheft.eu/BDLaethg14</idno><idno type="filename">BDLaethg14.xml</idno><idno type="ID">BDLaethg14</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:43</date><date type="lastModified">20.6.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BDLaethg14/main</idno><idno type="URI">https://betamasaheft.eu/BDLaethg14</idno><idno type="filename">BDLaethg14.xml</idno><idno type="ID">BDLaethg14</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                   <msIdentifier>
-                     <repository ref="https://betamasaheft.eu/INS0312BDL">Bodleian Library</repository>
+                     <repository ref="https://betamasaheft.eu/INS0312BDL"/>
                      <collection>Codices aethiopici</collection>
                       <idno>Bodleian Aeth. g. 14</idno>
                      <altIdentifier>
@@ -31,13 +31,13 @@
                   
                   <msItem xml:id="ms_i1">
                      <locus from="3r"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT2246salotz">Ṣalot za-ʾǝgzǝʾtǝna Māryām ba-Dabra Golgotā</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT2246salotz"/>
                      <textLang mainLang="gez"/>
                   </msItem>
                   
                   <msItem xml:id="ms_i2">
                      <locus from="48v"/>
-                     <title type="complete" xml:lang="gez" ref="https://betamasaheft.eu/LIT2444Temher">Tǝmhǝrta ḫǝbuʾāt</title>
+                     <title type="complete" xml:lang="gez" ref="https://betamasaheft.eu/LIT2444Temher"/>
                      <textLang mainLang="gez"/>
                   </msItem>
                </msContents>
@@ -84,19 +84,19 @@
                         
                         <item xml:id="e1">
                            <locus target="#3v"/>
-                           <desc>The name of the owner, <persName role="owner" ref="https://betamasaheft.eu/PRS11454WaldaS">Walda Śǝllāse</persName>, is mentioned on <locus target="#3v"/>
+                           <desc>The name of the owner, <persName role="owner" ref="https://betamasaheft.eu/PRS11454WaldaS"/>, is mentioned on <locus target="#3v"/>
                               and elsewhere.</desc> 
                            <q xml:lang="gez"/>
                         </item>
                         
                         <item xml:id="e2">
                            <locus target="#3r"/>
-                           <desc type="StampExlibris">Part of the seal of <persName ref="https://betamasaheft.eu/PRS7006Menilek">Mǝnilǝk II</persName> in violet ink.</desc>
+                           <desc type="StampExlibris">Part of the seal of <persName ref="https://betamasaheft.eu/PRS7006Menilek"/> in violet ink.</desc>
                         </item>
                         
                         <item xml:id="e3">
                            <locus target="#64v"/>
-                           <desc type="StampExlibris">The entire seal of <persName ref="https://betamasaheft.eu/PRS7006Menilek">Mǝnilǝk II</persName> in violet ink.</desc>
+                           <desc type="StampExlibris">The entire seal of <persName ref="https://betamasaheft.eu/PRS7006Menilek"/> in violet ink.</desc>
                         </item>
                      </list>
                   </additions>
@@ -116,9 +116,9 @@
                      <origDate notBefore="1700" notAfter="1799" evidence="lettering" cert="low"/>
                   </origin>
                   <provenance>
-                     The manuscript may once have belonged to <persName ref="https://betamasaheft.eu/PRS7006Menilek">Mǝnilǝk II</persName>'s private library, see 
+                     The manuscript may once have belonged to <persName ref="https://betamasaheft.eu/PRS7006Menilek"/>'s private library, see 
                      <ref target="#e2"/> and <ref target="#e3"/>. 
-                     It was purchased by the <placeName ref="https://betamasaheft.eu/INS0312BDL">Bodleian Library</placeName> 
+                     It was purchased by the <placeName ref="https://betamasaheft.eu/INS0312BDL"/> 
                      in <date>1930</date>. 
                   </provenance>
                </history>
@@ -203,7 +203,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords scheme="#ethioauthlist">

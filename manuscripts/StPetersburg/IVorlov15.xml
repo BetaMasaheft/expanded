@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="IVorlov15"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Saint Petersburg, Institut Vostočnyh Rukopisej Rossijskoj Akademii Nauk, IV Orlov 15</title>
+         <titleStmt>
             <title>Psalter</title>
                <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,12 +14,12 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 19:05:41</date><date type="lastModified">20.8.2025</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/IVorlov15/main</idno><idno type="URI">https://betamasaheft.eu/IVorlov15</idno><idno type="filename">IVorlov15.xml</idno><idno type="ID">IVorlov15</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:53:52</date><date type="lastModified">20.8.2025</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/IVorlov15/main</idno><idno type="URI">https://betamasaheft.eu/IVorlov15</idno><idno type="filename">IVorlov15.xml</idno><idno type="ID">IVorlov15</idno></publicationStmt>
 
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0301IV">Institut Vostočnyh Rukopisej Rossijskoj Akademii Nauk</repository>
+                  <repository ref="https://betamasaheft.eu/INS0301IV"/>
                   <idno>IV Orlov 15</idno>
                   <altIdentifier>
                     <idno>IV Ef. 71</idno>
@@ -35,13 +35,13 @@
 
                   <msItem xml:id="ms_i1">
                     <locus from="3r" to="28r"/>
-                    <title type="complete" ref="https://betamasaheft.eu/LIT1828Mahale">Book of Odes</title>
+                    <title type="complete" ref="https://betamasaheft.eu/LIT1828Mahale"/>
                      <textLang mainLang="gez"/>
                         </msItem>
 
                     <msItem xml:id="ms_i2">
                       <locus from="29v" to="94r"/>
-                      <title type="complete" ref="https://betamasaheft.eu/LIT2362Songof">Song of Songs</title>
+                      <title type="complete" ref="https://betamasaheft.eu/LIT2362Songof"/>
                         <textLang mainLang="gez"/>
                         <note>Starts from Monday, has musical notation.</note>
                     </msItem>
@@ -85,7 +85,7 @@
                      <handNote xml:id="h1" script="Ethiopic">
                         <date notBefore="1700" notAfter="1799"/>
                         <desc>
-                           <persName ref="https://betamasaheft.eu/PRS9602Turaev">Boris Turaev</persName>
+                           <persName ref="https://betamasaheft.eu/PRS9602Turaev"/>
                            neither describes nor dates the handwriting.
                  </desc>
                      </handNote>
@@ -231,13 +231,13 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
 
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS7674Orlov">Aleksandr Orlov</t:persName>
+                  <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS7674Orlov"/>
                </t:person>
             </t:listPerson>
          </t:particDesc>

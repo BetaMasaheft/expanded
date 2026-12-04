@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFabb60"><teiHeader>
         <fileDesc>
-            <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien d'Abbadie 60</title>
+            <titleStmt>
                 <title>Lives of saints</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="MV" corresp="https://betamasaheft.eu/team.html#MV" xml:id="MV">Massimo Villa</editor>
@@ -15,11 +15,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                                 licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">14.11.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb60/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb60</idno><idno type="filename">BNFabb60.xml</idno><idno type="ID">BNFabb60</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">14.11.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb60/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb60</idno><idno type="filename">BNFabb60.xml</idno><idno type="ID">BNFabb60</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                        <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                         <collection>Manuscrits orientaux</collection>
                         <collection>Fonds éthiopien</collection>
                         <collection>d'Abbadie</collection>
@@ -28,7 +28,7 @@
                     <msContents>
                         <msItem xml:id="ms_i1">
                             <locus from="1ra" to="16rb"/>
-                            <title type="complete" ref="https://betamasaheft.eu/LIT1803Lifeof">Zenāhu la-qǝddus ʾabbā Ṗāwli falāsi</title>
+                            <title type="complete" ref="https://betamasaheft.eu/LIT1803Lifeof"/>
                             <note>The text is edited in <bibl>
                                 <ptr target="bm:Pereira1903PauloThebasT"/></bibl> and translated in <bibl>
                                     <ptr target="bm:Pereira1904PauloThebasV"/></bibl>.
@@ -36,7 +36,7 @@
                         </msItem>
                         <msItem xml:id="ms_i2">
                             <locus from="16va" to="76rb"/>
-                            <title type="complete" ref="https://betamasaheft.eu/LIT4857LifeofA">Vita of St Antony</title>
+                            <title type="complete" ref="https://betamasaheft.eu/LIT4857LifeofA"/>
                         </msItem>
                     </msContents>
                 </msDesc>
@@ -99,7 +99,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
             <creation/>
             <t:abstract>
@@ -107,9 +107,9 @@
             </t:abstract>
             <textClass>
                 <t:keywords>
-                    <term key="ChristianLiterature" ana="#ChristianLiterature"/>
-                    <term key="Hagiography" ana="#Hagiography"/>
-                    <term key="Translation" ana="#Translation"/>
+                    <t:term key="ChristianLiterature" ana="#ChristianLiterature"/>
+                    <t:term key="Hagiography" ana="#Hagiography"/>
+                    <t:term key="Translation" ana="#Translation"/>
                 </t:keywords>
             </textClass>
             <t:langUsage>

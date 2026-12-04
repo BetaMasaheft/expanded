@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="pers" xml:lang="en" xml:id="PRS1900Amsale"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">ʾAmsale</title>
+         <titleStmt>
             <title>ʾAmsāle</title>
             <editor key="SG" corresp="https://betamasaheft.eu/team.html#SG" xml:id="SG">Solomon Gebreyes</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -17,7 +17,7 @@
                 Attribution-ShareAlike 4.0. </licence>
             </availability>
             <date>2016-03-21</date>
-         <date type="expanded">26.11.2026 at 16:34:45</date><date type="lastModified">5.10.2017</date><idno type="collection">persons</idno><idno type="url">https://betamasaheft.eu/persons/PRS1900Amsale/main</idno><idno type="URI">https://betamasaheft.eu/PRS1900Amsale</idno><idno type="filename">PRS1900Amsale.xml</idno><idno type="ID">PRS1900Amsale</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:18:01</date><date type="lastModified">5.10.2017</date><idno type="collection">persons</idno><idno type="url">https://betamasaheft.eu/persons/PRS1900Amsale/main</idno><idno type="URI">https://betamasaheft.eu/PRS1900Amsale</idno><idno type="filename">PRS1900Amsale.xml</idno><idno type="ID">PRS1900Amsale</idno></publicationStmt>
          <sourceDesc>
             <p>Prosopography of the Ethiopian and Eritrean written tradition</p>
             <p>A TEI file converted from the ETHIO-authority
@@ -83,7 +83,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
       <calendarDesc>
@@ -132,7 +132,7 @@
                   In <t:date>1696</t:date>, he was an <t:persName ref="https://betamasaheft.eu/PRS1900Amsale">
                      <t:roleName type="title">ʾaggāfāri</t:roleName>  
                   </t:persName>
-                  of <t:placeName ref="https://betamasaheft.eu/LOC5671Semen">Sǝmen</t:placeName>. 
+                  of <t:placeName ref="https://betamasaheft.eu/LOC5671Semen"/>. 
                   In <t:date>1704</t:date>, he bears the title of <t:persName ref="https://betamasaheft.eu/PRS1900Amsale">
                      <t:roleName type="title">daǧǧāzmāč</t:roleName> 
                   </t:persName>
@@ -140,8 +140,8 @@
                   he held the most important position at the king's court. 
                   
                   </t:floruit>
-               <t:death when="1710">He died and was buried at <t:placeName ref="https://betamasaheft.eu/LOC2248DabraB">Dabra Bǝrhān Śǝllāse</t:placeName>
-                  church in <t:placeName ref="https://betamasaheft.eu/LOC3577Gondar">Gondar</t:placeName>.</t:death>
+               <t:death when="1710">He died and was buried at <t:placeName ref="https://betamasaheft.eu/LOC2248DabraB"/>
+                  church in <t:placeName ref="https://betamasaheft.eu/LOC3577Gondar"/>.</t:death>
                </t:person>
                
          </t:listPerson>

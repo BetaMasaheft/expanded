@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFet156"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien 156</title>
+         <titleStmt>
             <title>Italian-Amharic Vocabulary</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,12 +14,12 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">18.11.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet156/main</idno><idno type="URI">https://betamasaheft.eu/BNFet156</idno><idno type="filename">BNFet156.xml</idno><idno type="ID">BNFet156</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">18.11.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet156/main</idno><idno type="URI">https://betamasaheft.eu/BNFet156</idno><idno type="filename">BNFet156.xml</idno><idno type="ID">BNFet156</idno></publicationStmt>
       
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <idno>BnF Éthiopien 156</idno>
@@ -38,7 +38,7 @@
                   <msItem xml:id="ms_i1">
                     <title type="complete">Italian-Amharic Vocabulary</title> 
                     <note>Italian-Amharic Vocabulary ordered according to the Ethiopic alphabet, 
-                      by <persName ref="https://betamasaheft.eu/PRS4767Gorgoryo">Gorgoryos</persName>.</note>
+                      by <persName ref="https://betamasaheft.eu/PRS4767Gorgoryo"/>.</note>
                     <textLang mainLang="am" otherLangs="it"/>
                     
                     <listBibl type="secondary">
@@ -79,12 +79,12 @@
                   <handDesc>
                      <handNote xml:id="h1" script="Latin" corresp="https://betamasaheft.eu/BNFet156#a1 #a2">  
                         <date when="1684-01-01" evidence="internal"/> 
-                        <persName role="scribe" ref="https://betamasaheft.eu/PRS6378Ludolf">Hiob Ludolf</persName>
+                        <persName role="scribe" ref="https://betamasaheft.eu/PRS6378Ludolf"/>
                      </handNote>
               
                      <handNote xml:id="h2" script="Ethiopic" corresp="https://betamasaheft.eu/BNFet156#ms_i1">  
                         <date notBefore="1634" notAfter="1658"/> 
-                        <persName role="scribe" ref="https://betamasaheft.eu/PRS4767Gorgoryo">Gorgoryos</persName>
+                        <persName role="scribe" ref="https://betamasaheft.eu/PRS4767Gorgoryo"/>
                      </handNote>
                   </handDesc>
             
@@ -92,7 +92,7 @@
                      <list>
                 
                         <item xml:id="a1">
-                           <desc type="Comment">Description of the work added by <persName ref="https://betamasaheft.eu/PRS6378Ludolf">Hiob Ludolf</persName>,
+                           <desc type="Comment">Description of the work added by <persName ref="https://betamasaheft.eu/PRS6378Ludolf"/>,
                     probably on the title page.</desc>
                            <q xml:lang="la">Vocabularia et verba Italica ordine alphabetico Amharicâ
                     linguâ (quæ Abessinorum Aethiopum vernacula est) exposita et per conjugationes Amharicas inflexa. In fine 
@@ -104,7 +104,7 @@
                 
                         <item xml:id="a2">
                            <date when="1684-01-01"/>
-                           <desc type="Comment">Note added by <persName ref="https://betamasaheft.eu/PRS6378Ludolf">Hiob Ludolf</persName> at the end of the volume. </desc>
+                           <desc type="Comment">Note added by <persName ref="https://betamasaheft.eu/PRS6378Ludolf"/> at the end of the volume. </desc>
                            <q xml:lang="la">Postquam per otium evolvi libellum hunc, ex <placeName cert="low" ref="https://betamasaheft.eu/INS0303BNF">Bibliotheca Regia</placeName> mihi benevole commodatum,
                     deprehendi illum fuisse <persName ref="https://betamasaheft.eu/PRS4767Gorgoryo">Abba Gregorii Habessini</persName>
                     qui apud me in <placeName ref="https://www.wikidata.org/entity/Q183">Germania</placeName> fuit, et pleraque ad Historiam
@@ -205,7 +205,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords>

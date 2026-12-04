@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="nar" xml:id="NAR0005calend"><teiHeader xml:base="https://betamasaheft.eu/">
         <fileDesc>
-            <titleStmt><title type="full">Calendar of saint commemorations</title>
+            <titleStmt>
                 <title>Calendar of saint commemorations</title>
                 <editor key="MV" corresp="https://betamasaheft.eu/team.html#MV" xml:id="MV">Massimo Villa</editor>
                 <editor key="AB" role="generalEditor" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,7 +14,7 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                         licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 19:44:43</date><date type="lastModified">14.6.2016</date><idno type="collection">narratives</idno><idno type="url">https://betamasaheft.eu/narratives/NAR0005calend/main</idno><idno type="URI">https://betamasaheft.eu/NAR0005calend</idno><idno type="filename">NAR0005calend.xml</idno><idno type="ID">NAR0005calend</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 12:18:23</date><date type="lastModified">14.6.2016</date><idno type="collection">narratives</idno><idno type="url">https://betamasaheft.eu/narratives/NAR0005calend/main</idno><idno type="URI">https://betamasaheft.eu/NAR0005calend</idno><idno type="filename">NAR0005calend.xml</idno><idno type="ID">NAR0005calend</idno></publicationStmt>
             <sourceDesc>
                 <listWit>
                     <witness corresp="https://betamasaheft.eu/BAVet1#i8"><idno facs="https://digi.vatlib.it/iiif/MSS_Vat.et.1/manifest.json">Aeth. 1</idno></witness>
@@ -80,7 +80,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <t:revisionDesc xmlns:t="http://www.tei-c.org/ns/1.0">
             <change when="2016-06-14" who="#MV"><!--{let $resp := $node/@who return $expand:editorslist//t:item[@xml:id = string($resp)]/text()}: --></change>
             <change when="2016-05-11" who="#PL"><!--{let $resp := $node/@who return $expand:editorslist//t:item[@xml:id = string($resp)]/text()}: -->prepared XML file</change>
@@ -89,9 +89,8 @@
         <t:body>
             <t:p>To be used for undefined calendrical lists of saint commemorations, arranged according to the feast day of the saints,
                 that lack their own work record.
-                For identifiable calendars, see <t:ref type="work" corresp="https://betamasaheft.eu/LIT3123Calend">Calendar of saints</t:ref> and
-                <t:ref type="work" corresp="https://betamasaheft.eu/LIT6011FeastsList">List of commemorations for the Apostles and the
-        Evangelists</t:ref>.
+                For identifiable calendars, see <t:ref type="work" corresp="https://betamasaheft.eu/LIT3123Calend"/> and
+                <t:ref type="work" corresp="https://betamasaheft.eu/LIT6011FeastsList"/>.
             </t:p>
              </t:body>
     </t:text></TEI>

@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFabb24"><teiHeader xml:base="https://betamasaheft.eu/">
         <fileDesc>
-            <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien d'Abbadie 24</title>
+            <titleStmt>
                 <title>Commentary to the Gospels in Gǝʿǝz</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
@@ -18,11 +18,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                         licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">21.2.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb24/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb24</idno><idno type="filename">BNFabb24.xml</idno><idno type="ID">BNFabb24</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">21.2.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb24/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb24</idno><idno type="filename">BNFabb24.xml</idno><idno type="ID">BNFabb24</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                        <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                         <collection>Manuscrits orientaux</collection>
                         <collection>Fonds éthiopien</collection>
                         <collection>d'Abbadie</collection>
@@ -31,7 +31,7 @@
                     <msContents>
                         <msItem xml:id="ms_i1">
                             <locus from="5r" to="290vb"/>
-                            <title type="complete" ref="https://betamasaheft.eu/LIT2456Tergwa">Tǝrgʷāme wangel</title>
+                            <title type="complete" ref="https://betamasaheft.eu/LIT2456Tergwa"/>
                             <textLang mainLang="gez"/>
                             
                             
@@ -103,7 +103,7 @@
                                     እግዚአብሔር፡ <persName ref="https://betamasaheft.eu/PRS6229LebnaDe">ንጉሥነ፡ ልብነ፡ ድንግል፡ </persName></date>ተተረጐመት፡ ዛቲ፡ መጽሐፍ፡ እምዓረቢ፡ ኀበ፡ ግዕዝ፡ ይእዜ፡ ፲፻ወ፯፻በኃሳቦሙ፡ ለአፍርንጅ፨
                                     ወበኃሳበ፡ ቅብጥሰ፡ ፲፻ወ፭፻፺ወ፱፨                                                                                             
                                     <note>The colophon of the work is not clearly delimited. It mentiones the year 1329 according to the Era of Alexander the Great (=1648 CE?),
-                                       and some other dates, including the 15th year of the reign of <persName ref="https://betamasaheft.eu/PRS6229LebnaDe">Lǝbna Dǝngǝl</persName> (=1523 CE).</note>
+                                       and some other dates, including the 15th year of the reign of <persName ref="https://betamasaheft.eu/PRS6229LebnaDe"/> (=1523 CE).</note>
                                 </colophon>
                         </msItem>
                         </msItem>
@@ -218,7 +218,7 @@
                            The name of the commissioner or scribe seems to have been on <locus target="#290vb"/>, now poorly visible but read by C. Conti Rossini as
                             <persName ref="https://betamasaheft.eu/PRS14358AmhaGiyorgis">ʾAmḫā Giyorgis</persName>.
                         </origin>  
-                        <acquisition>The manuscript entered <placeName ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</placeName> in
+                        <acquisition>The manuscript entered <placeName ref="https://betamasaheft.eu/INS0303BNF"/> in
                             <date>1902</date>.</acquisition>
                     </history>
                     <additional>
@@ -318,7 +318,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
             <t:creation/>
             <t:abstract>
@@ -327,10 +327,10 @@
             <t:particDesc>
                <t:listPerson>
                    <t:person>
-                       <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                       <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                    </t:person> 
                   <t:person>
-                     <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                     <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                   </t:person>                  
                  </t:listPerson>
                 </t:particDesc>

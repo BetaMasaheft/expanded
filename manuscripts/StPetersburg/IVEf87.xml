@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="IVEf87"><teiHeader xml:base="https://betamasaheft.eu/">
         <fileDesc>
-            <titleStmt><title type="full">Saint Petersburg, Institut Vostočnyh Rukopisej Rossijskoj Akademii Nauk, IV Ef. 87</title>
+            <titleStmt>
                 <title>Protective Prayers</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="DE" corresp="https://betamasaheft.eu/team.html#DE" xml:id="DE">Daria Elagina</editor>
@@ -15,11 +15,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                                 licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 19:05:41</date><date type="lastModified">31.1.2019</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/IVEf87/main</idno><idno type="URI">https://betamasaheft.eu/IVEf87</idno><idno type="filename">IVEf87.xml</idno><idno type="ID">IVEf87</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:53:52</date><date type="lastModified">31.1.2019</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/IVEf87/main</idno><idno type="URI">https://betamasaheft.eu/IVEf87</idno><idno type="filename">IVEf87.xml</idno><idno type="ID">IVEf87</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0301IV">Institut Vostočnyh Rukopisej Rossijskoj Akademii Nauk</repository>
+                        <repository ref="https://betamasaheft.eu/INS0301IV"/>
                         <idno>IV Ef. 87</idno>
                         <altIdentifier>
                         <idno>IV Orlov 30</idno>
@@ -30,16 +30,20 @@
                     </msIdentifier>
                     <msContents>
                         <summary/>
-                        
+                        <msItem xml:id="ms_i1">
+                            <title type="complete" cert="medium" ref="https://betamasaheft.eu/LIT4644MagicPr"/>
+                            <textLang mainLang="gez"/>
+                            <incipit xml:lang="gez">በስመ፡ <gap reason="ellipsis" resp="PRS9602Turaev"/> ጸሎት፡ በዕንተ፡ ሕማመ፡ ባርያ፡ ወዓይነ፡ ሰብዕ፡ <foreign>In the name  <gap reason="ellipsis" resp="PRS9602Turaev"/>prayer against bāryā and evil eye</foreign>
+                     </incipit>
+                        </msItem>
                         <msItem xml:id="ms_i2">
-                            <title type="complete" ref="https://betamasaheft.eu/LIT5036ProtectivePrayer">Protective prayer against illness</title>
+                            <title type="complete" ref="https://betamasaheft.eu/LIT5036ProtectivePrayer"/>
                             <textLang mainLang="gez"/>
                             <incipit xml:lang="gez">በስመ፡ <gap reason="ellipsis" resp="PRS9602Turaev"/> ጸሎት፡ በእንተ፡ ሕማመ፡ <foreign xml:lang="en">In the name  <gap reason="ellipsis" resp="PRS9602Turaev"/>prayer against the illness</foreign>
                      </incipit>
                         </msItem>
                         <msItem xml:id="ms_i3">
-                            <title type="complete" ref="https://betamasaheft.eu/LIT5037ProtectivePrayer">Ṣalot baʾǝnta ḥǝmāma bāryā wa-gǝrmā madfāna ṣor za-sǝmu
-        Qaʾmon</title>
+                            <title type="complete" ref="https://betamasaheft.eu/LIT5037ProtectivePrayer"/>
                             <textLang mainLang="gez"/>
                             <incipit xml:lang="gez">በስመ፡ <gap reason="ellipsis" resp="PRS9602Turaev"/> ጸሎት፡ በእንተ፡ ሕማመ፡ ባርያ፡ ወግርማ፡ መድፍነ፡ ጾር፡ ዘስሙ፡ ቀእሞን፡ <foreign xml:lang="en">
                                 In the name  <gap reason="ellipsis" resp="PRS9602Turaev"/>prayer against the illness of bāryā and the dread of the enemy's treasure, whose name is Qaʾǝmon
@@ -47,7 +51,7 @@
                      </incipit>
                         </msItem>
                         <msItem xml:id="ms_i4">
-                            <title type="complete" cert="medium" ref="https://betamasaheft.eu/LIT4570MagicPr">Ṣalot baʾǝnta maftǝḥe śǝrāy</title>
+                            <title type="complete" cert="medium" ref="https://betamasaheft.eu/LIT4570MagicPr"/>
                             <textLang mainLang="gez"/>
                             <incipit xml:lang="gez">በስመ፡ <gap reason="ellipsis" resp="PRS9602Turaev"/> ጸሎት፡ በእንተ፡ ሕማመ፡ (sic!) መፍትሔ፡ ሥራይ
                                 <foreign xml:lang="gez"/>In the name  <gap reason="ellipsis" resp="PRS9602Turaev"/>prayer against the illness (sic!) of  undoing charms</incipit>
@@ -174,7 +178,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
             <t:creation/>
             <t:abstract>

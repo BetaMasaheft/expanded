@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="YaleMs12"><teiHeader xml:base="https://betamasaheft.eu/">
     <fileDesc>
-      <titleStmt><title type="full">New Haven, Yale University, Beinecke Rare Book and Manuscript Library, Ethiopic Ms 12</title>
+      <titleStmt>
         <title xml:id="t1">Yale Collection, Ethiopic 12</title>
         <editor key="ABe" corresp="https://betamasaheft.eu/team.html#ABe" xml:id="ABe">Ashlee Benson</editor>
         <editor key="JS" corresp="https://betamasaheft.eu/team.html#JS" xml:id="JS">Jonah Sandford</editor>
@@ -19,15 +19,15 @@
           <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
         </availability>
-      <date type="expanded">26.11.2026 at 19:19:21</date><date type="lastModified">8.4.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/YaleMs12/main</idno><idno type="URI">https://betamasaheft.eu/YaleMs12</idno><idno type="filename">YaleMs12.xml</idno><idno type="ID">YaleMs12</idno></publicationStmt>
+      <date type="expanded">4.12.2026 at 12:03:47</date><date type="lastModified">8.4.2024</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/YaleMs12/main</idno><idno type="URI">https://betamasaheft.eu/YaleMs12</idno><idno type="filename">YaleMs12.xml</idno><idno type="ID">YaleMs12</idno></publicationStmt>
       <sourceDesc>
         <msDesc xml:id="ms">
           <msIdentifier>
-            <repository ref="https://betamasaheft.eu/INS0831NBY">Yale University, Beinecke Rare Book and Manuscript Library</repository>
+            <repository ref="https://betamasaheft.eu/INS0831NBY"/>
             <idno facs="EMIP/Codices/3140/" corresp="https://betamasaheft.eu/api/iiif/YaleMs12/manifest">Ethiopic Ms 12</idno>
             
             <altIdentifier>
-              <repository ref="https://betamasaheft.eu/INS0447EMIP">Ethiopic Manuscript Imaging Project</repository>
+              <repository ref="https://betamasaheft.eu/INS0447EMIP"/>
               <collection>EMIP</collection>
               <idno>EMIP 3140</idno>
             </altIdentifier>
@@ -76,7 +76,7 @@
             </msItem>
             <msItem xml:id="ms_i2">
               <locus from="36r" to="57r" facs="036"/>
-              <title type="complete" ref="https://betamasaheft.eu/LIT1113Anqasa">ʾAnqaṣa bǝrhān</title>
+              <title type="complete" ref="https://betamasaheft.eu/LIT1113Anqasa"/>
               <textLang mainLang="gez">Gǝ'ǝz</textLang>
             </msItem>
           </msContents>
@@ -107,7 +107,7 @@
                 </item>
                 <item xml:id="a2">
                   <locus target="#2v #3r #3v #57v" facs="003 004 058"/>
-                  <desc type="GuestText"> Excerpt from <title type="incomplete" ref="https://betamasaheft.eu/LIT3575Mashaf">Maṣḥafa saʿātāt</title> for the Night Hours, Sä‘ätat, <foreign xml:lang="gez">ሰዓታት ሌሊት</foreign>
+                  <desc type="GuestText"> Excerpt from <title type="incomplete" ref="https://betamasaheft.eu/LIT3575Mashaf"/> for the Night Hours, Sä‘ätat, <foreign xml:lang="gez">ሰዓታት ሌሊት</foreign>
                   </desc>
                 </item>
                 <item xml:id="e1">
@@ -204,7 +204,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
     <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
       <t:langUsage>
         <t:language ident="en">English</t:language>

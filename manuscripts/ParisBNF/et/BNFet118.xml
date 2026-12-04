@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFet118"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien 118</title>
+         <titleStmt>
             <title>
                <foreign xml:lang="gez">Maṣḥafa mǝśṭira samāy wa-mǝdr</foreign>
             </title>
@@ -16,11 +16,11 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">13.1.2025</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet118/main</idno><idno type="URI">https://betamasaheft.eu/BNFet118</idno><idno type="filename">BNFet118.xml</idno><idno type="ID">BNFet118</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">13.1.2025</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet118/main</idno><idno type="URI">https://betamasaheft.eu/BNFet118</idno><idno type="filename">BNFet118.xml</idno><idno type="ID">BNFet118</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <idno facs="https://gallica.bnf.fr/ark:/12148/btv1b10093357t" corresp="https://gallica.bnf.fr/ark:/12148/btv1b10093357t">BnF Éthiopien 118</idno>
@@ -36,9 +36,9 @@
                   <summary/>
               
                   <msItem xml:id="ms_i1">
-                     <title type="complete" ref="https://betamasaheft.eu/LIT1954Mashaf">Maṣḥafa mǝśṭira samāy wa-mǝdr</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT1954Mashaf"/>
                      <textLang mainLang="gez"/>
-                     <filiation>This manuscript was copied by <persName ref="https://betamasaheft.eu/PRS10036Wansleb">Johann-Michael Wansleben</persName> from <ref type="mss" corresp="https://betamasaheft.eu/BNFet117">Paris, Bibliothèque nationale de France, BnF Éthiopien 117</ref>.
+                     <filiation>This manuscript was copied by <persName ref="https://betamasaheft.eu/PRS10036Wansleb"/> from <ref type="mss" corresp="https://betamasaheft.eu/BNFet117"/>.
                         
                      </filiation>
                   </msItem>
@@ -68,7 +68,7 @@
                   <handDesc>
                      <handNote xml:id="h1" script="Ethiopic"> 
                         <date when="1670"/>
-                        <persName role="scribe" ref="https://betamasaheft.eu/PRS10036Wansleb">Johann-Michael Wansleben</persName>
+                        <persName role="scribe" ref="https://betamasaheft.eu/PRS10036Wansleb"/>
                      </handNote>
                   </handDesc>         
             
@@ -76,7 +76,7 @@
                      <list>
                         <item xml:id="a1"> 
                            <date notBefore="1684-02"/>
-                           <desc type="Unclear">Copy of <ref type="mss" corresp="https://betamasaheft.eu/BNFet117#a1">Paris, Bibliothèque nationale de France, BnF Éthiopien 117:   additio a1</ref> added at the beginning of the manuscript, signed by <persName ref="https://betamasaheft.eu/PRS6378Ludolf">Hiob Ludolf</persName>.</desc>
+                           <desc type="Unclear">Copy of <ref type="mss" corresp="https://betamasaheft.eu/BNFet117#a1"/> added at the beginning of the manuscript, signed by <persName ref="https://betamasaheft.eu/PRS6378Ludolf"/>.</desc>
                            <q xml:lang="la" cert="low"/>
                         </item>
                      </list>
@@ -187,7 +187,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords>
@@ -199,7 +199,7 @@
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="scribe" ref="https://betamasaheft.eu/PRS10036Wansleb">Johann-Michael Wansleben</t:persName>
+                  <t:persName role="scribe" ref="https://betamasaheft.eu/PRS10036Wansleb"/>
                </t:person>
             </t:listPerson>
          </t:particDesc>

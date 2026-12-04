@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BAVet208"><teiHeader>
         <fileDesc>
-            <titleStmt><title type="full">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 208</title>
+            <titleStmt>
                 <title>Lǝssāna sabʾ</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="AD" corresp="https://betamasaheft.eu/team.html#AD" xml:id="AD">Augustine Dickinson</editor>
@@ -15,11 +15,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                                 licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 19:16:28</date><date type="lastModified">7.9.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet208/main</idno><idno type="URI">https://betamasaheft.eu/BAVet208</idno><idno type="filename">BAVet208.xml</idno><idno type="ID">BAVet208</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:59:26</date><date type="lastModified">7.9.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet208/main</idno><idno type="URI">https://betamasaheft.eu/BAVet208</idno><idno type="filename">BAVet208.xml</idno><idno type="ID">BAVet208</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0003BAV">Biblioteca Apostolica Vaticana</repository>
+                        <repository ref="https://betamasaheft.eu/INS0003BAV"/>
                         <collection>Aethiopici</collection>
                         <idno facs="https://digi.vatlib.it/iiif/MSS_Vat.et.208/manifest.json" corresp="https://digi.vatlib.it/iiif/MSS_Vat.et.208/manifest.json">Aeth. 208</idno>
                     </msIdentifier>
@@ -28,7 +28,7 @@
 
                       <msItem xml:id="ms_i1">
                         <locus from="3r" to="23r" facs="0007"/>
-                        <title type="complete" ref="https://betamasaheft.eu/LIT3034RepCh314">Lǝssāna sabʾ</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT3034RepCh314"/>
                         <textLang mainLang="gez"/>
                         <incipit xml:lang="gez">በስመ፡ አብ፡ <gap reason="ellipsis" extent="unknown" resp="bm:GrebTiss1935Codices"/> ጸሎት፡ በእንተ፡ ልሳነ፡ ሰብእ፡ ልሳነ፡ ምቀኛ፡ ወተን<choice><sic>ኮ</sic><corr>ኰ</corr></choice>ለኛ፡ ልሳነ፡ እስላም፡ ወክርስቲያን።</incipit>
                         <explicit xml:lang="gez">ወኢትትርፍከ፡ አሐቲ፡ በዕለተ፡ ኵነኔ፡ መሐራ፡ ለነፍስየ፡ ዛቲ፨ ኦእግዚእየ፡ ኢየሱስ፡ ክርስቶስ፡ ዕቀበኒ፡ ወአድኅነኒ፡ እምልሳነ፡ ዘመድ፡ ወባዕድ<supplied reason="omitted">፡</supplied> ወእምልሳነ፡ ኵሉ፡ ፍጥረት፡ ለገብርከ፡ ወልደ፡ ሥላሴ፡ ግዛው፡</explicit>
@@ -36,7 +36,7 @@
 
                       <msItem xml:id="ms_i2">
                         <locus from="24r" to="26r" facs="0049"/>
-                        <title type="complete" ref="https://betamasaheft.eu/LIT5690MagicPrayer">Ṣalot baʾǝnta ḥǝmāma ʿaynat</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT5690MagicPrayer"/>
                         <textLang mainLang="gez"/>
                         <explicit xml:lang="gez">ወአውእይዋ፡ በእሳት፡ ወዝርውዋ፡ በነፋስ፡ ምሥራቀ፡ ወምዕራበ፡ ሰሜነ፡ ወደቡበ፡ ከመ፡ ይጥፋዕ፡ ዝክረ፡ ስሙ፡ ለዓይነት፡ ወለዓይነ፡ ወርቅ፡ እምላዕለ፡ ገብረ፡ እግዚአብሔር፡ ወልደ፡ ሥላሴ።</explicit>
                       </msItem>
@@ -202,7 +202,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="div" unit="div" use="@xml:id"><citeStructure match="pb" unit="pb" use="@n"><desc><list><item>24r</item><item>24v</item><item>25r</item><item>25v</item><item>26r</item></list></desc></citeStructure><desc><list><item>tei:div[1]</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="div" unit="div" use="@xml:id"><citeStructure match="pb" unit="pb" use="@n"><desc><list><item>24r</item><item>24v</item><item>25r</item><item>25v</item><item>26r</item></list></desc></citeStructure><desc><list><item>tei:div[1]</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
         <profileDesc>
             <creation/>
             <abstract>

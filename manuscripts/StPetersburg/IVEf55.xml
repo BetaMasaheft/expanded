@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="IVEf55"><teiHeader>
         <fileDesc>
-            <titleStmt><title type="full">Saint Petersburg, Institut Vostočnyh Rukopisej Rossijskoj Akademii Nauk, IV Ef. 55</title>
+            <titleStmt>
                 <title>Liturgical Book</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="DE" corresp="https://betamasaheft.eu/team.html#DE" xml:id="DE">Daria Elagina</editor>
@@ -15,11 +15,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                                 licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 19:05:41</date><date type="lastModified">12.5.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/IVEf55/main</idno><idno type="URI">https://betamasaheft.eu/IVEf55</idno><idno type="filename">IVEf55.xml</idno><idno type="ID">IVEf55</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:53:52</date><date type="lastModified">12.5.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/IVEf55/main</idno><idno type="URI">https://betamasaheft.eu/IVEf55</idno><idno type="filename">IVEf55.xml</idno><idno type="ID">IVEf55</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0301IV">Institut Vostočnyh Rukopisej Rossijskoj Akademii Nauk</repository>
+                        <repository ref="https://betamasaheft.eu/INS0301IV"/>
                         <idno>IV Ef. 55</idno>
                         <altIdentifier>
                             <idno>Platonov cat. II.19</idno>
@@ -38,7 +38,7 @@
 
                               <msItem xml:id="ms_i1.1">
                                 <locus from="3v" to="4r"/>
-                                <title type="complete" ref="https://betamasaheft.eu/LIT4518Hymn">Hymn to Jesus Christ</title>
+                                <title type="complete" ref="https://betamasaheft.eu/LIT4518Hymn"/>
                                 <textLang mainLang="gez"/>
                                 <notatedMusic>
                                   <desc>Musical notation present</desc>
@@ -87,11 +87,11 @@
                         </msItem>
                         <msItem xml:id="ms_i4">
                           <locus from="30r" to="37r"/>
-                          <title type="complete" ref="https://betamasaheft.eu/LIT1714Kestat">Kǝśtat za-ʾaryām<certainty locus="value" match="../@ref" cert="low"/></title>
+                          <title type="complete" ref="https://betamasaheft.eu/LIT1714Kestat"><certainty locus="value" match="../@ref" cert="low"/></title>
                         </msItem>
                         <msItem xml:id="ms_i5">
                           <locus from="39r" to="52v"/>
-                          <title type="incomplete" ref="https://betamasaheft.eu/LIT2509Weddas">Wǝddāse Māryām</title>
+                          <title type="incomplete" ref="https://betamasaheft.eu/LIT2509Weddas"/>
                           <textLang mainLang="gez"/>
                           <notatedMusic>
                             <desc>Musical notation present</desc>
@@ -134,7 +134,7 @@
                           <decoNote xml:id="d1" type="miniature">
                             <locus target="#2r"/>
                             <desc>Partially colored miniature of <persName ref="https://betamasaheft.eu/PRS8886Sisinios">St Sisinnius</persName> piercing
-                              <persName ref="https://betamasaheft.eu/PRS10134Werzely">Wǝrzǝlya</persName> with a spear.
+                              <persName ref="https://betamasaheft.eu/PRS10134Werzely"/> with a spear.
                               The miniature is executed upside-down.</desc>
                           </decoNote>
                           <decoNote xml:id="d2" type="drawing">
@@ -147,7 +147,7 @@
                           </decoNote>
                           <decoNote xml:id="d4" type="miniature">
                             <locus target="#10r"/>
-                            Miniature of <persName ref="https://betamasaheft.eu/PRS4585Georgeo">St George of Lydda</persName> riding a horse. Only the face is colored.
+                            Miniature of <persName ref="https://betamasaheft.eu/PRS4585Georgeo"/> riding a horse. Only the face is colored.
                           </decoNote>
                           <decoNote xml:id="d5" type="drawing">
                             <locus target="#10r"/>
@@ -215,11 +215,11 @@
 
                     </physDesc>
                     <history>
-                        <provenance>The manuscript was acquired by <persName ref="https://betamasaheft.eu/PRS9602Turaev">Boris Turaev</persName> in
+                        <provenance>The manuscript was acquired by <persName ref="https://betamasaheft.eu/PRS9602Turaev"/> in
                         <placeName ref="https://betamasaheft.eu/LOC2804Egypt">Egypt</placeName>.</provenance>
-                        <acquisition>The manuscript was donated to <ref type="place" corresp="https://betamasaheft.eu/INS0301IV">Institut Vostočnyh Rukopisej Rossijskoj Akademii Nauk</ref>
+                        <acquisition>The manuscript was donated to <ref type="place" corresp="https://betamasaheft.eu/INS0301IV"/>
                         in <date when="1920">1920</date>
-                        as part of the collection of <persName ref="https://betamasaheft.eu/PRS9602Turaev">Boris Turaev</persName>.</acquisition>
+                        as part of the collection of <persName ref="https://betamasaheft.eu/PRS9602Turaev"/>.</acquisition>
                     </history>
                     <additional>
                         <adminInfo>
@@ -301,7 +301,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <profileDesc>
             <creation/>
             <abstract>

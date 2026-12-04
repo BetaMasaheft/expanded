@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="work" xml:lang="en" xml:id="LIT7283PrBirth"><teiHeader>
         <fileDesc>
-            <titleStmt><title type="full">Ṣalot baʾǝnta walid</title>
+            <titleStmt>
                 <title xml:lang="gez" xml:id="t1">ጸሎት፡ በእንተ፡ ወሊድ፡</title>
                 <title xml:lang="gez" corresp="#t1" type="normalized">Ṣalot baʾǝnta walid</title>
                 <title xml:lang="en" corresp="#t1">Prayer for a (good) birth</title>
@@ -17,7 +17,7 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                                 licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 16:20:41</date><date type="lastModified">20.2.2025</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT7283PrBirth/main</idno><idno type="URI">https://betamasaheft.eu/LIT7283PrBirth</idno><idno type="filename">LIT7283PrBirth.xml</idno><idno type="ID">LIT7283PrBirth</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 10:11:39</date><date type="lastModified">20.2.2025</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/LIT7283PrBirth/main</idno><idno type="URI">https://betamasaheft.eu/LIT7283PrBirth</idno><idno type="filename">LIT7283PrBirth.xml</idno><idno type="ID">LIT7283PrBirth</idno></publicationStmt>
             <sourceDesc>
                 <p/>
             </sourceDesc>
@@ -79,7 +79,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="div" unit="incipit" use="@subtype"><desc><list><item>incipit</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"><citeStructure match="div" unit="incipit" use="@subtype"><desc><list><item>incipit</item></list></desc></citeStructure></citeStructure></refsDecl></encodingDesc>
         <profileDesc>
             <creation/>
             <abstract>
@@ -116,9 +116,9 @@
         </revisionDesc>
     </teiHeader><standOff><listRelation>
                     <relation name="dc:relation" ref="http://purl.org/dc/terms/relation" active="https://betamasaheft.eu/LIT7283PrBirth" passive="https://betamasaheft.eu/LIT7121PrayerChildbirth"><desc>Thematically similar to
-                        <ref type="work" corresp="https://betamasaheft.eu/LIT7121PrayerChildbirth">Ṣalot baʾǝnta ḥǝmāma walid</ref>.</desc></relation>
+                        <ref type="work" corresp="https://betamasaheft.eu/LIT7121PrayerChildbirth"/>.</desc></relation>
                     <relation name="dc:relation" ref="http://purl.org/dc/terms/relation" active="https://betamasaheft.eu/LIT7283PrBirth" passive="https://betamasaheft.eu/LIT7284PPBirth"><desc>Thematically similar to
-                        <ref type="work" corresp="https://betamasaheft.eu/LIT7284PPBirth">Ṣalot baʾǝnta ḥǝmāma walid</ref>.</desc></relation>
+                        <ref type="work" corresp="https://betamasaheft.eu/LIT7284PPBirth"/>.</desc></relation>
                 </listRelation></standOff><text>
         <body>
             <div type="bibliography">
@@ -126,7 +126,7 @@
                 
             </div>
             <div type="edition" xml:id="div2LIT7283PrBirth">
-                <note>The following incipit is taken from <ref type="mss" corresp="https://betamasaheft.eu/BLorient12114B">London, British Library, BL Oriental 12114 B</ref> according to the catalogue 
+                <note>The following incipit is taken from <ref type="mss" corresp="https://betamasaheft.eu/BLorient12114B"/> according to the catalogue 
                     description in <bibl><ptr target="bm:Strelcyn1978BritishLibrary"/><citedRange unit="page">135</citedRange></bibl>.</note>
                 <div type="textpart" subtype="incipit">
                     <ab>በስመ፡ <gap reason="ellipsis"/> ጸሎት፡ በእንተ፡ ወሊድ፡ ቤሃ፡ ፯ ጊዜ። ለልሃ፡ ፯ ጊዜ፡</ab>

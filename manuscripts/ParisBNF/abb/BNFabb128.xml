@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFabb128"><teiHeader xml:base="https://betamasaheft.eu/">
         <fileDesc>
-            <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien d'Abbadie 128</title>
+            <titleStmt>
                 <title>Book of the Assumption of Mary, other Marian texts</title>
                 <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
                 <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
@@ -18,11 +18,11 @@
                     <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                         licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
                 </availability>
-            <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">12.10.2022</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb128/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb128</idno><idno type="filename">BNFabb128.xml</idno><idno type="ID">BNFabb128</idno></publicationStmt>
+            <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">12.10.2022</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb128/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb128</idno><idno type="filename">BNFabb128.xml</idno><idno type="ID">BNFabb128</idno></publicationStmt>
             <sourceDesc>
                 <msDesc xml:id="ms">
                     <msIdentifier>
-                        <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                        <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                         <collection>Manuscrits orientaux</collection>
                         <collection>Fonds éthiopien</collection>
                         <collection>d'Abbadie</collection>
@@ -32,7 +32,7 @@
                     <msContents>
                       <msItem xml:id="ms_i1">
                         <locus from="1r" to="18v" cert="medium"/>
-                          <title type="complete" ref="https://betamasaheft.eu/LIT2619Zenala">Zenā la-Māryām wa-fǝlsatā</title>
+                          <title type="complete" ref="https://betamasaheft.eu/LIT2619Zenala"/>
                          <textLang mainLang="gez"/>
                          <incipit xml:lang="gez">
                            በስመ፡ አብ፡ ወወልድ፡ ወመንፈስ፡ ቅዱስ፡ አሐዱ፡ አምላክ። ክርስቶስ፡
@@ -95,7 +95,7 @@
                         <item xml:id="a1">
                           <locus target="#1r"/>
                         <desc type="OwnershipNote">According to the note 
-                          the manuscript belonged to the community of <placeName ref="https://betamasaheft.eu/INS0329DE">Dāgā ʾƎsṭifānos</placeName></desc>
+                          the manuscript belonged to the community of <placeName ref="https://betamasaheft.eu/INS0329DE"/></desc>
                         <q xml:lang="gez">ዝደብረ፡ ዳጋ፡</q>
                         </item>
                         </list>
@@ -220,7 +220,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
         <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
             <t:creation/>
             <t:abstract>
@@ -229,14 +229,14 @@
             <t:particDesc>
                <t:listPerson>
                   <t:person>
-                     <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                     <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                   </t:person>
                   <t:person>
-                     <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                     <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                   </t:person>
 
                   <t:person>
-                     <t:persName role="owner" ref="https://betamasaheft.eu/PRS13927Nob">Nob</t:persName>
+                     <t:persName role="owner" ref="https://betamasaheft.eu/PRS13927Nob"/>
                   </t:person>
                  </t:listPerson>
                 </t:particDesc>

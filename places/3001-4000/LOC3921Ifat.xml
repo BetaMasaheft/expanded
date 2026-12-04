@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="place" xml:lang="en" xml:id="LOC3921Ifat"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">ʾIfāt</title>
+         <titleStmt>
             <title>ʾIfāt</title>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
             
@@ -23,7 +23,7 @@
             </availability>
             
             <date>2016-03-21</date>
-         <date type="expanded">26.11.2026 at 19:24:47</date><date type="lastModified">2.10.2017</date><idno type="collection">places</idno><idno type="url">https://betamasaheft.eu/places/LOC3921Ifat/main</idno><idno type="URI">https://betamasaheft.eu/LOC3921Ifat</idno><idno type="filename">LOC3921Ifat.xml</idno><idno type="ID">LOC3921Ifat</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 12:07:09</date><date type="lastModified">2.10.2017</date><idno type="collection">places</idno><idno type="url">https://betamasaheft.eu/places/LOC3921Ifat/main</idno><idno type="URI">https://betamasaheft.eu/LOC3921Ifat</idno><idno type="filename">LOC3921Ifat.xml</idno><idno type="ID">LOC3921Ifat</idno></publicationStmt>
          <sourceDesc>
             <p>A TEI file converted from the ETHIO-authority
                                                   google spreadsheet</p>
@@ -88,7 +88,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="ar">Arabic</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
       <calendarDesc>
@@ -132,7 +132,7 @@
                
                
                <t:state type="existence" ref="Paks2"/>
-               <t:country ref="https://betamasaheft.eu/LOC3010Ethiop">Ethiopia</t:country>
+               <t:country ref="https://betamasaheft.eu/LOC3010Ethiop"/>
            
                <t:listBibl type="secondary"> 
                   <t:bibl>
@@ -176,20 +176,20 @@
                </t:listBibl>
                <t:note>
                   
-                  <t:ab type="history">It was a historical region and sultanate in central <t:placeName ref="https://www.wikidata.org/entity/Q115">Ethiopia</t:placeName>, flourished around <t:date>1285</t:date>. 
+                  <t:ab type="history">It was a historical region and sultanate in central <t:placeName ref="https://www.wikidata.org/entity/Q115"/>, flourished around <t:date>1285</t:date>. 
                      It is an  integral part of the Rift Valley, the area of
                      ʾIfāt served for millenia as a point of contact between the pastoral or 
                      nomadic economic formations of the eastern lowlands and ancient agricultural societies of the Ethiopian highlands.
                      Islam must have been introduced into the region in early times. The growth of the power of ʾIfāt came to a halt in the 14th century. 
                      The strategic importance of ʾIfāt placed it 
-                     against the Christian state consolidated by the rulers of Solomonic dynasty, whose ambition was to control the caravan trade to the <t:placeName ref="https://betamasaheft.eu/LOC5339RedSea">Red Sea</t:placeName>
-                     <t:placeName ref="https://www.wikidata.org/entity/Q1239">Indian Ocean</t:placeName>. The area of ʾIfāt was reduced to a battle ground in the course of <t:persName ref="https://betamasaheft.eu/PRS1522Ahmadb">ʾAḥmad</t:persName> 
-                     and subsequent <t:persName ref="https://betamasaheft.eu/ETH1973Oromo">Oromo</t:persName> migrations. In the 16th and 18th century ʾIfāt remained a small region
-                     between <t:placeName ref="https://betamasaheft.eu/LOC5365Robi">Robi</t:placeName> and <t:placeName ref="https://betamasaheft.eu/LOC5127Qabann">Qäbänna</t:placeName> rivers. 
+                     against the Christian state consolidated by the rulers of Solomonic dynasty, whose ambition was to control the caravan trade to the <t:placeName ref="https://betamasaheft.eu/LOC5339RedSea"/>
+                     <t:placeName ref="https://www.wikidata.org/entity/Q1239"/>. The area of ʾIfāt was reduced to a battle ground in the course of <t:persName ref="https://betamasaheft.eu/PRS1522Ahmadb"/> 
+                     and subsequent <t:persName ref="https://betamasaheft.eu/ETH1973Oromo"/> migrations. In the 16th and 18th century ʾIfāt remained a small region
+                     between <t:placeName ref="https://betamasaheft.eu/LOC5365Robi"/> and <t:placeName ref="https://betamasaheft.eu/LOC5127Qabann"/> rivers. 
                      ʾIfāt had won important value in the study of historical geography both in the local works and traveler accounts. 
                      The <t:title ref="https://betamasaheft.eu/LIT4275ChronAmdS">Chronicle of ʿAmda Ṣǝyon </t:title>
                      recounted the campaign of the king against the Sultanate of ʾIfāt. The entire chronicle is devoted of the warrior’s king against the Sultan of ʾIfāt 
-                     <t:persName ref="https://betamasaheft.eu/PRS8282sabraddi">Ṣabraddīn I Muḥammad b. Dalḥūy</t:persName>. It also appears in <t:ref type="work" corresp="https://betamasaheft.eu/LIT4646Chronicle">Chronicle of Zarʾa Yāʿqob</t:ref> which reports that the king appointed a governor for the province of ʾIfāt.
+                     <t:persName ref="https://betamasaheft.eu/PRS8282sabraddi"/>. It also appears in <t:ref type="work" corresp="https://betamasaheft.eu/LIT4646Chronicle"/> which reports that the king appointed a governor for the province of ʾIfāt.
                       
                            
                      

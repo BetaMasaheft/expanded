@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="ins" xml:lang="en" xml:id="INS0962AbbaPantaleon"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Church of Abba Pantaleon</title>
+         <titleStmt>
             <title>Abba Pantaleon</title>
             <editor role="encoder" key="AS" corresp="https://betamasaheft.eu/team.html#AS" xml:id="en-AS">Angela Salerno</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -17,7 +17,7 @@
                                     Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 19:40:00</date><date type="lastModified">4.6.2021</date><idno type="collection">institutions</idno><idno type="url">https://betamasaheft.eu/institutions/INS0962AbbaPantaleon/main</idno><idno type="URI">https://betamasaheft.eu/INS0962AbbaPantaleon</idno><idno type="filename">INS0962AbbaPantaleon.xml</idno><idno type="ID">INS0962AbbaPantaleon</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 12:18:51</date><date type="lastModified">4.6.2021</date><idno type="collection">institutions</idno><idno type="url">https://betamasaheft.eu/institutions/INS0962AbbaPantaleon/main</idno><idno type="URI">https://betamasaheft.eu/INS0962AbbaPantaleon</idno><idno type="filename">INS0962AbbaPantaleon.xml</idno><idno type="ID">INS0962AbbaPantaleon</idno></publicationStmt>
          <sourceDesc>
             <p>A TEI file created from Ethio-SPaRe data</p>
          </sourceDesc>
@@ -81,7 +81,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="fr">French</t:language></t:langUsage>
       <calendarDesc>
@@ -107,11 +107,11 @@
             <t:place type="church" subtype="institution">
                <t:placeName xml:id="n1" xml:lang="en">Church of Abba Pantaleon</t:placeName>
                <t:placeName corresp="#n1" xml:lang="fr">église de Abba Pantaleon</t:placeName>
-               <t:country ref="https://betamasaheft.eu/LOC3010Ethiop">Ethiopia</t:country>
-               <t:region notBefore="1991" type="RegionalState" ref="https://betamasaheft.eu/LOC5932Tegray">Bǝḥerāwi Kǝllǝlāwi Mangǝśti Tǝgrāy</t:region>
-               <t:region notAfter="1974" type="province" ref="https://betamasaheft.eu/LOC6556Tegre">Tǝgre</t:region>
-               <t:settlement type="zone" ref="https://betamasaheft.eu/LOC6654CentralTegray">Māʾkalāy Tǝgrāy</t:settlement>
-               <t:settlement type="town" ref="https://betamasaheft.eu/LOC1310Aksum">ʾAksum</t:settlement>
+               <t:country ref="https://betamasaheft.eu/LOC3010Ethiop"/>
+               <t:region notBefore="1991" type="RegionalState" ref="https://betamasaheft.eu/LOC5932Tegray"/>
+               <t:region notAfter="1974" type="province" ref="https://betamasaheft.eu/LOC6556Tegre"/>
+               <t:settlement type="zone" ref="https://betamasaheft.eu/LOC6654CentralTegray"/>
+               <t:settlement type="town" ref="https://betamasaheft.eu/LOC1310Aksum"/>
                <t:location/>
 
                <t:note>

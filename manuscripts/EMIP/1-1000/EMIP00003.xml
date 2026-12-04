@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="EMIP00003"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Denver, CO, private collection of Eliza Bennett, Eliza Codex 2</title>
+         <titleStmt>
             <title xml:id="t1">Eliza Codex 2</title>
             <editor key="JS" corresp="https://betamasaheft.eu/team.html#JS" xml:id="JS">Jonah Sandford</editor>
             <editor key="RL" corresp="https://betamasaheft.eu/team.html#RL" xml:id="RL">Ralph Lee</editor>
@@ -21,15 +21,15 @@
                                                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 17:46:14</date><date type="lastModified">19.11.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00003/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00003</idno><idno type="filename">EMIP00003.xml</idno><idno type="ID">EMIP00003</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:59:20</date><date type="lastModified">19.11.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00003/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00003</idno><idno type="filename">EMIP00003.xml</idno><idno type="ID">EMIP00003</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                 <repository ref="https://betamasaheft.eu/INS0023Eliza">private collection of Eliza Bennett</repository>
+                 <repository ref="https://betamasaheft.eu/INS0023Eliza"/>
                  <collection>Eliza</collection>
                   <idno n="151" facs="EMIP/Codices/3/" corresp="https://betamasaheft.eu/api/iiif/EMIP00003/manifest">Eliza Codex 2</idno>
                  <altIdentifier>
-                   <repository ref="https://betamasaheft.eu/INS0447EMIP">Ethiopic Manuscript Imaging Project</repository>
+                   <repository ref="https://betamasaheft.eu/INS0447EMIP"/>
                    <collection>EMIP</collection>
                    <idno>EMIP 3</idno>
                  </altIdentifier>
@@ -40,7 +40,7 @@
 
                  <msItem xml:id="ms_i1">
                     <locus from="1r" to="111v" facs="005"/>
-                    <title xml:id="GospelJohn" ref="https://betamasaheft.eu/LIT1693John">Gospel of John (Collection)</title>
+                    <title xml:id="GospelJohn" ref="https://betamasaheft.eu/LIT1693John"/>
                     <textLang mainLang="gez">Gǝ‘ǝz</textLang>
                     <note>Arranged for days of the week</note>
 
@@ -100,12 +100,12 @@
 
                   <msItem xml:id="ms_i2">
                     <locus from="112r" to="121v" facs="116"/>
-                    <title type="complete" ref="https://betamasaheft.eu/LIT2260salota">Ṣalota kidān</title>
+                    <title type="complete" ref="https://betamasaheft.eu/LIT2260salota"/>
                   </msItem>
 
                   <msItem xml:id="ms_i3">
                     <locus from="121v" to="126r" facs="126"/>
-                    <title type="complete" ref="https://betamasaheft.eu/LIT2932RepCh213">Malkǝʾa fǝlsatā</title>
+                    <title type="complete" ref="https://betamasaheft.eu/LIT2932RepCh213"/>
                   </msItem>
                </msContents>
                <physDesc>
@@ -236,12 +236,12 @@
                       <decoNote type="miniature" xml:id="d2">
                         <locus target="#ivv(erso)" facs="005"/>
                         <desc>
-                           <persName ref="https://betamasaheft.eu/PRS4585Georgeo">St George of Lydda</persName> and the <term key="dragon" ana="#dragon"/>, <ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan">Holy Man Portrait</ref>
+                           <persName ref="https://betamasaheft.eu/PRS4585Georgeo"/> and the <term key="dragon" ana="#dragon"/>, <ref type="authFile" corresp="https://betamasaheft.eu/AT1035HolyMan"/>
                         </desc>
                     </decoNote>
                     <decoNote type="miniature" xml:id="d3">
                         <locus target="#126v" facs="131"/>
-                        <desc>The Crucifixion <ref type="authFile" corresp="https://betamasaheft.eu/AT1005Crucifixion">Crucifixion of Jesus</ref>
+                        <desc>The Crucifixion <ref type="authFile" corresp="https://betamasaheft.eu/AT1005Crucifixion"/>
                         </desc>
                      </decoNote>
                   </decoDesc>
@@ -342,7 +342,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
       <calendarDesc>

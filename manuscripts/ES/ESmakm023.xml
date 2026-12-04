@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="ESmakm023"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">ʾƎndartā, Māy ʾAnbasā Dabra Gannat Kidāna Mǝḥrat, MAKM-023</title>
+         <titleStmt>
             <title>Wangel za-Yoḥannǝs ‘Gospel of John’</title>
             <editor role="cataloguer" key="MV" corresp="https://betamasaheft.eu/team.html#MV" xml:id="ca-MV">Massimo Villa</editor>
             <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
@@ -16,11 +16,11 @@
             under the Creative Commons Attribution-ShareAlike 4.0.</licence>
             </availability>
             
-         <date type="expanded">26.11.2026 at 18:06:16</date><date type="lastModified">18.2.2026</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ESmakm023/main</idno><idno type="URI">https://betamasaheft.eu/ESmakm023</idno><idno type="filename">ESmakm023.xml</idno><idno type="ID">ESmakm023</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:08:45</date><date type="lastModified">18.2.2026</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/ESmakm023/main</idno><idno type="URI">https://betamasaheft.eu/ESmakm023</idno><idno type="filename">ESmakm023.xml</idno><idno type="ID">ESmakm023</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0174MAKM">Māy ʾAnbasā Dabra Gannat Kidāna Mǝḥrat</repository>
+                  <repository ref="https://betamasaheft.eu/INS0174MAKM"/>
                   <collection>Ethio-SPaRe</collection>
                   <idno facs="MAKM/023/MAKM-023" n="94" corresp="https://betamasaheft.eu/api/iiif/ESmakm023/manifest">MAKM-023</idno>
                </msIdentifier>
@@ -29,19 +29,18 @@
                   
                   <msItem xml:id="ms_i1">
                      <locus from="3ra" to="84va"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT1693John">Gospel of John (Collection)</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT1693John"/>
                      
                      <msItem xml:id="ms_i1.1">
                         <locus from="3ra" to="83vb"/>
-                        <title type="complete" ref="https://betamasaheft.eu/LIT2715John">Gospel of John</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT2715John"/>
                         <note>The Gospel chapters are wrongly numbered; 3:22 numbered as 4; 4:4 numbered as 5; 4:46 numbered as 6; ch. 5 numbered as 7 etc. 
                            Cp. <bibl><ptr target="bm:wechsler2005EvangeliumIoh"/></bibl>.</note>
                      </msItem>
                      
                      <msItem xml:id="ms_i1.2">
                         <locus from="83vb" to="84rb"/>
-                        <title type="complete" ref="https://betamasaheft.eu/LIT1693John#Postscript">Gospel of John (Collection): Colophon of the Gospel of
-        John</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT1693John#Postscript"/>
                         <textLang mainLang="gez"/>
                      </msItem> 
                      
@@ -191,7 +190,7 @@
                         
                         <item xml:id="a3">
                            <locus from="84va" to="85rb"/>
-                           <desc type="GuestText">Excerpt from the <title type="incomplete" ref="https://betamasaheft.eu/LIT2709Matthew">Gospel of Matthew (Mt)</title> (Mt. 25: 1–13, ‘Parable of the Ten Virgins’). It is written by a mediocre hand.</desc>
+                           <desc type="GuestText">Excerpt from the <title type="incomplete" ref="https://betamasaheft.eu/LIT2709Matthew"/> (Mt. 25: 1–13, ‘Parable of the Ten Virgins’). It is written by a mediocre hand.</desc>
                            <q xml:lang="gez"/>
                         </item>
                         
@@ -270,7 +269,7 @@
                <history>
                   <origin>
                      <origPlace>
-                        <placeName ref="https://betamasaheft.eu/INS0174MAKM">Māy ʾAnbasā Dabra Gannat Kidāna Mǝḥrat</placeName>
+                        <placeName ref="https://betamasaheft.eu/INS0174MAKM"/>
                      </origPlace>
                      <origDate notBefore="1800" notAfter="1899" evidence="lettering" cert="medium">Most likely in 19th century.</origDate>
                   </origin>
@@ -365,7 +364,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          
          <t:textClass>

@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFet132"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien 132</title>
+         <titleStmt>
             <title>Dǝrsāna Garimā, Zenāhu la-ʾabbā Bulā, Gadla Gabra Krǝstos, Gadla Yoḥanni, Homily on the Commemoration of ʾabbā Yoḥanni</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,12 +14,12 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">24.10.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet132/main</idno><idno type="URI">https://betamasaheft.eu/BNFet132</idno><idno type="filename">BNFet132.xml</idno><idno type="ID">BNFet132</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">24.10.2016</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet132/main</idno><idno type="URI">https://betamasaheft.eu/BNFet132</idno><idno type="filename">BNFet132.xml</idno><idno type="ID">BNFet132</idno></publicationStmt>
       
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <idno facs="https://gallica.bnf.fr/ark:/12148/btv1b10092285f" corresp="https://gallica.bnf.fr/ark:/12148/btv1b10092285f">BnF Éthiopien 132</idno>
@@ -57,13 +57,12 @@
                      <textLang mainLang="gez"/>
                   
                      <msItem xml:id="ms_i2.1">
-                        <title type="complete" ref="https://betamasaheft.eu/LIT4050ZenaBul#Introduction">Vita of Saint Bula surnamed ʾAbib:
-        Introduction</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT4050ZenaBul#Introduction"/>
                         <textLang mainLang="gez"/>
                      </msItem>
                   
                      <msItem xml:id="ms_i2.2">
-                        <title type="complete" ref="https://betamasaheft.eu/LIT4050ZenaBul#MainPart">Vita of Saint Bula surnamed ʾAbib: Main Part</title>
+                        <title type="complete" ref="https://betamasaheft.eu/LIT4050ZenaBul#MainPart"/>
                         <textLang mainLang="gez"/>
                         <incipit xml:lang="gez">
                       ወኮነ፡ በመዋዕለ፡ መክስምያኖስ፡ ንጉሠ፡ ሮም፡ ስደተ፡ ለአብያተ፡ ክርስቲያናት፤
@@ -101,8 +100,7 @@
                   </msItem>
               
                   <msItem xml:id="ms_i5">
-                     <title type="complete" ref="https://betamasaheft.eu/LIT4051Homily">Dǝrsān za-bǝṣuʿ ʾabbā Minās ʾeṗis qoṗos za-ʾAkʷsum baʾǝnta bǝṣuʿ
-        wa-qǝddus ʾabbā Yoḥanni</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT4051Homily"/>
                      <textLang mainLang="gez"/>
                      <incipit xml:lang="gez">በስመ፡ <gap reason="omitted" extent="unknown" resp="PRS10747Zotenbe"/>
                   ድርሳን፡ <choice>
@@ -146,7 +144,7 @@
                         <item xml:id="e1">
                            <locus target="#14v"/> 
                            
-                           <desc>The owner's name, <persName ref="https://betamasaheft.eu/PRS11333GabraK">Gabra Krǝstos</persName>, is mentioned on <locus target="#14v"/>.</desc>
+                           <desc>The owner's name, <persName ref="https://betamasaheft.eu/PRS11333GabraK"/>, is mentioned on <locus target="#14v"/>.</desc>
                            <q xml:lang="gez"/>
                         </item>
                      </list>
@@ -245,7 +243,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords>
@@ -260,7 +258,7 @@
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11333GabraK">Gabra Krǝstos</t:persName>
+                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS11333GabraK"/>
                </t:person>
             </t:listPerson>
          </t:particDesc>

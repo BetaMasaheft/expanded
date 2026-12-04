@@ -1,7 +1,7 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="work" xml:id="corpus14"><teiHeader>
       <fileDesc>
         
-        <titleStmt><title type="full">Archives of Atkanā Giyorgis parish (Begamdēr)</title>
+        <titleStmt>
           <title>Archives of Atkanā Giyorgis parish (Begamdēr)</title>
           <principal>
             <persName>
@@ -38,7 +38,7 @@
             <postCode>45071 Orléans</postCode>
             <name n="F">France</name>
           </address>
-        <date type="expanded">26.11.2026 at 19:45:13</date><date type="lastModified">19.7.2017</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/corpus14/main</idno><idno type="URI">https://betamasaheft.eu/corpus14</idno><idno type="filename">corpus14.xml</idno><idno type="ID">corpus14</idno></publicationStmt>
+        <date type="expanded">4.12.2026 at 12:20:13</date><date type="lastModified">19.7.2017</date><idno type="collection">works</idno><idno type="url">https://betamasaheft.eu/works/corpus14/main</idno><idno type="URI">https://betamasaheft.eu/corpus14</idno><idno type="filename">corpus14.xml</idno><idno type="ID">corpus14</idno></publicationStmt>
         <sourceDesc>          
           <p>Two Amharic mss from Atkanā Giyorgis</p>
         </sourceDesc>
@@ -104,7 +104,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <revisionDesc>
         <change when="2017-07-19" who="#AW"><!--{let $resp := $node/@who return $expand:editorslist//t:item[@xml:id = string($resp)]/text()}: -->Création du fichier xml</change>
       </revisionDesc>

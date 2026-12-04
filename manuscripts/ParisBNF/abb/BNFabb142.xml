@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFabb142"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien d'Abbadie 142</title>
+         <titleStmt>
             <title>Prayer of Our Lady Mary on Mount Golgotha, Prayer against colic</title>
             <editor role="cataloguer" key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="ca-DN">Denis Nosnitsin</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -17,11 +17,11 @@
                </licence>
             </availability>
 
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">12.9.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb142/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb142</idno><idno type="filename">BNFabb142.xml</idno><idno type="ID">BNFabb142</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">12.9.2021</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFabb142/main</idno><idno type="URI">https://betamasaheft.eu/BNFabb142</idno><idno type="filename">BNFabb142.xml</idno><idno type="ID">BNFabb142</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
               <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <collection>d'Abbadie</collection>
@@ -33,14 +33,14 @@
 
                   <msItem xml:id="ms_i1">
                     <locus from="1r"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT2246salotz">Ṣalot za-ʾǝgzǝʾtǝna Māryām ba-Dabra Golgotā</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT2246salotz"/>
                      <textLang mainLang="gez"/>
                      <note>Used <bibl><ptr target="bm:Basset1895Prieres"/></bibl></note>
                       </msItem>
 
                            <msItem xml:id="ms_i2">
                            <locus from="41r"/>
-                           <title type="complete" cert="medium" ref="https://betamasaheft.eu/LIT4604Salot">Ṣalot baʾǝnta ḥǝmāma qʷǝrṣat</title>
+                           <title type="complete" cert="medium" ref="https://betamasaheft.eu/LIT4604Salot"/>
                              <textLang mainLang="gez"/>
                              <incipit xml:lang="gez">ኪስ፡ ስርንኪ፡ ኪስርንኪስ፡ ስርዋጽ፡ አርዋጽ፡
                              </incipit>
@@ -98,12 +98,12 @@
                <history>
                   <origin>
                      <origDate notBefore="1800" notAfter="1848">The first half of the 19th century.</origDate>
-                     One of the owners was <persName role="owner" ref="https://betamasaheft.eu/PRS13891KenfaMikael">Kǝnfa Mikāʾel Kešu</persName>.</origin>
-                    <provenance>The manuscript was possibly in possession of <persName cert="medium" ref="https://betamasaheft.eu/PRS13441WaldaYohannes">Walda Yoḥannǝs</persName> before it was
+                     One of the owners was <persName role="owner" ref="https://betamasaheft.eu/PRS13891KenfaMikael"/>.</origin>
+                    <provenance>The manuscript was possibly in possession of <persName cert="medium" ref="https://betamasaheft.eu/PRS13441WaldaYohannes"/> before it was
                       acquired by <persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d'Abbadie</persName>
                       sometime between <date>1840</date> and <date>1848</date>.
                     </provenance>
-                    <acquisition>The manuscript entered <placeName ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</placeName> in
+                    <acquisition>The manuscript entered <placeName ref="https://betamasaheft.eu/INS0303BNF"/> in
                       <date>1902</date>.
                 </acquisition>
                </history>
@@ -202,18 +202,18 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:particDesc>
             <t:listPerson>
                <t:person>
-                  <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                  <t:persName role="bequeather" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                </t:person>
                <t:person>
-                <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi">Antoine d’Abbadie [d’Arrast]</t:persName>
+                <t:persName role="owner" ref="https://betamasaheft.eu/PRS1071dAbbadi"/>
                </t:person>
                <t:person>
-                <t:persName role="owner" ref="https://betamasaheft.eu/PRS13891KenfaMikael">Kǝnfa Mikāʾel Kešu</t:persName>
+                <t:persName role="owner" ref="https://betamasaheft.eu/PRS13891KenfaMikael"/>
                </t:person>
             </t:listPerson>
          </t:particDesc>

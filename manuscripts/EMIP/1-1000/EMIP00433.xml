@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="EMIP00433"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Portland, Ethiopic Manuscript Imaging Project, Kaleab Addis Project 33</title>
+         <titleStmt>
             <title xml:id="t1">Kaleab Addis Project 33</title>
             <editor key="ABe" corresp="https://betamasaheft.eu/team.html#ABe" xml:id="ABe">Ashlee Benson</editor>
             <editor key="JS" corresp="https://betamasaheft.eu/team.html#JS" xml:id="JS">Jonah Sandford</editor>
@@ -20,7 +20,7 @@
                                                 Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 17:46:14</date><date type="lastModified">2.12.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00433/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00433</idno><idno type="filename">EMIP00433.xml</idno><idno type="ID">EMIP00433</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 10:59:20</date><date type="lastModified">2.12.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/EMIP00433/main</idno><idno type="URI">https://betamasaheft.eu/EMIP00433</idno><idno type="filename">EMIP00433.xml</idno><idno type="ID">EMIP00433</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
@@ -30,7 +30,7 @@
                </msIdentifier>
                <msContents>
                   <summary>Missal, መጽሐፈ፡ ቅዳሴ፡</summary>
-                  <msItem xml:id="ms_i1"><locus from="3v" to="57r" facs="004"/><title type="complete" ref="https://betamasaheft.eu/LIT1960Mashaf">Maṣḥafa qǝddāse</title>
+                  <msItem xml:id="ms_i1"><locus from="3v" to="57r" facs="004"/><title type="complete" ref="https://betamasaheft.eu/LIT1960Mashaf"/>
                   <textLang mainLang="gez">Gǝ‘ǝz</textLang>
                   </msItem>
                </msContents>
@@ -75,8 +75,8 @@
                   </handNote>
                   </handDesc>
                   <decoDesc>
-                    <decoNote type="miniature" xml:id="d1"><locus target="#2r" facs="002"/><desc> Crude drawing of an <ref type="authFile" corresp="https://betamasaheft.eu/AT1082Angel">Angel</ref> with <term key="sword" ana="#sword"/> and <term key="scabbard" ana="#scabbard"/></desc></decoNote>
-                    <decoNote type="miniature" xml:id="d2"><locus target="#2v" facs="003"/><desc> Crude drawing of <ref type="authFile" corresp="https://betamasaheft.eu/AT1082Angel">Angel</ref> s</desc></decoNote>
+                    <decoNote type="miniature" xml:id="d1"><locus target="#2r" facs="002"/><desc> Crude drawing of an <ref type="authFile" corresp="https://betamasaheft.eu/AT1082Angel"/> with <term key="sword" ana="#sword"/> and <term key="scabbard" ana="#scabbard"/></desc></decoNote>
+                    <decoNote type="miniature" xml:id="d2"><locus target="#2v" facs="003"/><desc> Crude drawing of <ref type="authFile" corresp="https://betamasaheft.eu/AT1082Angel"/> s</desc></decoNote>
                     <decoNote type="frame" xml:id="d3">
                     Decorative designs:
                     <locus target="#27r #36r #37v #41v #44v #57r" facs="027 036 038 042 045 057"/> (multiple full stops)
@@ -87,7 +87,7 @@
                     <item xml:id="a1">
                     <locus target="#1r #1v" facs="001 002"/>
                     <desc type="GuestText">
-                    Readings from the <title type="complete" ref="https://betamasaheft.eu/LIT1882MarkGo">Gospel of Mark (Collection)</title> and <title type="complete" ref="https://betamasaheft.eu/LIT1812GospelLuke">Wangel za-Luqās</title> regarding the Last Supper, probably from <title type="complete" ref="https://betamasaheft.eu/LIT1544Gebrah">Gǝbra Ḥǝmāmāt</title>
+                    Readings from the <title type="complete" ref="https://betamasaheft.eu/LIT1882MarkGo"/> and <title type="complete" ref="https://betamasaheft.eu/LIT1812GospelLuke"/> regarding the Last Supper, probably from <title type="complete" ref="https://betamasaheft.eu/LIT1544Gebrah"/>
                     </desc>
                     </item>
                     <item xml:id="a2">
@@ -99,7 +99,7 @@
                     <item xml:id="a3">
                     <locus target="#1v #2r" facs="002"/>
                     <desc type="GuestText">
-                    Excerpt from the <title type="complete" ref="https://betamasaheft.eu/LIT1960Mashaf">Maṣḥafa qǝddāse</title>, written in a crude hand
+                    Excerpt from the <title type="complete" ref="https://betamasaheft.eu/LIT1960Mashaf"/>, written in a crude hand
                     </desc>
                     </item>
                     <item xml:id="a4">
@@ -193,7 +193,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
       <calendarDesc>

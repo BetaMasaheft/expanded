@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BDLbruce75"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Oxford, Bodleian Library, Bodleian Bruce 75</title>
+         <titleStmt>
             <title>Jeremiah, Ezekiel, Ezra, Esther</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor key="AB" role="generalEditor" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,11 +14,11 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is
                   licensed under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:52:20</date><date type="lastModified">5.2.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BDLbruce75/main</idno><idno type="URI">https://betamasaheft.eu/BDLbruce75</idno><idno type="filename">BDLbruce75.xml</idno><idno type="ID">BDLbruce75</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:43</date><date type="lastModified">5.2.2020</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BDLbruce75/main</idno><idno type="URI">https://betamasaheft.eu/BDLbruce75</idno><idno type="filename">BDLbruce75.xml</idno><idno type="ID">BDLbruce75</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
                   <msIdentifier>
-                     <repository ref="https://betamasaheft.eu/INS0312BDL">Bodleian Library</repository>
+                     <repository ref="https://betamasaheft.eu/INS0312BDL"/>
                      <collection>Codices aethiopici</collection>
                      <collection>Bruce</collection>
                      <idno>Bodleian Bruce 75</idno>
@@ -145,7 +145,7 @@
                      <additions>
                         <list>
                            <item xml:id="e1">
-                              <desc type="StampExlibris">Ex libris of <persName ref="https://betamasaheft.eu/PRS2916Bruce">James Bruce</persName> glued on the inner front board, containing
+                              <desc type="StampExlibris">Ex libris of <persName ref="https://betamasaheft.eu/PRS2916Bruce"/> glued on the inner front board, containing
                                  shelfmarks of the manuscript: 75. Aeth. Cat. 1.
                                  Bruce of Kinnaird Nº 1</desc>
                            </item>
@@ -309,7 +309,7 @@
                      <msItem xml:id="p1_i4">
                         <locus from="88ra" to="93vc" corresp="#fol1"/>
                         <locus from="89ra" to="94vc" corresp="#fol2"/>
-                        <title type="complete" xml:lang="gez" ref="https://betamasaheft.eu/LIT1362Esther">Book of Esther</title>
+                        <title type="complete" xml:lang="gez" ref="https://betamasaheft.eu/LIT1362Esther"/>
                         <textLang mainLang="gez"/> 
                         <note>There is no title.</note>
                         <note>The text agrees with the Greek text and contains the same apocryphal additions.</note>
@@ -374,12 +374,12 @@
                   <history>
                      <origin>
                         <origPlace>
-                           <placeName ref="https://betamasaheft.eu/LOC3010Ethiop">Ethiopia</placeName>
+                           <placeName ref="https://betamasaheft.eu/LOC3010Ethiop"/>
                         </origPlace>
                         <origDate notAfter="1771"/>
                      </origin>
                      <provenance>
-                        <ref target="#p1"/> was copied for <persName ref="https://betamasaheft.eu/PRS2916Bruce">James Bruce</persName>.</provenance>
+                        <ref target="#p1"/> was copied for <persName ref="https://betamasaheft.eu/PRS2916Bruce"/>.</provenance>
                   </history>
                </msPart>
                
@@ -494,13 +494,13 @@
                   <history>
                      <origin>
                         <origPlace>
-                           <placeName ref="https://betamasaheft.eu/LOC3010Ethiop">Ethiopia</placeName>
+                           <placeName ref="https://betamasaheft.eu/LOC3010Ethiop"/>
                         </origPlace>
                         <origDate notAfter="1771"/>
                      </origin>
                      <provenance>
                         <ref target="#p2"/> is older than the rest of the manuscript and was
-                        bought by <persName ref="https://betamasaheft.eu/PRS2916Bruce">James Bruce</persName>. </provenance>
+                        bought by <persName ref="https://betamasaheft.eu/PRS2916Bruce"/>. </provenance>
                   </history>
                </msPart>
                
@@ -569,7 +569,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:textClass>
             <t:keywords scheme="#ethioauthlist">

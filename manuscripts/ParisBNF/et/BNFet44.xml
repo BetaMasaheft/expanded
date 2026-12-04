@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BNFet44"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Paris, Bibliothèque nationale de France, BnF Éthiopien 44</title>
+         <titleStmt>
             <title>Excerpt of the Anaphora of Jesus Christ, New Testament Excerpts, Catholic Epistles</title>
             <editor key="DR" corresp="https://betamasaheft.eu/team.html#DR" xml:id="DR">Dorothea Reule</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -14,12 +14,12 @@
                <licence target="http://creativecommons.org/licenses/by-sa/4.0/"> This file is licensed
             under the Creative Commons Attribution-ShareAlike 4.0. </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 18:53:43</date><date type="lastModified">3.2.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet44/main</idno><idno type="URI">https://betamasaheft.eu/BNFet44</idno><idno type="filename">BNFet44.xml</idno><idno type="ID">BNFet44</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:42:42</date><date type="lastModified">3.2.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BNFet44/main</idno><idno type="URI">https://betamasaheft.eu/BNFet44</idno><idno type="filename">BNFet44.xml</idno><idno type="ID">BNFet44</idno></publicationStmt>
       
          <sourceDesc>
             <msDesc xml:id="ms">
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</repository>
+                  <repository ref="https://betamasaheft.eu/INS0303BNF"/>
                   <collection>Manuscrits orientaux</collection>
                   <collection>Fonds éthiopien</collection>
                   <idno facs="https://gallica.bnf.fr/ark:/12148/btv1b10099814s" corresp="https://gallica.bnf.fr/ark:/12148/btv1b10099814s">BnF Éthiopien 44</idno>   
@@ -80,11 +80,11 @@
               
                   <msItem xml:id="ms_i7">
                      <locus from="10r"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT3506CatholicEpis">Catholic Epistles</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT3506CatholicEpis"/>
                      <textLang mainLang="gez"/>
                      <note>There are no chapter divisions.</note>
                      <note>The text of this manuscript follows sometimes that of
-                <ref type="mss" corresp="https://betamasaheft.eu/BNFet41">Paris, Bibliothèque nationale de France, BnF Éthiopien 41</ref> or that of <ref type="mss" corresp="https://betamasaheft.eu/BNFet42">Paris, Bibliothèque nationale de France, BnF Éthiopien 42</ref>.</note>
+                <ref type="mss" corresp="https://betamasaheft.eu/BNFet41"/> or that of <ref type="mss" corresp="https://betamasaheft.eu/BNFet42"/>.</note>
               
                      <msItem xml:id="ms_i7.1">
                         <locus from="10r"/>
@@ -175,7 +175,7 @@
                         <item xml:id="a1">
                            <locus target="#65v" cert="low"/> 
                            <desc type="OwnershipNote">A note at the end of the manuscript states the name of the owner,  
-                    <persName ref="https://betamasaheft.eu/PRS10998Daneel">Dānǝʾel (Daniel)</persName>.</desc>
+                    <persName ref="https://betamasaheft.eu/PRS10998Daneel"/>.</desc>
                            <q xml:lang="gez"/>
                         </item>
                      </list>
@@ -186,9 +186,9 @@
                   <origin>
                      <origDate notBefore="1500" notAfter="1599" evidence="lettering"/>
                   </origin>
-                  <provenance>Belonged to <persName ref="https://betamasaheft.eu/PRS8700Seguier">Pierre Séguier</persName>, after whose death it was kept at the library of 
-              <placeName ref="https://betamasaheft.eu/INS0305SGP">Abbaye de Saint-Germain-des-Prés</placeName> and came to the 
-              <placeName ref="https://betamasaheft.eu/INS0303BNF">Bibliothèque nationale de France</placeName> during the French Revolution <date notBefore="1790" notAfter="1795"/>
+                  <provenance>Belonged to <persName ref="https://betamasaheft.eu/PRS8700Seguier"/>, after whose death it was kept at the library of 
+              <placeName ref="https://betamasaheft.eu/INS0305SGP"/> and came to the 
+              <placeName ref="https://betamasaheft.eu/INS0303BNF"/> during the French Revolution <date notBefore="1790" notAfter="1795"/>
                   </provenance>
                </history>
                <additional>
@@ -270,12 +270,12 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:particDesc>
             <t:listPerson>
                <t:person> 
-                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS10998Daneel">Dānǝʾel (Daniel)</t:persName>
+                  <t:persName role="owner" ref="https://betamasaheft.eu/PRS10998Daneel"/>
                </t:person>
             </t:listPerson>
          </t:particDesc>

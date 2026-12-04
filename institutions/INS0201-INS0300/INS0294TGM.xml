@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="ins" xml:lang="en" xml:id="INS0294TGM"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">ʾĀmbā Tahulā Mikāʾel</title>
+         <titleStmt>
             <title>ʾĀmbā Tahulā Mikāʾel</title>
             <editor key="DN" corresp="https://betamasaheft.eu/team.html#DN" xml:id="DN">Denis Nosnitsin</editor>
             <editor role="generalEditor" key="AB" corresp="https://betamasaheft.eu/team.html#AB" xml:id="ge-AB">Alessandro Bausi</editor>
@@ -17,7 +17,7 @@
                                     Attribution-ShareAlike 4.0. </p>
                </licence>
             </availability>
-         <date type="expanded">26.11.2026 at 19:37:49</date><date type="lastModified">20.3.2019</date><idno type="collection">institutions</idno><idno type="url">https://betamasaheft.eu/institutions/INS0294TGM/main</idno><idno type="URI">https://betamasaheft.eu/INS0294TGM</idno><idno type="filename">INS0294TGM.xml</idno><idno type="ID">INS0294TGM</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 12:14:23</date><date type="lastModified">20.3.2019</date><idno type="collection">institutions</idno><idno type="url">https://betamasaheft.eu/institutions/INS0294TGM/main</idno><idno type="URI">https://betamasaheft.eu/INS0294TGM</idno><idno type="filename">INS0294TGM.xml</idno><idno type="ID">INS0294TGM</idno></publicationStmt>
          <sourceDesc>
             <p>A TEI file created from Ethio-SPaRe data</p>
          </sourceDesc>
@@ -81,7 +81,7 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:langUsage><t:language ident="en">English</t:language><t:language ident="gez">Gǝʿǝz</t:language></t:langUsage>
       <calendarDesc>
@@ -113,12 +113,12 @@
                <t:placeName xml:id="n2" xml:lang="gez">ኪዳነ፡ ምሕረት፡ አምበሰት፡ </t:placeName>
                <t:placeName corresp="#n2" xml:lang="gez" type="normalized">ʾĀmbā Tahulā Dabra Gannat Mikāʾel</t:placeName>
                
-               <t:country ref="https://betamasaheft.eu/LOC3010Ethiop">Ethiopia</t:country>
-               <t:region notBefore="1991" type="RegionalState" ref="https://betamasaheft.eu/LOC5932Tegray">Bǝḥerāwi Kǝllǝlāwi Mangǝśti Tǝgrāy</t:region>
+               <t:country ref="https://betamasaheft.eu/LOC3010Ethiop"/>
+               <t:region notBefore="1991" type="RegionalState" ref="https://betamasaheft.eu/LOC5932Tegray"/>
                
-               <t:settlement type="warada" from="2014-02-05" to="2014-02-05" ref="https://betamasaheft.eu/LOC3640GuloMa">Gulo Maḵadā</t:settlement>
-               <t:settlement type="tabiya" from="2014-02-05" to="2014-02-05" ref="https://betamasaheft.eu/LOC7233RegbayMadabay">Rǝgbāy Madabāy</t:settlement>
-               <t:settlement type="qushat" from="2014-02-05" to="2014-02-05" ref="https://betamasaheft.eu/LOC7234AmbaTahula">ʾĀmbā Tahulā</t:settlement>
+               <t:settlement type="warada" from="2014-02-05" to="2014-02-05" ref="https://betamasaheft.eu/LOC3640GuloMa"/>
+               <t:settlement type="tabiya" from="2014-02-05" to="2014-02-05" ref="https://betamasaheft.eu/LOC7233RegbayMadabay"/>
+               <t:settlement type="qushat" from="2014-02-05" to="2014-02-05" ref="https://betamasaheft.eu/LOC7234AmbaTahula"/>
                
 
                <t:location>
@@ -141,7 +141,7 @@ At the foot of the mountain, there are collapsed structures of a rock-hewn churc
       
                   <t:ab type="tabot">
                      <t:measure quantity="4"/>Tābots of <t:persName type="tabot" ref="https://betamasaheft.eu/PRS7049Michael">Michael</t:persName>, <t:persName type="tabot" ref="https://betamasaheft.eu/PRS4377Gabriel">Gabriel</t:persName>, <t:persName type="tabot" ref="https://betamasaheft.eu/PRS6819Mary">Mary</t:persName>, 
-                     <t:persName type="tabot" ref="https://betamasaheft.eu/PRS9162TaklaHa">Takla Hāymānot</t:persName>.</t:ab>
+                     <t:persName type="tabot" ref="https://betamasaheft.eu/PRS9162TaklaHa"/>.</t:ab>
                </t:note>
             </t:place>
          </t:listPlace>

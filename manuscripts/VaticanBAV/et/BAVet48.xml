@@ -1,6 +1,6 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0" type="mss" xml:lang="en" xml:id="BAVet48"><teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
-         <titleStmt><title type="full">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 48</title>
+         <titleStmt>
             <title>
                Magical prayer on the names of Jesus Christ, Tǝmhǝrta ḫǝbuʾāt, Gadla Sǝbǝstǝyānos, Nǝgǝranni sǝmaka
             </title>
@@ -19,12 +19,12 @@
                </licence>
             </availability>
             <date>2017-01-24T12:33:37.552+02:00</date>
-         <date type="expanded">26.11.2026 at 19:16:28</date><date type="lastModified">24.1.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet48/main</idno><idno type="URI">https://betamasaheft.eu/BAVet48</idno><idno type="filename">BAVet48.xml</idno><idno type="ID">BAVet48</idno></publicationStmt>
+         <date type="expanded">4.12.2026 at 11:59:26</date><date type="lastModified">24.1.2017</date><idno type="collection">manuscripts</idno><idno type="url">https://betamasaheft.eu/manuscripts/BAVet48/main</idno><idno type="URI">https://betamasaheft.eu/BAVet48</idno><idno type="filename">BAVet48.xml</idno><idno type="ID">BAVet48</idno></publicationStmt>
          <sourceDesc>
             <msDesc xml:id="ms">
           
                <msIdentifier>
-                  <repository ref="https://betamasaheft.eu/INS0003BAV">Biblioteca Apostolica Vaticana</repository>
+                  <repository ref="https://betamasaheft.eu/INS0003BAV"/>
                   <collection>Aethiopici</collection>
                   <idno facs="https://digi.vatlib.it/iiif/MSS_Vat.et.48/manifest.json" corresp="https://digi.vatlib.it/iiif/MSS_Vat.et.48/manifest.json">Aeth. 48</idno>
                </msIdentifier>
@@ -33,7 +33,7 @@
             
                   <msItem xml:id="ms_i1">
                      <locus from="1r" to="1v" facs="0003"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT4324Asmatihu">ʾAsmātihu la-ʾǝgziʾǝna za-wahabo la-Ṗeṭros</title> 
+                     <title type="complete" ref="https://betamasaheft.eu/LIT4324Asmatihu"/> 
                      <quote xml:lang="gez">
                         አስማቲሁ፡ <choice>
                            <sic>ለእግሂእነ፡</sic>
@@ -63,7 +63,7 @@
                   
                   <msItem xml:id="ms_i3">
                      <locus from="20v" to="58v" facs="0024"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT1499GadlaS">Gadla Sǝbǝstyānos</title>
+                     <title type="complete" ref="https://betamasaheft.eu/LIT1499GadlaS"/>
                      <listBibl type="text">
                         <bibl>
                            <ptr target="bm:ContiRossini1927Inediti"/>
@@ -74,7 +74,7 @@
                   
                   <msItem xml:id="ms_i4">
                      <locus from="58v" to="66v" facs="0062"/>
-                     <title type="complete" ref="https://betamasaheft.eu/LIT3138Negeranni">Nǝgǝranni sǝmaka</title> 
+                     <title type="complete" ref="https://betamasaheft.eu/LIT3138Negeranni"/> 
                      <note>
                         The name of <persName role="scribe" cert="unknown" ref="https://betamasaheft.eu/PRS11409TersitaW">Tǝrsita Wald</persName>, possibly the scribe of the manuscript, is added to that of 
                         <persName role="owner" cert="high" ref="https://betamasaheft.eu/PRS11379GabraHer">Gabra Ḫer</persName>. 
@@ -156,7 +156,7 @@
                         <date notBefore="1500" to="1699">16th-17th century</date>
                         <seg type="ink">Black, red</seg>
                         <desc>
-                           Written in the same hand as <ref type="hand" corresp="https://betamasaheft.eu/BAVet48#h1">Vatican City, Biblioteca Apostolica Vaticana, Aeth. 48: No item:  h1</ref>.
+                           Written in the same hand as <ref type="hand" corresp="https://betamasaheft.eu/BAVet48#h1"/>.
                         </desc>
                         <seg type="rubrication">
                            Titles, initial lines on the incipit pages of the texts, name of the saint in <ref target="#ms_i3"/>.
@@ -168,8 +168,8 @@
                         <item xml:id="e1">
                            <locus target="#Ir" facs="0002"/>
                            <desc>The title of the book <q xml:lang="it">Oratione del P<supplied reason="explanation">ate</supplied>r 
-                              n<supplied reason="explanation">oste</supplied>r Aue Maria Credo et altri</q> was written by <persName ref="https://betamasaheft.eu/PRS11238Contelori">Felice Contelori</persName>. 
-                              The title <q xml:lang="la">Martyrium S. Sebastiani incipit fol. 20</q>was written by <persName ref="https://betamasaheft.eu/PRS10036Wansleb">Johann-Michael Wansleben</persName>.
+                              n<supplied reason="explanation">oste</supplied>r Aue Maria Credo et altri</q> was written by <persName ref="https://betamasaheft.eu/PRS11238Contelori"/>. 
+                              The title <q xml:lang="la">Martyrium S. Sebastiani incipit fol. 20</q>was written by <persName ref="https://betamasaheft.eu/PRS10036Wansleb"/>.
                            </desc>
                         </item>
                      </list>
@@ -279,16 +279,16 @@
      </prefixDef>
      <prefixDef ident="foaf" matchPattern="([a-zA-Z0-9]+)" replacementPattern="http://xmlns.com/foaf/0.1/$1">
      </prefixDef>
-</listPrefixDef><p xmlns:xi="http://www.w3.org/2001/XInclude">Canonical taxonomy unavailable.</p><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
+</listPrefixDef><refsDecl><citeStructure delim="." match="//div[@type='edition']" unit="edition" use="@xml:id"/></refsDecl></encodingDesc>
       <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
          <t:particDesc>
             <t:listPerson>
                <t:person role="donor"/>
                <t:person>
-                  <t:persName role="owner" cert="high" ref="https://betamasaheft.eu/PRS11379GabraHer">Gabra Ḫer</t:persName>
+                  <t:persName role="owner" cert="high" ref="https://betamasaheft.eu/PRS11379GabraHer"/>
                </t:person>
                <t:person>
-                  <t:persName role="scribe" cert="unknown" ref="https://betamasaheft.eu/PRS11409TersitaW">Tǝrsita Wald</t:persName>
+                  <t:persName role="scribe" cert="unknown" ref="https://betamasaheft.eu/PRS11409TersitaW"/>
                </t:person>
                <t:person role="other"/>
             </t:listPerson>
