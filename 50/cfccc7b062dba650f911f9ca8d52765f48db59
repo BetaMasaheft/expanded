@@ -1,0 +1,21 @@
+test/06-check-retired-ids.bats
+  s_6e00cd0a4b2b67::t_3afa48528a6f25 140-151
+scripts/ci/check-retired-ids.sh
+  s_6e00cd0a4b2b67::t_58c4dbcfe760e5 112,114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "50cfccc7b062dba650f911f9ca8d52765f48db59",
+  "prompts": {},
+  "sessions": {
+    "s_6e00cd0a4b2b67": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2aaeb4bb-5642-4a88-bc1e-9fdabebc523f",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
