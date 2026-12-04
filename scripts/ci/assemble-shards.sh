@@ -6,8 +6,10 @@
 #     then overlay export/new/ without --delete (P3c) so BetMasData twins
 #     update while expanded-only WIP stubs survive.
 #   - Dedicated `{corpus}/new` shards merge the same way (no --delete).
-#   - After overlay, drop overdue stubs whose basename already exists outside
-#     `new/` under the same corpus (promoted / landed).
+#   - After all shards merge, sweep `{corpus}/new` for every touched corpus
+#     and drop overdue stubs whose basename already exists outside `new/`
+#     under the same corpus (promoted / landed), even if `{corpus}/new` was
+#     not itself a shard in the manifest.
 # A shard directory the image no longer lists is removed by
 # prune-absent-shards.sh on a full run, not here.
 # Validates every shard first so a later failure cannot leave a half-merged tree.
@@ -65,20 +67,25 @@ if [ ! -f "${manifest}" ]; then
   exit 1
 fi
 
-# Merge export/new → dest/new without --delete, then drop overdue stubs.
-# $1 = source new/ dir, $2 = dest new/ dir, $3 = corpus root under repo
-# (parent of new/), used to detect landed basenames outside new/.
-merge_reservation_new() {
-  local src_new=$1
-  local dest_new=$2
-  local corpus_root=$3
-  local f base landed_tmp
-
-  mkdir -p "${dest_new}"
-  rsync -a "${src_new}/" "${dest_new}/"
-  echo "merged reservation ${dest_new#"${repo_root}"/} (no --delete)" >&2
+# Drop overdue reservation stubs under $1 whose basename already exists outside
+# new/ under corpus root $2. Safe when $1 or $2 does not exist.
+drop_overdue_new_stubs() {
+  local dest_new=$1
+  local corpus_root=$2
+  local f base landed_tmp has_stub
 
   if [ ! -d "${dest_new}" ] || [ ! -d "${corpus_root}" ]; then
+    return 0
+  fi
+
+  has_stub=0
+  for f in "${dest_new}"/*.xml; do
+    if [ -f "${f}" ]; then
+      has_stub=1
+      break
+    fi
+  done
+  if [ "${has_stub}" -eq 0 ]; then
     return 0
   fi
 
@@ -99,6 +106,18 @@ merge_reservation_new() {
     fi
   done
   rm -f "${landed_tmp}"
+}
+
+# Merge export/new → dest/new without --delete. Overdue stubs are dropped once
+# per touched corpus after all shards merge.
+# $1 = source new/ dir, $2 = dest new/ dir
+merge_reservation_new() {
+  local src_new=$1
+  local dest_new=$2
+
+  mkdir -p "${dest_new}"
+  rsync -a "${src_new}/" "${dest_new}/"
+  echo "merged reservation ${dest_new#"${repo_root}"/} (no --delete)" >&2
 }
 
 shard_lines=0
@@ -142,6 +161,8 @@ if [ "${present}" -eq 0 ]; then
   exit 1
 fi
 
+touched_corpora_tmp=$(mktemp)
+
 while IFS= read -r rel || [ -n "${rel}" ]; do
   [ -z "${rel}" ] && continue
   rel="${rel#./}"
@@ -154,12 +175,12 @@ while IFS= read -r rel || [ -n "${rel}" ]; do
     continue
   fi
   dest="${repo_root}/${rel}"
+  printf '%s\n' "${rel%%/*}" >> "${touched_corpora_tmp}"
 
   case "${rel}" in
     */new)
       # Dedicated reservation shard (P3a/c).
-      corpus_root="${repo_root}/${rel%/new}"
-      merge_reservation_new "${src}" "${dest}" "${corpus_root}"
+      merge_reservation_new "${src}" "${dest}"
       echo "merged ${rel} (${count} xml)"
       continue
       ;;
@@ -184,10 +205,16 @@ while IFS= read -r rel || [ -n "${rel}" ]; do
   fi
   rsync "${rsync_args[@]}" "${src}/" "${dest}/"
   if [ -d "${src}/new" ]; then
-    merge_reservation_new "${src}/new" "${dest}/new" "${dest}"
+    merge_reservation_new "${src}/new" "${dest}/new"
   fi
   echo "merged ${rel} (${count} xml)"
 done < "${manifest}"
+
+while IFS= read -r corpus; do
+  [ -z "${corpus}" ] && continue
+  drop_overdue_new_stubs "${repo_root}/${corpus}/new" "${repo_root}/${corpus}"
+done < <(sort -u "${touched_corpora_tmp}")
+rm -f "${touched_corpora_tmp}"
 
 find "${repo_root}" -name '__contents__.xml' -delete 2>/dev/null || true
 find "${repo_root}" -name '.shard-manifest' -delete 2>/dev/null || true

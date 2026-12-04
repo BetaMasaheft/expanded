@@ -225,3 +225,47 @@ setup() {
   [ -f "${REPO}/works/1-1000/fresh.xml" ]
   [[ "$output" == *"defer reservation"* ]] || [[ "$stderr" == *"defer reservation"* ]]
 }
+
+@test "L1 shard merge drops overdue stub in corpus/new without a new shard" {
+  REPO="${BATS_TEST_TMPDIR}/repo-l1-overdue"
+  mkdir -p "${REPO}/manuscripts/new" "${REPO}/manuscripts/VaticanBAV/et"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="BAVet221"/>' \
+    > "${REPO}/manuscripts/new/BAVet221.xml"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="WIPonly"/>' \
+    > "${REPO}/manuscripts/new/WIPonly.xml"
+  shards="${BATS_TEST_TMPDIR}/shards-l1-overdue"
+  mkdir -p "${shards}/manuscripts/VaticanBAV/et"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="BAVet221"/>' \
+    > "${shards}/manuscripts/VaticanBAV/et/BAVet221.xml"
+  printf '%s\n' 'manuscripts/VaticanBAV' > "${BATS_TEST_TMPDIR}/l1-overdue.txt"
+  run bash "$SCRIPT" \
+    --manifest "${BATS_TEST_TMPDIR}/l1-overdue.txt" \
+    --shards-in "$shards" \
+    --repo-root "$REPO"
+  [ "$status" -eq 0 ]
+  [ ! -f "${REPO}/manuscripts/new/BAVet221.xml" ]
+  [ -f "${REPO}/manuscripts/new/WIPonly.xml" ]
+  [ -f "${REPO}/manuscripts/VaticanBAV/et/BAVet221.xml" ]
+}
+
+@test "post-merge sweep drops overdue stub even when new shard precedes L1 shard" {
+  REPO="${BATS_TEST_TMPDIR}/repo-order-overdue"
+  mkdir -p "${REPO}/manuscripts/new" "${REPO}/manuscripts/VaticanBAV/et"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="BAVet221"/>' \
+    > "${REPO}/manuscripts/new/BAVet221.xml"
+  shards="${BATS_TEST_TMPDIR}/shards-order-overdue"
+  mkdir -p "${shards}/manuscripts/new" "${shards}/manuscripts/VaticanBAV/et"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="FRESH"/>' \
+    > "${shards}/manuscripts/new/FRESH.xml"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="BAVet221"/>' \
+    > "${shards}/manuscripts/VaticanBAV/et/BAVet221.xml"
+  printf '%s\n%s\n' 'manuscripts/new' 'manuscripts/VaticanBAV' > "${BATS_TEST_TMPDIR}/order-overdue.txt"
+  run bash "$SCRIPT" \
+    --manifest "${BATS_TEST_TMPDIR}/order-overdue.txt" \
+    --shards-in "$shards" \
+    --repo-root "$REPO"
+  [ "$status" -eq 0 ]
+  [ ! -f "${REPO}/manuscripts/new/BAVet221.xml" ]
+  [ -f "${REPO}/manuscripts/new/FRESH.xml" ]
+  [ -f "${REPO}/manuscripts/VaticanBAV/et/BAVet221.xml" ]
+}

@@ -14,15 +14,15 @@ Source: `BetMas/db/apps/lists/deleted.xml` (snapshot: `scripts/ci/fixtures/delet
 
 ## Resurrection gate overlap (deleted backfill vs expanded tree)
 
-Nine ids were appended from `deleted.xml` but still exist as corpus XML basenames / root `@xml:id`. `check-retired-ids.sh --root .` fails until files are removed or ids are triaged out of the manifest:
+Nine ids were appended from `deleted.xml` but still exist as corpus XML basenames / root `@xml:id`. `check-retired-ids.sh --root .` fails until files are removed or ids are triaged out of the manifest (three stale `new/` stubs removed and retired in #53):
 
 - EMDA81 (note: `MotGeorg001` continuesAs=EMDA81 — rename successor still live)
 - EMML1692
-- INS0984MLQM
+- ~~INS0984MLQM~~ (resolved #53: stale stub deleted, added to `config/retired-ids.xml`)
 - LOC1464Ankoba
 - LOC1886BetaLe
-- LOC7458Hamburg
-- NAR0183EtanaMogar
+- ~~LOC7458Hamburg~~ (resolved #53: stale stub deleted, added to `config/retired-ids.xml`)
+- ~~NAR0183EtanaMogar~~ (resolved #53: stale stub deleted, added to `config/retired-ids.xml`)
 - PRS12461Tasamma
 - UppEt18
 
