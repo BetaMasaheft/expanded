@@ -7,9 +7,15 @@
 #     update while expanded-only WIP stubs survive.
 #   - Dedicated `{corpus}/new` shards merge the same way (no --delete).
 #   - After all shards merge, sweep `{corpus}/new` for every touched corpus
-#     and drop overdue stubs whose basename already exists outside `new/`
-#     under the same corpus (promoted / landed), even if `{corpus}/new` was
-#     not itself a shard in the manifest.
+#     and drop:
+#       1. overdue stubs whose basename already exists outside `new/` under
+#          the same corpus (promoted / landed), even if `{corpus}/new` was
+#          not itself a shard in the manifest;
+#       2. retired stubs listed in config/retired-ids.xml (or --retired-ids),
+#          so older betmas-data images carrying pre-retirement `new/` stubs do
+#          not resurrect them during non-deleting reservation merges. Canonical
+#          directories outside `new/` are never touched here so
+#          check-retired-ids.sh still catches any canonical resurrection.
 # A shard directory the image no longer lists is removed by
 # prune-absent-shards.sh on a full run, not here.
 # Validates every shard first so a later failure cannot leave a half-merged tree.
@@ -18,6 +24,7 @@ set -euo pipefail
 manifest=""
 shards_in=""
 repo_root=""
+retired_ids=""
 allow_partial=0
 
 while [ "$#" -gt 0 ]; do
@@ -46,6 +53,14 @@ while [ "$#" -gt 0 ]; do
       repo_root=$2
       shift 2
       ;;
+    --retired-ids)
+      if [ "$#" -lt 2 ]; then
+        echo "Missing value for --retired-ids" >&2
+        exit 2
+      fi
+      retired_ids=$2
+      shift 2
+      ;;
     --allow-partial)
       allow_partial=1
       shift
@@ -58,13 +73,22 @@ while [ "$#" -gt 0 ]; do
 done
 
 if [ -z "${manifest}" ] || [ -z "${shards_in}" ] || [ -z "${repo_root}" ]; then
-  echo "usage: assemble-shards.sh --manifest FILE --shards-in DIR --repo-root DIR" >&2
+  echo "usage: assemble-shards.sh --manifest FILE --shards-in DIR --repo-root DIR [--retired-ids FILE] [--allow-partial]" >&2
   exit 2
 fi
 
 if [ ! -f "${manifest}" ]; then
   echo "Missing shards manifest: ${manifest}" >&2
   exit 1
+fi
+
+if [ -n "${retired_ids}" ]; then
+  if [ ! -f "${retired_ids}" ]; then
+    echo "Missing retired-ids manifest: ${retired_ids}" >&2
+    exit 1
+  fi
+elif [ -f "${repo_root}/config/retired-ids.xml" ]; then
+  retired_ids="${repo_root}/config/retired-ids.xml"
 fi
 
 # Drop overdue reservation stubs under $1 whose basename already exists outside
@@ -106,6 +130,73 @@ drop_overdue_new_stubs() {
     fi
   done
   rm -f "${landed_tmp}"
+}
+
+# Drop retired reservation stubs under $1 whose basename or root TEI xml:id
+# is listed in retired-ids manifest $2 (NFC-normalized, URL-decoded). Only
+# sweeps corpus/new; canonical directories outside new/ are untouched so
+# check-retired-ids.sh still blocks any canonical resurrection.
+drop_retired_new_stubs() {
+  local dest_new=$1
+  local retired_manifest=$2
+
+  if [ ! -d "${dest_new}" ] || [ -z "${retired_manifest}" ] || [ ! -f "${retired_manifest}" ]; then
+    return 0
+  fi
+
+  python3 - "${dest_new}" "${retired_manifest}" "${repo_root}" <<'PY'
+import os
+import re
+import sys
+import unicodedata
+import urllib.parse
+import xml.etree.ElementTree as ET
+
+dest_new, manifest_path, repo_root = sys.argv[1:4]
+root_tei = re.compile(
+    br"<\s*(?:[\w.-]+:)?TEI\b[^>]*?\bxml:id\s*=\s*[\"']([^\"']+)[\"']",
+    re.I | re.S,
+)
+
+retired = set()
+tree = ET.parse(manifest_path)
+for elem in tree.getroot().iter():
+    tag = elem.tag
+    if tag == "issued-id" or tag.endswith("}issued-id"):
+        raw_id = elem.attrib.get("id", "")
+        if not raw_id:
+            continue
+        retired.add(unicodedata.normalize("NFC", raw_id))
+        decoded = urllib.parse.unquote(raw_id)
+        if decoded != raw_id:
+            retired.add(unicodedata.normalize("NFC", decoded))
+
+if not retired:
+    sys.exit(0)
+
+repo_prefix = repo_root.rstrip("/") + "/"
+for dirpath, _, filenames in os.walk(dest_new):
+    for fn in sorted(filenames):
+        if not fn.endswith(".xml"):
+            continue
+        full = os.path.join(dirpath, fn)
+        base = unicodedata.normalize("NFC", fn[:-4])
+        hit = base in retired
+        if not hit:
+            try:
+                with open(full, "rb") as xf:
+                    head = xf.read(8192)
+            except OSError:
+                continue
+            m = root_tei.search(head)
+            if m:
+                xid = unicodedata.normalize("NFC", m.group(1).decode("utf-8", errors="replace"))
+                hit = xid in retired
+        if hit:
+            os.remove(full)
+            rel = full[len(repo_prefix):] if full.startswith(repo_prefix) else full
+            print(f"dropped retired reservation stub {rel} (listed in retired-ids.xml)", file=sys.stderr)
+PY
 }
 
 # Merge export/new → dest/new without --delete. Overdue stubs are dropped once
@@ -213,6 +304,7 @@ done < "${manifest}"
 while IFS= read -r corpus; do
   [ -z "${corpus}" ] && continue
   drop_overdue_new_stubs "${repo_root}/${corpus}/new" "${repo_root}/${corpus}"
+  drop_retired_new_stubs "${repo_root}/${corpus}/new" "${retired_ids}"
 done < <(sort -u "${touched_corpora_tmp}")
 rm -f "${touched_corpora_tmp}"
 

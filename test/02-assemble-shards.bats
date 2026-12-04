@@ -269,3 +269,90 @@ setup() {
   [ -f "${REPO}/manuscripts/new/FRESH.xml" ]
   [ -f "${REPO}/manuscripts/VaticanBAV/et/BAVet221.xml" ]
 }
+
+@test "reservation shard merge drops retired stub listed in config/retired-ids.xml" {
+  REPO="${BATS_TEST_TMPDIR}/repo-retired-new"
+  mkdir -p "${REPO}/works/new" "${REPO}/config"
+  cat > "${REPO}/config/retired-ids.xml" <<'EOF'
+<?xml version="1.0" encoding="UTF-8"?>
+<retired-ids xmlns="https://betamasaheft.eu/betmas-id-manager">
+  <issued-id id="LIT7502PrayerBE" type="works" mode="auto" state="retired"/>
+</retired-ids>
+EOF
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="WIPkeep"/>' \
+    > "${REPO}/works/new/WIPkeep.xml"
+  shards="${BATS_TEST_TMPDIR}/shards-retired-new"
+  mkdir -p "${shards}/works/new"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LIT7502PrayerBE"/>' \
+    > "${shards}/works/new/LIT7502PrayerBE.xml"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LIVEnew"/>' \
+    > "${shards}/works/new/LIVEnew.xml"
+  printf '%s\n' 'works/new' > "${BATS_TEST_TMPDIR}/retired-new.txt"
+  run bash "$SCRIPT" \
+    --manifest "${BATS_TEST_TMPDIR}/retired-new.txt" \
+    --shards-in "$shards" \
+    --repo-root "$REPO"
+  [ "$status" -eq 0 ]
+  [ ! -f "${REPO}/works/new/LIT7502PrayerBE.xml" ]
+  [ -f "${REPO}/works/new/WIPkeep.xml" ]
+  [ -f "${REPO}/works/new/LIVEnew.xml" ]
+}
+
+@test "parent corpus overlay drops retired stubs in new/ (nested, xml:id, URL-encoded/NFC)" {
+  REPO="${BATS_TEST_TMPDIR}/repo-retired-overlay"
+  mkdir -p "${REPO}/authority-files/new" "${REPO}/authority-files/ArtThemes" "${REPO}/config"
+  decoded=$(printf '%b' 'PRS14070\xE1\xB8\xA4abtaMG')
+  cat > "${REPO}/config/retired-ids.xml" <<'EOF'
+<?xml version="1.0" encoding="UTF-8"?>
+<retired-ids xmlns="https://betamasaheft.eu/betmas-id-manager">
+  <issued-id id="MaryMitmaq" type="authority-files" mode="manual" state="retired"/>
+  <issued-id id="RETIREDxmlid" type="authority-files" mode="manual" state="retired"/>
+  <issued-id id="PRS14070%E1%B8%A4abtaMG" type="persons" mode="auto" state="retired"/>
+</retired-ids>
+EOF
+  shards="${BATS_TEST_TMPDIR}/shards-retired-overlay"
+  mkdir -p "${shards}/authority-files/new/nested" "${shards}/authority-files/ArtThemes"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MaryMitmaq"/>' \
+    > "${shards}/authority-files/new/MaryMitmaq.xml"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="RETIREDxmlid"/>' \
+    > "${shards}/authority-files/new/nested/RENAMED.xml"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0"/>' \
+    > "${shards}/authority-files/new/${decoded}.xml"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LIVEstub"/>' \
+    > "${shards}/authority-files/new/LIVEstub.xml"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="CANON"/>' \
+    > "${shards}/authority-files/ArtThemes/CANON.xml"
+  printf '%s\n' 'authority-files' > "${BATS_TEST_TMPDIR}/retired-overlay.txt"
+  run bash "$SCRIPT" \
+    --manifest "${BATS_TEST_TMPDIR}/retired-overlay.txt" \
+    --shards-in "$shards" \
+    --repo-root "$REPO"
+  [ "$status" -eq 0 ]
+  [ ! -f "${REPO}/authority-files/new/MaryMitmaq.xml" ]
+  [ ! -f "${REPO}/authority-files/new/nested/RENAMED.xml" ]
+  [ ! -f "${REPO}/authority-files/new/${decoded}.xml" ]
+  [ -f "${REPO}/authority-files/new/LIVEstub.xml" ]
+  [ -f "${REPO}/authority-files/ArtThemes/CANON.xml" ]
+}
+
+@test "does NOT drop retired id outside new/ so check-retired-ids still catches canonical resurrection" {
+  REPO="${BATS_TEST_TMPDIR}/repo-retired-canonical"
+  mkdir -p "${REPO}/works/1-1000" "${REPO}/config"
+  cat > "${REPO}/config/retired-ids.xml" <<'EOF'
+<?xml version="1.0" encoding="UTF-8"?>
+<retired-ids xmlns="https://betamasaheft.eu/betmas-id-manager">
+  <issued-id id="LIT9999Ghost" type="works" mode="auto" state="retired"/>
+</retired-ids>
+EOF
+  shards="${BATS_TEST_TMPDIR}/shards-retired-canonical"
+  mkdir -p "${shards}/works/1-1000"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LIT9999Ghost"/>' \
+    > "${shards}/works/1-1000/LIT9999Ghost.xml"
+  printf '%s\n' 'works/1-1000' > "${BATS_TEST_TMPDIR}/retired-canonical.txt"
+  run bash "$SCRIPT" \
+    --manifest "${BATS_TEST_TMPDIR}/retired-canonical.txt" \
+    --shards-in "$shards" \
+    --repo-root "$REPO"
+  [ "$status" -eq 0 ]
+  [ -f "${REPO}/works/1-1000/LIT9999Ghost.xml" ]
+}
