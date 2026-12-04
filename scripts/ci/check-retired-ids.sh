@@ -109,9 +109,9 @@ if [ ! -s "${ids_tmp}" ]; then
   exit 1
 fi
 
-# Corpus XML under root (exclude test fixtures / build / .git / config).
+# Corpus XML under root (exclude test fixtures / build / .git / config / CI staging).
 find "${root}" \
-  \( -path "${root}/test" -o -path "${root}/.git" -o -path "${root}/build" -o -path "${root}/config" \) -prune \
+  \( -path "${root}/test" -o -path "${root}/.git" -o -path "${root}/build" -o -path "${root}/config" -o -path "${root}/shards-in" -o -path "${root}/manifest" \) -prune \
   -o -type f -name '*.xml' -print > "${files_tmp}"
 
 # Fast path: one Python walk for basenames + root TEI @xml:id (NFC).

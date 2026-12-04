@@ -137,3 +137,15 @@ EOF
   run bash "$SCRIPT" --root "${BATS_TEST_DIRNAME}/.."
   [ "$status" -eq 0 ]
 }
+
+@test "ignores CI artifact staging dir shards-in under root" {
+  root="${BATS_TEST_TMPDIR}/shards-in"
+  mkdir -p "${root}/works/1-1000" "${root}/shards-in/works/new" "${root}/config"
+  write_manifest "${root}/config/retired-ids.xml" "LIT7502PrayerBE"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LIVEok"/>' \
+    > "${root}/works/1-1000/LIVEok.xml"
+  echo '<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="LIT7502PrayerBE"/>' \
+    > "${root}/shards-in/works/new/LIT7502PrayerBE.xml"
+  run bash "$SCRIPT" --root "$root"
+  [ "$status" -eq 0 ]
+}
